@@ -66,7 +66,7 @@ Two-sample design (per 2026-06-03 methodology note):
 1. **Trust Check** (§4 above) — stratified, unblinded, gating only.
 2. **Methodology Validation** — random N=100, seed=42, no stratification, BLINDED (AI decision withheld until human re-codes), produces the citable Cohen's κ for the methods chapter.
 
-**Status: sample #2 not confirmed complete as of this summary.** Before writing the methods-chapter reliability paragraph, confirm whether the blinded N=100 pass has been run — the Trust Check κ (0.79) is not a substitute for it by the design's own logic (Trust Check over-represents Maybe/under-represents Discard relative to the true population, biasing κ toward the wrong base rate).
+**Status (checked 2026-11-29): NOT RUN.** `validation_blind.csv` has 0/100 human decisions coded and no merged or results file exists. See `Pass2_Blinded_Validation_Status.md`. *(Previously recorded as "not confirmed complete".)* Before writing the methods-chapter reliability paragraph, confirm whether the blinded N=100 pass has been run — the Trust Check κ (0.79) is not a substitute for it by the design's own logic (Trust Check over-represents Maybe/under-represents Discard relative to the true population, biasing κ toward the wrong base rate).
 
 ## 7. Standing Rules Relevant to This Data
 
