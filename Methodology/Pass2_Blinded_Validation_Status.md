@@ -51,3 +51,75 @@ The 0.79 must not appear in the methods chapter as the Pass 2 inter-rater reliab
 
 Whichever option is chosen, the standing rule in `screening_multimodel_results.md` §7 still
 applies: the two-file blinding design is not to be collapsed into one file.
+
+## 4. Prior human decisions on the 100 sample items (checked 2026-11-29)
+
+This search asked whether any of the 100 items already had a human code that could be reused
+instead of re-coding. **The answer is no: all 100 still need blind Pass-2 coding.**
+
+**How the search was done.** Every CSV/XLS/XLSX under the SLR folder was scanned for the 100
+`item_key`s: 882 files, including `slr-phase-1-2/`, `slr-tools/`, `Working-Files/` and `Backups/`.
+Zotero tags (`s*:human:*`) were checked for the same keys. Only human-decision columns were read
+out. AI-decision columns were tested for presence only and their values were never printed.
+`validation_key.csv` was not opened. "AI shown" below means an AI decision column was filled in
+next to the human one in the same file.
+
+### 4.1 Summary
+
+| # | Category | Count | Usable for blind Pass-2 κ? |
+|---|---|---:|---|
+| 1 | Pass-2 human decision made blind | **0** | — |
+| 2 | Pass-2 human decision made with the AI call visible | **1** (`M9RPA7DW`) | No |
+| 3 | Pass-1 human decision only (different rubric) | **11** | No |
+| 4 | No Pass-1/Pass-2 human decision | **88** (6 with later-stage calls only, 82 with nothing) | — still to code |
+
+### 4.2 Pass 2
+
+| item_key | Source | Human decision | Date | AI shown |
+|---|---|---|---|---|
+| M9RPA7DW | `slr-phase-1-2/phase2/verification/trust_check.csv` | discard | 2026-06-03 | yes |
+
+### 4.3 Pass 1 (different rubric)
+
+The main source for the non-SSRN items is `slr-phase-1-2/nonssrn-decisions-2026-05-25.csv`. The same
+values appear in `non-ssrn.3/validation_workbook.csv/.xls`, `pass2/validation_workbook.xls` and the
+Zotero `s1:human:*` tags. **Note:** despite its folder name, `pass2/validation_workbook.xls` is a
+copy of the Pass-1 non-SSRN validation workbook (same columns, same values). It is not Pass-2 data.
+
+| item_key | Human decision | Date | AI shown |
+|---|---|---|---|
+| 6237UYZI, 7UASJDLI, 8MXATG38, CI9BRU7M, G9QRERTM, SDIMSRMI, TI4RF68X, U3IQJ4VK, XZEHQYNZ | keep | 2026-05-25 | yes |
+| MFSG8J76 | maybe | 2026-05-25 | yes |
+| D2YMP782 (SSRN: `ssrn-decisions-2026-05-25.csv` / `ssrn-decisions.xlsx`; also `conflicts_ssrn-decisions-2026-05-25.csv`) | maybe | 2026-05-25 | yes |
+
+### 4.4 Later stages (Stage 3 / re-exam core-context-discard rubric, not Pass 2)
+
+| item_key | Source | Human decision | Date | AI shown |
+|---|---|---|---|---|
+| 4VM5FRXQ, EVIRWHTD, GMKAC37M | Zotero `s3:human:context` | context | 2026-07 | not recorded (tag only) |
+| BAWCBT9R, GCZQTNBD, VG8PSMM7 | Zotero `s3:human:core` | core | 2026-07 | not recorded (tag only) |
+| 6237UYZI, U3IQJ4VK | `slr-tools/stage3/work/review/B_core_review_70-74.xlsx` (`human_bin`) | context | 2026-07-08 | yes |
+| G9QRERTM | `Working-Files/reexam_2026-11-02/review_all_2026-11-03.xlsx`; Zotero `s4:human:context` | context | 2026-11-02 | yes |
+
+8MXATG38, MFSG8J76, U3IQJ4VK and XZEHQYNZ also carry Stage-3 human tags.
+
+### 4.5 Sources with no matches, and gaps
+
+- **No matches:** `phase2/human_decisions.csv`, `phase2/human_review.csv`,
+  `phase2-2026-06-02/human_review.csv` and `phase2/verification/human_review_enriched.csv` contain
+  none of the 100 keys.
+- **Zotero:** 99 of the 100 items still exist, and **none** has an `s2:human:*` tag.
+- **`Y3FIWH34`** is no longer in the library. It was a dedupe canonical in `dedup_proposal.csv`
+  with no human decision, and was probably merged into another item later. Find which key it
+  merged into before coding that row.
+
+### 4.6 Partial exposure: decide before computing κ
+
+- **12 items already seen at a later stage.** These are the six later-stage-only items plus
+  6237UYZI, 8MXATG38, G9QRERTM, MFSG8J76, U3IQJ4VK and XZEHQYNZ. The coder handled them past
+  Pass 2, so they are not fully blind.
+- **`M9RPA7DW`.** Its AI Pass-2 call has been seen, in the Trust Check.
+
+Suggested handling: code all 100, then report κ twice, on the full sample and with these items
+excluded (sensitivity analysis). For `M9RPA7DW`, dropping it or replacing it with a fresh random
+draw are both defensible. Record whichever choice is made here.
