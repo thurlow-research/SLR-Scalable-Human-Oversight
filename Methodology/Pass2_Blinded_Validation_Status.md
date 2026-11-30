@@ -109,9 +109,12 @@ copy of the Pass-1 non-SSRN validation workbook (same columns, same values). It 
   `phase2-2026-06-02/human_review.csv` and `phase2/verification/human_review_enriched.csv` contain
   none of the 100 keys.
 - **Zotero:** 99 of the 100 items still exist, and **none** has an `s2:human:*` tag.
-- **`Y3FIWH34`** is no longer in the library. It was a dedupe canonical in `dedup_proposal.csv`
-  with no human decision, and was probably merged into another item later. Find which key it
-  merged into before coding that row.
+- **`Y3FIWH34` was merged into `P4P4EB2R`** (resolved 2026-11-29). `Y3FIWH34` is in the Zotero
+  trash (`deleted = 1`). The surviving record `P4P4EB2R` is the published TSE version (DOI
+  10.1109/TSE.2025.3572056) and carries `dc:replaces` for both `Y3FIWH34` and `AUMAQ43S`. This
+  reverses the canonical choice proposed in `dedup_proposal.csv`. `P4P4EB2R` has no human tags and
+  is not in the sample. Scoring joins on `Y3FIWH34`, which both CSVs share, so the row is coded
+  as-is. Any write-back of a human Pass-2 tag for it goes to `P4P4EB2R`.
 
 ### 4.6 Partial exposure: decide before computing κ
 
@@ -123,3 +126,36 @@ copy of the Pass-1 non-SSRN validation workbook (same columns, same values). It 
 Suggested handling: code all 100, then report κ twice, on the full sample and with these items
 excluded (sensitivity analysis). For `M9RPA7DW`, dropping it or replacing it with a fresh random
 draw are both defensible. Record whichever choice is made here.
+
+## 5. Decisions (Scott, 2026-11-29)
+
+1. **Run it (option 1 of §3).** Blind coding of the existing sample started 2026-11-29.
+2. **Reuse the seed = 42 sample.** No fresh draw.
+3. **No 500-item cross-model sample.** This differs from the Pass-1 design of 500 random + 100
+   human (see `screening_multimodel_results.md` §5). If other models are run at all, it will be
+   later, with **GPT-5.5 and Gemini 3.1 Pro on the same 100 items only**. Never Gemini Flash.
+4. **Keep `M9RPA7DW` in the sample.** Its exposure, and the 12 later-stage items' exposure, is
+   covered by the sensitivity κ (all 13 removed, n = 87), reported alongside the full-sample κ.
+5. **Report prevalence-robust coefficients next to κ.** With about 75% discard, κ is pulled down
+   by its chance-agreement term (the kappa paradox). PABAK and Gwet's AC1 are reported with κ.
+   κ stays the headline number for comparison with the literature.
+
+## 6. Scoring procedure
+
+`slr-tools/pass2_validation_score.py` (standard library only):
+
+- **Blinding guard.** The script refuses to open `validation_key.csv` until all 100 rows of
+  `validation_blind.csv` have a valid `human_decision`. It has no override.
+- **Statistics, full and sensitivity samples:**
+  - Po, Cohen's κ (Landis & Koch label), PABAK and Gwet's AC1, each with a percentile-bootstrap
+    95% CI (10,000 resamples, seed 20261129).
+  - Marginals, 3×3 confusion matrix (rows = human), per-category specific and conditional
+    agreement, confidence-stratified agreement (human and AI), a retain-vs-discard collapse, and
+    the list of disagreements.
+- **Extra raters.** `--rater NAME=PATH` adds a rater (e.g. GPT-5.5, Gemini 3.1 Pro) and computes
+  every human–rater and rater–rater pair. A missing key is a hard error. Keys not in the sample
+  (hallucinations) are ignored with a warning.
+- **Outputs:** `validation_merged.csv` and `validation_report.md` in `phase2/verification/`.
+- **Verification.** Tested on synthetic data, where κ, AC1 and PABAK (Brennan–Prediger) matched
+  scikit-learn and irrCAC exactly on the full and sensitivity samples. Run on the real, uncoded
+  file, the guard stopped before opening the key.

@@ -50,7 +50,9 @@ Purpose: fast pre-apply gate, NOT the citable reliability statistic (see §6).
 
 Decision rule: ≤5% disagree → apply; 5–15% → apply + document; ≥15% → stop. 13.8% → **applied, with documentation.**
 
-## 5. Pass 2 — Cross-Model Validation Attempt (non-SSRN, 600 rows, ChatGPT + Gemini)
+## 5. Pass 1 — Cross-Model Validation Attempt (non-SSRN, 600 rows, ChatGPT + Gemini)
+
+*Relabelled 2026-11-29 (was "Pass 2"). The 600-row workbook (`slr-phase-1-2/non-ssrn.3/validation_workbook.xls`, built 2026-05-26; design = 500 random rows + 100 human-coded rows, per `non-ssrn.3/build_workbook.log`) scores the **Pass-1** Claude screen (`non_ssrn_llm_screen.py`) and predates Pass 2 (June 2026). Pass 2 had no cross-model validation; see `Pass2_Blinded_Validation_Status.md` §5.*
 
 **Gemini Flash proved unreliable as a validator:**
 - 341 of 600 returned item_keys were hallucinated (~57% overall).
@@ -58,7 +60,7 @@ Decision rule: ≤5% disagree → apply; 5–15% → apply + document; ≥15% �
 - Batches 3, 5, 9, 10, 11 (the ones requiring re-prompting): returned valid keys.
 - Only 259/600 (43%) Gemini decisions usable — and non-randomly, since usable batches are exactly the ones that needed intervention.
 
-**Decision:** Gemini excluded from Pass 2 kappa analysis. Non-SSRN validation runs as a **two-rater design** (Claude, ChatGPT), documented with the caveat above rather than silently dropped.
+**Decision:** Gemini excluded from the Pass 1 cross-model kappa analysis. Non-SSRN validation runs as a **two-rater design** (Claude, ChatGPT), documented with the caveat above rather than silently dropped.
 
 ## 6. Open Item — Blinded Methodology Validation (N=100)
 
