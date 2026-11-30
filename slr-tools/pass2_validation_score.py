@@ -63,9 +63,11 @@ EXPOSED = {
     "M9RPA7DW",
 }
 
-# Zotero merges since the sample was drawn: sample key -> surviving record (for write-back only;
-# scoring joins on the sample key, which both CSVs share).
+# Zotero merges since the sample was drawn: original sample key -> surviving record.
+# validation_blind.csv was updated to the surviving key (2026-11-29). validation_key.csv (and any
+# rater file) may still carry the original, so keys are translated through this map on load.
 MERGED_INTO = {"Y3FIWH34": "P4P4EB2R"}  # dc:replaces on P4P4EB2R, checked 2026-11-29
+MERGED_FROM = {v: k for k, v in MERGED_INTO.items()}
 
 
 # ----------------------------------------------------------------------------- io
@@ -89,7 +91,7 @@ def load_blind(path):
         sys.exit(f"ERROR: duplicate item_keys in blind file: {dupes}")
     bad, out = [], {}
     for r in rows:
-        k = r["item_key"].strip()
+        k = MERGED_INTO.get(r["item_key"].strip(), r["item_key"].strip())
         d = norm(r.get("human_decision"), CATS, TYPOS)
         if d is None:
             bad.append(k)
@@ -104,6 +106,7 @@ def load_rater(path, keys, name):
     got, extra = {}, []
     for r in read_csv(path):
         k = (r.get("item_key") or "").strip()
+        k = MERGED_INTO.get(k, k)
         if k not in keys:
             extra.append(k)  # not in the sample: hallucinated or stray key
             continue
@@ -302,12 +305,12 @@ def main():
     mpath = os.path.join(out_dir, "validation_merged.csv")
     with open(mpath, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        hdr = ["item_key", "title", "exposed", "merged_into"]
+        hdr = ["item_key", "title", "exposed", "merged_from"]
         for nm in names:
             hdr += [f"{nm}_decision", f"{nm}_confidence", f"{nm}_rationale"]
         w.writerow(hdr)
         for k in keys:
-            row = [k, human[k]["title"], int(k in EXPOSED), MERGED_INTO.get(k, "")]
+            row = [k, human[k]["title"], int(k in EXPOSED), MERGED_FROM.get(k, "")]
             for nm in names:
                 v = R[nm][k]
                 row += [v["decision"], v.get("confidence") or "", v.get("rationale", "")]

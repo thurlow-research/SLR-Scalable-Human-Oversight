@@ -113,8 +113,12 @@ copy of the Pass-1 non-SSRN validation workbook (same columns, same values). It 
   trash (`deleted = 1`). The surviving record `P4P4EB2R` is the published TSE version (DOI
   10.1109/TSE.2025.3572056) and carries `dc:replaces` for both `Y3FIWH34` and `AUMAQ43S`. This
   reverses the canonical choice proposed in `dedup_proposal.csv`. `P4P4EB2R` has no human tags and
-  is not in the sample. Scoring joins on `Y3FIWH34`, which both CSVs share, so the row is coded
-  as-is. Any write-back of a human Pass-2 tag for it goes to `P4P4EB2R`.
+  is not in the sample.
+  **Coding sheet updated 2026-11-29:** in `validation_blind.csv` the row's `item_key` was changed
+  from `Y3FIWH34` to `P4P4EB2R`. Only that cell changed, before any coding. `validation_key.csv` was
+  not opened or edited and still carries `Y3FIWH34`. The scorer translates keys through its
+  `MERGED_INTO` map on load and records `merged_from` in `validation_merged.csv`. Any write-back of
+  a human Pass-2 tag goes to `P4P4EB2R`.
 
 ### 4.6 Partial exposure: decide before computing κ
 
