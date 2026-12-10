@@ -1,0 +1,18 @@
+{
+  "key": "4FGIVVTG",
+  "local_title": "Evaluating human-AI partnership for LLM-based code migration",
+  "local_date": "2024",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1145/3613905.3650896",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2024-05-11, DOI 10.1145/3613905.3650896. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

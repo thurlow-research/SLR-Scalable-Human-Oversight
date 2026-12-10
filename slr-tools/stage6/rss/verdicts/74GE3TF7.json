@@ -1,0 +1,18 @@
+{
+  "key": "74GE3TF7",
+  "local_title": "Early-Stage Prediction of Review Effort in AI-Generated Pull Requests",
+  "local_date": "2026-01-27",
+  "local_itemType": "preprint",
+  "local_doi": "10.1145/3793302.3793609",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "preprint_to_published",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex: conference-paper at 'Proceedings of the 23rd International Conference on Mining Software Repositories', DOI 10.1145/3793302.3793609, 2026-04-13. No editorial notices (Scite, checked by DOI). Title similarity to local record: 1.0."
+  ],
+  "recommended_action": "Metadata-only update: DOI=10.1145/3793302.3793609, date=2026-04-13, itemType -> conference-paper; add orig-type:preprint / orig-date:2026-01-27 lineage tags.",
+  "notes": []
+}

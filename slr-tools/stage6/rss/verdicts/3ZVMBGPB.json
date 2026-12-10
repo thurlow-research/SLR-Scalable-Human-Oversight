@@ -1,0 +1,18 @@
+{
+  "key": "3ZVMBGPB",
+  "local_title": "Rethinking code review in the age of AI: a vision for agentic code review",
+  "local_date": "2026-05-17",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-05-17, DOI 10.48550/arxiv.2605.17548. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

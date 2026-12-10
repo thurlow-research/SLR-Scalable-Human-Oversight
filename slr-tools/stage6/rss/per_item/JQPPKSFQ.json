@@ -1,0 +1,46 @@
+{
+  "key": "JQPPKSFQ",
+  "local_title": "LGTM! Characteristics of Auto-Merged LLM-based Agentic PRs",
+  "local_date": "2026",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1145/3793302.3793621",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7171930044",
+    "doi": "10.1145/3793302.3793621",
+    "title": "LGTM! Characteristics of Auto-Merged LLM-based Agentic PRs",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2026-04-13",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1145/3793302.3793621",
+        "is_oa": true,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7171930044",
+      "doi": "https://doi.org/10.1145/3793302.3793621"
+    },
+    "updated_date": "2026-08-01T09:00:35.917206"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "Proceedings of the 23rd International Conference on Mining Software Repositories",
+    "published": "2026-4-13",
+    "relation": {},
+    "title": "LGTM! Characteristics of Auto-Merged LLM-based Agentic PRs",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

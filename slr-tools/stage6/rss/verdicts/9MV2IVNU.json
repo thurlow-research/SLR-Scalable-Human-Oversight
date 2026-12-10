@@ -1,0 +1,18 @@
+{
+  "key": "9MV2IVNU",
+  "local_title": "Human-in-the-loop isn't a checkbox: designing meaningful intervention in automated AI decisions",
+  "local_date": "2026-04-20",
+  "local_itemType": "journalArticle",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "scite.editorialNotices (title search)"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "Not found by OpenAlex title search (not yet indexed); found via Scite title search at DOI 10.2139/ssrn.6552159 (matches local record, no separate venue, no editorial notices). No status change."
+  ],
+  "recommended_action": "No change. Optional: backfill local DOI field with 10.2139/ssrn.6552159 (currently empty).",
+  "notes": []
+}

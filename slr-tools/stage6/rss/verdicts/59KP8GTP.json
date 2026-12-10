@@ -1,0 +1,18 @@
+{
+  "key": "59KP8GTP",
+  "local_title": "On Autopilot? An Empirical Study of Human\u2013AI Teaming and Review Practices in Open Source",
+  "local_date": "2026-04-13",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1145/3793302.3793573",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2026-04-13, DOI 10.1145/3793302.3793573. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

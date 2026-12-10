@@ -1,0 +1,45 @@
+{
+  "key": "Z8TPRNEU",
+  "local_title": "Professional Software Developers Don't Vibe, They Control: AI Agent Use for Coding in 2025",
+  "local_date": "2025-12-16",
+  "local_itemType": "preprint",
+  "local_doi": "10.48550/arXiv.2512.14012",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4417466325",
+    "doi": "10.48550/arxiv.2512.14012",
+    "title": "Professional Software Developers Don't Vibe, They Control: AI Agent Use for Coding in 2025",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2025-12-16",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://arxiv.org/abs/2512.14012",
+        "is_oa": true,
+        "version": "submittedVersion"
+      },
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.48550/arxiv.2512.14012",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4417466325",
+      "doi": "https://doi.org/10.48550/arxiv.2512.14012"
+    },
+    "updated_date": "2026-08-29T07:29:34.045763"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": []
+}

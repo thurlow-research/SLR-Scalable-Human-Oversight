@@ -1,0 +1,46 @@
+{
+  "key": "VTDG995V",
+  "local_title": "Calibration and Correctness of Language Models for Code",
+  "local_date": "2025-04",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/ICSE55347.2025.00040",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4411552560",
+    "doi": "10.1109/icse55347.2025.00040",
+    "title": "Calibration and Correctness of Language Models for Code",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2025-04-26",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 25,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1109/icse55347.2025.00040",
+        "is_oa": false,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4411552560",
+      "doi": "https://doi.org/10.1109/icse55347.2025.00040"
+    },
+    "updated_date": "2026-08-08T01:25:22.217667"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)",
+    "published": "2025-4-26",
+    "relation": {},
+    "title": "Calibration and Correctness of Language Models for Code",
+    "is_referenced_by_count": 20,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

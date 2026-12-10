@@ -1,0 +1,46 @@
+{
+  "key": "N7E3MR2V",
+  "local_title": "SDLC AutoPilot AI: agentic automation of software development life cycle",
+  "local_date": "2025-11-19",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/ICOIICS67115.2025.11390299",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7131292258",
+    "doi": "10.1109/icoiics67115.2025.11390299",
+    "title": "SDLC AutoPilot AI: Agentic Automation of Software Development Life Cycle",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2025-11-19",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1109/icoiics67115.2025.11390299",
+        "is_oa": false,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7131292258",
+      "doi": "https://doi.org/10.1109/icoiics67115.2025.11390299"
+    },
+    "updated_date": "2026-07-29T14:22:42.915294"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "2025 International Conference on Intelligent Computing, Information and Control Systems (ICOIICS)",
+    "published": "2025-11-19",
+    "relation": {},
+    "title": "SDLC AutoPilot AI: Agentic Automation of Software Development Life Cycle",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

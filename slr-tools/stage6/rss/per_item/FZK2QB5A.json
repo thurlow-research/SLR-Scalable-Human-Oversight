@@ -1,0 +1,46 @@
+{
+  "key": "FZK2QB5A",
+  "local_title": "Assured offline LLM-based software engineering",
+  "local_date": "2024",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1145/3643661.3643953",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4401395592",
+    "doi": "10.1145/3643661.3643953",
+    "title": "Assured Offline LLM-Based Software Engineering",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2024-04-15",
+    "year": 2024,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 20,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1145/3643661.3643953",
+        "is_oa": false,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4401395592",
+      "doi": "https://doi.org/10.1145/3643661.3643953"
+    },
+    "updated_date": "2026-07-29T14:22:42.915294"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "Proceedings of the ACM/IEEE 2nd International Workshop on Interpretability, Robustness, and Benchmarking in Neural Software Engineering",
+    "published": "2024-4-15",
+    "relation": {},
+    "title": "Assured Offline LLM-Based Software Engineering",
+    "is_referenced_by_count": 23,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

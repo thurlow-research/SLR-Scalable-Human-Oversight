@@ -1,0 +1,18 @@
+{
+  "key": "7UB2MD8Z",
+  "local_title": "Explainable automated debugging via large language model-driven scientific debugging",
+  "local_date": "2024-12-18",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1007/s10664-024-10594-x",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): article, Empirical Software Engineering, 2024-12-18, DOI 10.1007/s10664-024-10594-x. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

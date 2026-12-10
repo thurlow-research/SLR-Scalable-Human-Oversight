@@ -1,0 +1,23 @@
+{
+  "zotero_key": "G3FF4MDW",
+  "stated_problem": "Despite advances in transformer-based LLMs for code generation, challenges persist in balancing code snippet generation with effective test case generation and execution.",
+  "stated_purpose": "To introduce AgentCoder, a multi-agent code generation framework comprising a programmer agent, a test designer agent and a test executor agent that iteratively refine code against generated tests.",
+  "key_finding": "Central theme: separating code generation, test design and test execution into distinct collaborating agents yields more robust code generation than single-agent models and prompt-engineering approaches. The authors report experiments across 9 code generation models and 12 enhancement approaches, claiming superior pass@1 with lower token overhead than the state of the art. NOTE: recorded from the abstract only; benchmark figures were NOT transcribed because no full text was available -- see abstract_figures_not_transcribed.",
+  "abstract_figures_not_transcribed": "Abstract states AgentCoder (GPT-4) achieves 96.3% and 91.8% pass@1 on HumanEval and MBPP with token overhead 56.9K and 66.3K, versus state-of-the-art 90.2% and 78.9% pass@1 at 138.2K and 206.5K. NOT entered as a Quantitative anchor: the anchor field requires verbatim transcription from full text, which is unavailable for this item.",
+  "study_type": "",
+  "method": "",
+  "population_unit": "",
+  "sample_size": "",
+  "ai_tool_studied": "",
+  "quantitative_anchor_verbatim": "",
+  "anchor_location": "",
+  "limitations_stated_by_authors": "",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Abstract only",
+  "discrepancies": [],
+  "_provenance": {
+    "attachment_key": null,
+    "attachment_choice": "no TXT child attachment",
+    "reason": "Extraction basis set to Abstract only; full-text fields left blank per protocol."
+  }
+}

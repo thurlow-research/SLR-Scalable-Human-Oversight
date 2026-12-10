@@ -1,0 +1,118 @@
+{
+  "key": "A6ZE2A26",
+  "local_title": "Vibe coding on trial: operating characteristics of unanimous LLM juries",
+  "local_date": "2026-02-12",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W7131320423",
+    "doi": "",
+    "title": "Vibe Coding on Trial: Operating Characteristics of Unanimous LLM Juries",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2026-02-12",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://arxiv.org/abs/2602.18492",
+        "is_oa": true,
+        "version": "submittedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7131320423"
+    },
+    "updated_date": "2026-08-29T07:29:34.045763"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W7131320423",
+      "doi": "",
+      "title": "Vibe Coding on Trial: Operating Characteristics of Unanimous LLM Juries",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-02-12",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://arxiv.org/abs/2602.18492",
+          "is_oa": true,
+          "version": "submittedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7131320423"
+      },
+      "updated_date": "2026-08-29T07:29:34.045763"
+    },
+    {
+      "openalex_id": "W7155491300",
+      "doi": "10.1109/icsc67292.2026.00039",
+      "title": "Vibe Coding on Trial: Operating Characteristics of Unanimous LLM Juries",
+      "type": "conference-paper",
+      "type_crossref": "",
+      "venue": "",
+      "date": "2026-02-02",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "",
+          "type": "",
+          "landing_page_url": "https://doi.org/10.1109/icsc67292.2026.00039",
+          "is_oa": false,
+          "version": "publishedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7155491300",
+        "doi": "https://doi.org/10.1109/icsc67292.2026.00039"
+      },
+      "updated_date": "2026-07-29T14:22:42.915294"
+    },
+    {
+      "openalex_id": "W7131260103",
+      "doi": "10.48550/arxiv.2602.18492",
+      "title": "Vibe Coding on Trial: Operating Characteristics of Unanimous LLM Juries",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-02-12",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.48550/arxiv.2602.18492",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7131260103",
+        "doi": "https://doi.org/10.48550/arxiv.2602.18492"
+      },
+      "updated_date": "2026-08-16T07:02:28.622633"
+    }
+  ]
+}

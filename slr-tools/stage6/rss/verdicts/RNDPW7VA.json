@@ -1,0 +1,18 @@
+{
+  "key": "RNDPW7VA",
+  "local_title": "Measuring Progress on Scalable Oversight for Large Language Models",
+  "local_date": "2022-11-11",
+  "local_itemType": "preprint",
+  "local_doi": "10.48550/arXiv.2211.03540",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex/Scite: Bowman et al., Measuring Progress on Scalable Oversight \u2014 Anthropic research paper, no separate venue found; typical for this org's output."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

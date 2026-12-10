@@ -1,0 +1,92 @@
+{
+  "key": "ID7IN65K",
+  "local_title": "To copilot and beyond: 22 AI systems developers want built",
+  "local_date": "2026-04-09",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W7153035693",
+    "doi": "10.48550/arxiv.2604.07830",
+    "title": "To Copilot and Beyond: 22 AI Systems Developers Want Built",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2026-04-09",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.48550/arxiv.2604.07830",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7153035693",
+      "doi": "https://doi.org/10.48550/arxiv.2604.07830"
+    },
+    "updated_date": "2026-07-28T07:46:37.118299"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W7153035693",
+      "doi": "10.48550/arxiv.2604.07830",
+      "title": "To Copilot and Beyond: 22 AI Systems Developers Want Built",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-04-09",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.48550/arxiv.2604.07830",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7153035693",
+        "doi": "https://doi.org/10.48550/arxiv.2604.07830"
+      },
+      "updated_date": "2026-07-28T07:46:37.118299"
+    },
+    {
+      "openalex_id": "W7153670772",
+      "doi": "",
+      "title": "To Copilot and Beyond: 22 AI Systems Developers Want Built",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-04-09",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "http://arxiv.org/abs/2604.07830",
+          "is_oa": true,
+          "version": "submittedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7153670772"
+      },
+      "updated_date": "2026-08-26T07:47:46.906454"
+    }
+  ]
+}

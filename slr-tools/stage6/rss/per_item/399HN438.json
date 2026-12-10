@@ -1,0 +1,46 @@
+{
+  "key": "399HN438",
+  "local_title": "Turbocharging pull request reviews: exploring generative AI for\u00a0code review",
+  "local_date": "2025",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1007/978-3-031-91340-2_12",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4410838538",
+    "doi": "10.1007/978-3-031-91340-2_12",
+    "title": "Turbocharging Pull Request Reviews: Exploring Generative AI for Code Review",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "Communications in computer and information science",
+    "date": "2025-01-01",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "Communications in computer and information science",
+        "type": "book series",
+        "landing_page_url": "https://doi.org/10.1007/978-3-031-91340-2_12",
+        "is_oa": false,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4410838538",
+      "doi": "https://doi.org/10.1007/978-3-031-91340-2_12"
+    },
+    "updated_date": "2026-08-21T09:56:20.448147"
+  },
+  "crossref": {
+    "type": "book-chapter",
+    "container_title": "Communications in Computer and Information Science",
+    "published": "2025",
+    "relation": {},
+    "title": "Turbocharging Pull Request Reviews: Exploring Generative AI for\u00a0Code Review",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

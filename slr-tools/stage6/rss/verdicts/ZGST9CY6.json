@@ -1,0 +1,18 @@
+{
+  "key": "ZGST9CY6",
+  "local_title": "Designing meaningful human oversight in AI",
+  "local_date": "2026-05-04",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1007/s43681-026-01147-7",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): article, AI and Ethics, 2026-05-04, DOI 10.1007/s43681-026-01147-7. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

@@ -1,0 +1,122 @@
+{
+  "key": "7V7SRG43",
+  "local_title": "CodeAgent: autonomous communicative agents for code review",
+  "local_date": "2024-02-03",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W4404782782",
+    "doi": "10.18653/v1/2024.emnlp-main.632",
+    "title": "CodeAgent: Autonomous Communicative Agents for Code Review",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2024-01-01",
+    "year": 2024,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 14,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.18653/v1/2024.emnlp-main.632",
+        "is_oa": true,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "Open Repository and Bibliography (University of Luxembourg)",
+        "type": "repository",
+        "landing_page_url": "https://orbilu.uni.lu/handle/10993/62525",
+        "is_oa": true,
+        "version": "submittedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4404782782",
+      "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.632"
+    },
+    "updated_date": "2026-08-29T07:29:34.045763"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
+    "published": "2024",
+    "relation": {},
+    "title": "CodeAgent: Autonomous Communicative Agents for Code Review",
+    "is_referenced_by_count": 18,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W4404782782",
+      "doi": "10.18653/v1/2024.emnlp-main.632",
+      "title": "CodeAgent: Autonomous Communicative Agents for Code Review",
+      "type": "conference-paper",
+      "type_crossref": "",
+      "venue": "",
+      "date": "2024-01-01",
+      "year": 2024,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 14,
+      "locations": [
+        {
+          "source": "",
+          "type": "",
+          "landing_page_url": "https://doi.org/10.18653/v1/2024.emnlp-main.632",
+          "is_oa": true,
+          "version": "publishedVersion"
+        },
+        {
+          "source": "Open Repository and Bibliography (University of Luxembourg)",
+          "type": "repository",
+          "landing_page_url": "https://orbilu.uni.lu/handle/10993/62525",
+          "is_oa": true,
+          "version": "submittedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4404782782",
+        "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.632"
+      },
+      "updated_date": "2026-08-29T07:29:34.045763"
+    },
+    {
+      "openalex_id": "W4391590822",
+      "doi": "10.48550/arxiv.2402.02172",
+      "title": "CodeAgent: Autonomous Communicative Agents for Code Review",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2024-02-03",
+      "year": 2024,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 3,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "http://arxiv.org/abs/2402.02172",
+          "is_oa": true,
+          "version": "submittedVersion"
+        },
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.48550/arxiv.2402.02172",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4391590822",
+        "doi": "https://doi.org/10.48550/arxiv.2402.02172"
+      },
+      "updated_date": "2026-08-26T07:47:46.906454"
+    }
+  ]
+}

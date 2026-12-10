@@ -1,0 +1,60 @@
+{
+  "key": "F2C2DWSI",
+  "local_title": "AI-Assisted Programming Decreases the Productivity of Experienced Developers by Increasing the Technical Debt and Maintenance Burden",
+  "local_date": "2025",
+  "local_itemType": "preprint",
+  "local_doi": "10.2139/ssrn.5521379",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4415117178",
+    "doi": "10.2139/ssrn.5521379",
+    "title": "AI-assisted Programming May Decrease the Productivity of Experienced Developers by Increasing Maintenance Burden",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "SSRN Electronic Journal",
+    "date": "2025-01-01",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 1,
+    "locations": [
+      {
+        "source": "SSRN Electronic Journal",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.2139/ssrn.5521379",
+        "is_oa": true,
+        "version": "acceptedVersion"
+      },
+      {
+        "source": "Research portal (Tilburg University)",
+        "type": "repository",
+        "landing_page_url": "https://research.tilburguniversity.edu/en/publications/f3e1d331-c749-4b82-abdc-77ae6fa7c054",
+        "is_oa": false,
+        "version": "submittedVersion"
+      },
+      {
+        "source": "Research portal (Tilburg University)",
+        "type": "repository",
+        "landing_page_url": "https://papers.ssrn.com/sol3/Delivery.cfm/5521379.pdf?abstractid=5521379&mirid=1",
+        "is_oa": false,
+        "version": "submittedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4415117178",
+      "doi": "https://doi.org/10.2139/ssrn.5521379"
+    },
+    "updated_date": "2026-08-26T07:47:46.906454"
+  },
+  "crossref": {
+    "type": "posted-content",
+    "container_title": null,
+    "published": "2025",
+    "relation": {},
+    "title": "AI-assisted Programming May Decrease the Productivity of Experienced Developers by Increasing Maintenance Burden",
+    "is_referenced_by_count": 1,
+    "update_to": []
+  },
+  "title_similarity": 0.8852,
+  "candidates": []
+}

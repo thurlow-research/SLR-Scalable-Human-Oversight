@@ -1,0 +1,46 @@
+{
+  "key": "VG6CIDQW",
+  "local_title": "Lumen: developer agency through transparent context control in AI-assisted programming",
+  "local_date": "2025-11-10",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/CASCON66301.2025.00024",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7125646600",
+    "doi": "10.1109/cascon66301.2025.00024",
+    "title": "Lumen: Developer Agency Through Transparent Context Control in AI-Assisted Programming",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2025-11-10",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1109/cascon66301.2025.00024",
+        "is_oa": false,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7125646600",
+      "doi": "https://doi.org/10.1109/cascon66301.2025.00024"
+    },
+    "updated_date": "2026-07-29T14:22:42.915294"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "2025 IEEE International Conference on Collaborative Advances in Software and COmputiNg (CASCON)",
+    "published": "2025-11-10",
+    "relation": {},
+    "title": "Lumen: Developer Agency Through Transparent Context Control in AI-Assisted Programming",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

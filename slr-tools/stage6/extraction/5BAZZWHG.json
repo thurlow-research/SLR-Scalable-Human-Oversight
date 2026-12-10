@@ -1,0 +1,46 @@
+{
+  "zotero_key": "5BAZZWHG",
+  "stated_problem": "Over-reliance on AI can undermine critical thinking and promote complacency, a risk intensified by agentic systems that operate with minimal human involvement. Agentic coding assistants are becoming embedded in everyday development workflows, and because software engineers build systems deployed in high-stakes contexts, the authors argue these assistants need to function as Tools for Thought that support human reasoning and sensemaking rather than merely performing tasks autonomously. How developers actually cognitively engage with such assistants is not understood.",
+  "stated_purpose": "To investigate software engineers' cognitive engagement when working with an agentic coding assistant, asking how cognitively engaged they are during the task (RQ1) and how they recall, understand, analyse and evaluate aspects of the interaction (RQ2), in order to inform design of GenAI as tools for thought.",
+  "study_type": "Case study",
+  "method": "Formative observational user study with post-task self-report survey. Each participant performed a single code generation task in VS Code with the Cline agent pre-loaded with a prompt drawn from DevGPT, a curated dataset of developer-ChatGPT conversations. Participants chose their own programming language, worked through Cline's Plan mode then Act mode, answered its clarifying questions, and could revisit the conversation at any point. A moderator observed and recorded behaviour in the room; think-aloud was permitted but not required. Immediately afterwards, and with the IDE closed to them, participants completed a Qualtrics survey structured on Bloom's Taxonomy in five parts (experience, recall, understanding, analysing, evaluation), administered immediately to limit memory bias. Analysis cross-referenced recall answers against the actual working directory to verify accuracy, followed by thematic analysis of short answers and observer notes by two authors.",
+  "population_unit": "Professional software engineers at a large software company in the Philippines, purposively sampled so each represents a different experience band. Unit of analysis = the individual participant's single task session.",
+  "sample_size": "4 participants (P1 under 1 year, P2 1-5 years, P3 6-10 years, P4 more than 10 years), one code generation task each.",
+  "ai_tool_studied": "Cline (open-source agentic coding assistant), selected for its planning and discussion abilities, external tool invocation, participant familiarity, and open-source availability for future prototyping. Claude Code and OpenAI Codex are named only as examples of the ACA category.",
+  "key_finding": "Cognitive engagement declined consistently as the task progressed. Engagement was highest in the planning phase, where all four participants worked to comprehend the prompt and verify the working directory before prompting; it dropped sharply during execution, where the volume of agent output produced disengagement -- two participants looked away from the laptop entirely, and one produced the paper's title quote, 'I'm not reading all of that'. By the evaluation phase participants allocated minimal cognitive resources to verifying output and largely neglected the process that produced it, judging completion on the artifact rather than the code ('It worked'; 'I trust Cline'). The authors characterise this as a greedy allocation strategy: engineers prioritise the lowest-effort checks that confirm task completion and engage in deeper process-level reasoning only when surface validation fails, as happened for the one participant who noticed output inconsistencies. They attribute the execution-phase drop to extraneous cognitive load from a text-only 'information dump' and propose multimodal interaction and cognitive-forcing designs as mitigations.",
+  "quantitative_anchor_verbatim": "This paper reports NO quantitative results -- no counts, rates, percentages, or statistical tests appear. All findings are qualitative and reported per participant. The only numbers are sample descriptors: \"We recruited four participants from a large software company in the Philippines. Each participant (P) represents a different category of professional SE experience: P1: less than 1 year, P2: 1-5 years, P3: 6-10 years, P4: more than 10 years.\" (S3), and one code generation task per participant. Participant-attributed evidence quoted verbatim in S4.1.3: (P1) \"It generated my desired output\"; (P2) \"I trust Cline\"; (P3) \"It worked\"; (P4) \"I think what cline wrote was well-documented and readable enough, so I felt that changes were not necessary.\" and S4.1.2: (P4) \"I'm not reading all of that\".",
+  "anchor_location": "S3 Method and S3.1-3.3; S4.1.1-4.1.3 Findings; S6 Limitations, Future Work, and Conclusion. arXiv:2603.14225v2; CHI Tools for Thought Workshop paper, no stable pagination -- located by section.",
+  "limitations_stated_by_authors": "S6 states limitations only in the form of planned future work: the authors 'plan to continue this study by recruiting more participants', to 'add a software engineering task that is much more open-ended that would reward cognitive engagement', to develop 'an even deeper understanding of cognitive engagement to strengthen our design considerations', and to add eye-tracking alongside self-report surveys to determine points of attention. S2.2 separately acknowledges that self-reporting is prone to memory biases, particularly when administered later, which they mitigated by surveying immediately after the task. S5.1 notes that the volume of real-time ACA output may exceed what engineers can reasonably process and attributes this partly to current tool design. No threats-to-validity section, and no statement about generalisability from n=4 or from a single closed-ended task.",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "evidence_base_very_small",
+      "quantity": "\"cognitive engagement consistently declines as tasks progress\"",
+      "body": "S3: four participants, one code generation task each; S1 and S6 describe the work as a 'formative study' and a 'workshop contribution'.",
+      "note": "The abstract states the decline as a general finding. It rests on 4 participants performing a single, closed-ended Excel-manipulation task, with no statistical analysis of any kind. The authors label the study formative and plan to recruit more participants, but the abstract does not carry that qualification. Treat as a hypothesis-generating observation, not a measured effect.",
+      "severity": "high"
+    },
+    {
+      "type": "task_design_confounds_finding",
+      "quantity": "Decline in engagement during evaluation phase",
+      "body": "S6: the authors plan to \"add a software engineering task that is much more open-ended that would reward cognitive engagement\"; S4.1.3: \"the Excel file served as the final output, while the code constituted the underlying process\"",
+      "note": "The authors themselves identify that the task did not reward cognitive engagement. With a task whose correctness is verifiable by glancing at an output file, low process-level engagement may be a rational allocation rather than a cognitive failure. The 'greedy allocation strategy' interpretation and the disengagement finding are partly artifacts of task design, which the authors acknowledge only in future work.",
+      "severity": "high"
+    },
+    {
+      "type": "venue_status",
+      "quantity": "Publication venue",
+      "body": "Header: \"CHI-Tools for Thought Workshop\"; ACM ISBN placeholder \"978-x-xxxx-xxxx-x/YYYY/MM\" and DOI placeholder \"10.1145/nnnnnnn.nnnnnnn\"",
+      "note": "A CHI workshop contribution, not a full refereed paper, and the copy carries unfilled ACM template placeholders. Venue type prepopulates to 'Preprint (unrefereed)' from itemType, which is defensible; note the Codebook's separate 'Peer-reviewed workshop' value would overstate the review status given the placeholders.",
+      "severity": "medium"
+    },
+    {
+      "type": "vendor_affiliation_note",
+      "quantity": "Author affiliation",
+      "body": "Three of four authors are at Samsung R&D Institute Philippines; the fourth is at York University. Participants were recruited 'from a large software company in the Philippines'.",
+      "note": "Recorded as a factual scope observation, not as a declared conflict: the participant pool appears to be drawn from the authors' own employer, which bears on independence and on how the four experience bands were selected. The paper declares no funding or conflict of interest, so the COI field is left blank per protocol.",
+      "severity": "low"
+    }
+  ]
+}

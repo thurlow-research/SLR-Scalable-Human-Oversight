@@ -1,0 +1,80 @@
+{
+  "key": "E9RAWBDT",
+  "local_title": "Good vibrations? A qualitative study of Co-creation, communication, flow, and trust in vibe coding",
+  "local_date": "2025-09-15",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W4415315987",
+    "doi": "10.48550/arxiv.2509.12491",
+    "title": "Good Vibrations? A Qualitative Study of Co-Creation, Communication, Flow, and Trust in Vibe Coding",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2025-09-15",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 4,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://arxiv.org/abs/2509.12491",
+        "is_oa": true,
+        "version": "submittedVersion"
+      },
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.48550/arxiv.2509.12491",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4415315987",
+      "doi": "https://doi.org/10.48550/arxiv.2509.12491"
+    },
+    "updated_date": "2026-08-29T07:29:34.045763"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W4415315987",
+      "doi": "10.48550/arxiv.2509.12491",
+      "title": "Good Vibrations? A Qualitative Study of Co-Creation, Communication, Flow, and Trust in Vibe Coding",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2025-09-15",
+      "year": 2025,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 4,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://arxiv.org/abs/2509.12491",
+          "is_oa": true,
+          "version": "submittedVersion"
+        },
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.48550/arxiv.2509.12491",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4415315987",
+        "doi": "https://doi.org/10.48550/arxiv.2509.12491"
+      },
+      "updated_date": "2026-08-29T07:29:34.045763"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "key": "WPWF7A32",
+  "local_title": "DevLicOps: a framework for mitigating licensing risks in AI-generated code",
+  "local_date": "2025-08-23",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "scite.editorialNotices (title search)"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "Not found by OpenAlex title search (not yet indexed); found via Scite title search at DOI 10.48550/arxiv.2508.16853 (matches local record, no separate venue, no editorial notices). No status change."
+  ],
+  "recommended_action": "No change. Optional: backfill local DOI field with 10.48550/arxiv.2508.16853 (currently empty).",
+  "notes": []
+}

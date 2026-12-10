@@ -1,0 +1,18 @@
+{
+  "key": "59ZW4R58",
+  "local_title": "The gotchas of AI coding and vibe coding. It\u2019s all about support and maintenance",
+  "local_date": "2025-04-28",
+  "local_itemType": "preprint",
+  "local_doi": "10.31219/osf.io/kjz9t_v1",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): preprint, , 2025-05-07, DOI 10.31219/osf.io/kjz9t_v1. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

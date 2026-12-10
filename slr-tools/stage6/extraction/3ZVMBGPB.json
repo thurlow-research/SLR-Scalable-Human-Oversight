@@ -1,0 +1,39 @@
+{
+  "zotero_key": "3ZVMBGPB",
+  "stated_problem": "Code review remains a largely manual, uneven and cognitively demanding process whose core pipeline has not changed even as AI assistants reshape how code is produced. AI increases code production velocity and therefore the volume of code requiring review, turning review into a growing bottleneck, while existing AI support is fragmented across isolated tasks (reviewer recommendation, PR description generation, comment suggestion) rather than the end-to-end workflow. The authors argue stage-level improvements cannot compose because the dependencies between stages cross tool boundaries.",
+  "stated_purpose": "To review the historical evolution of code review, analyse the shift driven by LLMs and agentic AI, and present a vision for an AI-powered end-to-end code review workflow combining specialised agents with human-controlled quality gates, together with a research agenda.",
+  "study_type": "n/a",
+  "method": "n/a",
+  "population_unit": "n/a",
+  "sample_size": "n/a",
+  "ai_tool_studied": "n/a",
+  "key_finding": "Central theme: review effectiveness must be treated as an outcome of the full code review lifecycle rather than of any single stage, and under AI-accelerated production code review becomes 'the primary control surface for the quality and accountability of AI-produced code'. The proposed framework spans five coordinated stages -- PR Creation, PR Augmentation, Reviewer Selection, AI-Assisted Code Review, and PR Retrospective -- with humans retained at key decision points to preserve judgment, accountability and team-level understanding. Major conclusions: AI-accelerated production amplifies rather than mitigates existing weaknesses of PR-based review; single-stage improvements cannot on their own produce effective review across the lifecycle; and responsible adoption is blocked by open challenges in reliability, bias, privacy, automation bias, transparency and evaluation. The paper also periodises code review into five practice eras (ad hoc, formal inspection, lightweight peer review, integrated, and AI-assisted). No implementation and no empirical evaluation are reported; evaluation design is offered as a research agenda.",
+  "quantitative_anchor_verbatim": "This paper reports NO original quantitative results. Every figure in it is cited from other work and must be attributed to that source, not to this paper: \"AI coding assistants accelerate individual coding tasks by more than 50% [13]\" (S1); \"When AI assists review, PR reviewers surface more low-severity issues but not additional high-severity defects [16]\" (S1, no figure given); Fagan \"reported that inspections could detect the majority of errors before testing began, for some cases up to 80%\" [34] (S2.2); Google \"integrated FindBugs into its review process, leading to the resolution of over 1,000 issues flagged by the tool [59]\" (S2.4); \"between 40% and 51.24% of generated programs contain security flaws\" attributed to Pearce et al. [218] and Tihanyi et al. [219] (S5.1.1); the 'Lost in the Middle' U-shaped context-degradation curve attributed to Liu et al. [216] (S5.1.1).",
+  "anchor_location": "S1 Introduction; S2.2 Formal Inspection Era; S2.4 Integrated Code Review Era; S5.1.1 Bias and Inaccuracy in LLM Predictions, p.24. arXiv:2605.17548v1; located by section.",
+  "limitations_stated_by_authors": "S5.1 'Challenges, Risks and Limitations' is substantial and self-directed at the proposed framework. LLM stochasticity produces hallucinations that act as critical blockers: a fabricated false-positive vulnerability from the PR Review Agent triggers the Fix Suggestion Agent to generate an invalid patch, so the human reviewer spends cognitive effort untangling AI-generated noise -- described as 'a primary structural threat that can systematically corrupt automated remediation efforts if explicit human oversight is bypassed'. Context degradation ('Lost in the Middle') threatens the Impact Analysis Agent on large PRs, potentially miscategorising a breaking architectural change as safe; the authors state the framework must incorporate explicit token threshold warnings and mandate manual human mitigation above reliable retrieval capacity. Model opacity creates an interpretability deficit that prevents practitioners establishing trust; training bias may cause secure proprietary implementations to be flagged merely for diverging from over-represented open-source patterns, and may cause the Fix Suggestion Agent to inject known vulnerabilities. Additional named risks: inability to generalise across proprietary repositories; cascading errors and unpredictable economic costs within interconnected pipelines; transparency, accountability and privacy deficits complicating governance and data security; and excessive automation degrading human-in-the-loop oversight through automation bias, deteriorating team knowledge sharing and complicating evaluation. S5.3.3 concedes that whether better performance comes from larger context windows, hierarchical retrieval, stage-specific memory or explicit summaries is unresolved.",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "cited_figures_not_own_results",
+      "quantity": "All quantitative figures in the paper",
+      "body": "S1: >50% coding speedup [13]; S2.2: Fagan up to 80% defect detection [34]; S2.4: over 1,000 FindBugs issues at Google [59]; S5.1.1: 40%-51.24% of generated programs contain security flaws [218,219]",
+      "note": "This is a vision paper with no data collection. Every number is second-hand. The 40%-51.24% security-flaw range in particular is a synthesis of two other studies (Pearce et al.; Tihanyi et al.) and should be cited to them.",
+      "severity": "medium"
+    },
+    {
+      "type": "unquantified_claim",
+      "quantity": "\"PR reviewers surface more low-severity issues but not additional high-severity defects\"",
+      "body": "S1, cited to [16] with no figures reproduced",
+      "note": "This claim is directly relevant to the oversight-scaling argument but is asserted without numbers in this paper. If it is to be used as evidence, the underlying source [16] must be retrieved and transcribed rather than cited through this vision paper.",
+      "severity": "medium"
+    },
+    {
+      "type": "venue_status",
+      "quantity": "Publication status",
+      "body": "Zotero note: \"Submitted to ACM Transactions on Software Engineering Methodology (TOSEM). A shorter version of this work has been presented at ICSE-JAWs 2026\"",
+      "note": "Venue type is prepopulated as Preprint (unrefereed) from itemType. Accurate as of extraction -- submitted, not accepted -- but a shorter refereed version exists at ICSE-JAWs 2026. Worth re-checking before citing, and note the workshop version may differ in content.",
+      "severity": "low"
+    }
+  ]
+}

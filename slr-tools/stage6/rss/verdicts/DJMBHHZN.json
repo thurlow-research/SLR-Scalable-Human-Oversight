@@ -1,0 +1,20 @@
+{
+  "key": "DJMBHHZN",
+  "local_title": "MOSAICO: management, orchestration and supervision of AI-agent COmmunities for reliable AI in software engineering",
+  "local_date": "2025",
+  "local_itemType": "conferencePaper",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "papersflow: CEUR Workshop Proceedings, Vol-4050, paper 07, is_retracted=False."
+  ],
+  "recommended_action": "No change.",
+  "notes": [
+    "Found via papersflow (OpenAlex W7113516457, mirrored via White Rose Research Online). Already at its terminal open-proceedings venue -- no further 'publication' expected. Local record's CEUR-WS URL and the OpenAlex mirror's venue label differ cosmetically; not a status change."
+  ]
+}

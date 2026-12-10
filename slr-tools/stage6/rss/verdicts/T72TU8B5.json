@@ -1,0 +1,18 @@
+{
+  "key": "T72TU8B5",
+  "local_title": "Hedwig: dynamic autonomy for coding agents under local oversight",
+  "local_date": "2026-05-12",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "preprint_to_published",
+  "title_changed": false,
+  "evidence": [
+    "Scite (title search): matching record at DOI 10.1145/3786335.3813223, no editorial notices. Not yet indexed in OpenAlex under this DOI at sweep time."
+  ],
+  "recommended_action": "Metadata-only update: set DOI=10.1145/3786335.3813223 and itemType to the published form; add orig-type:preprint / orig-date:2026-05-12 lineage tags.",
+  "notes": []
+}

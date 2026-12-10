@@ -1,0 +1,18 @@
+{
+  "key": "HBR7QZ2C",
+  "local_title": "Designing a policy engine for agentic AI systems: from governance requirements to runtime enforcement",
+  "local_date": "2025-12-12",
+  "local_itemType": "journalArticle",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (title_search): preprint, SSRN Electronic Journal, 2025-01-01, DOI 10.2139/ssrn.5904104. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

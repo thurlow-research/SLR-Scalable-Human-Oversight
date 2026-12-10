@@ -1,0 +1,46 @@
+{
+  "key": "4AXDVW7J",
+  "local_title": "Ethical prompt engineering for AI-driven SE: evidence-informed interaction-time governance roadmap to 2030",
+  "local_date": "2026-03",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1145/3801980",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7140590150",
+    "doi": "10.1145/3801980",
+    "title": "Ethical Prompt Engineering for AI-driven SE: Evidence-informed Interaction-time Governance Roadmap to 2030",
+    "type": "article",
+    "type_crossref": "",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "date": "2026-03-26",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 1,
+    "locations": [
+      {
+        "source": "ACM Transactions on Software Engineering and Methodology",
+        "type": "journal",
+        "landing_page_url": "https://doi.org/10.1145/3801980",
+        "is_oa": false,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7140590150",
+      "doi": "https://doi.org/10.1145/3801980"
+    },
+    "updated_date": "2026-09-05T08:02:43.246662"
+  },
+  "crossref": {
+    "type": "journal-article",
+    "container_title": "ACM Transactions on Software Engineering and Methodology",
+    "published": "2026-8-21",
+    "relation": {},
+    "title": "Ethical Prompt Engineering for AI-driven SE: Evidence-informed Interaction-time Governance Roadmap to\u00a02030",
+    "is_referenced_by_count": 1,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

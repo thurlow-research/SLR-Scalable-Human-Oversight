@@ -1,0 +1,53 @@
+{
+  "key": "59ZW4R58",
+  "local_title": "The gotchas of AI coding and vibe coding. It\u2019s all about support and maintenance",
+  "local_date": "2025-04-28",
+  "local_itemType": "preprint",
+  "local_doi": "10.31219/osf.io/kjz9t_v1",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4410144555",
+    "doi": "10.31219/osf.io/kjz9t_v1",
+    "title": "The Gotchas of AI Coding and Vibe Coding. It\u2019s All About Support And Maintenance",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2025-05-07",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 6,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.31219/osf.io/kjz9t_v1",
+        "is_oa": true,
+        "version": "acceptedVersion"
+      },
+      {
+        "source": "OSF Preprints (OSF Preprints)",
+        "type": "repository",
+        "landing_page_url": "https://osf.io/kjz9t",
+        "is_oa": true,
+        "version": "submittedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4410144555",
+      "doi": "https://doi.org/10.31219/osf.io/kjz9t_v1"
+    },
+    "updated_date": "2026-08-23T07:36:19.812096"
+  },
+  "crossref": {
+    "type": "posted-content",
+    "container_title": null,
+    "published": "2025-5-8",
+    "relation": {},
+    "title": "The  Gotchas of AI Coding and Vibe Coding. It\u2019s All About Support And Maintenance",
+    "is_referenced_by_count": 6,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

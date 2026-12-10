@@ -1,0 +1,18 @@
+{
+  "key": "4AXDVW7J",
+  "local_title": "Ethical prompt engineering for AI-driven SE: evidence-informed interaction-time governance roadmap to 2030",
+  "local_date": "2026-03",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1145/3801980",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): article, ACM Transactions on Software Engineering and Methodology, 2026-03-26, DOI 10.1145/3801980. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

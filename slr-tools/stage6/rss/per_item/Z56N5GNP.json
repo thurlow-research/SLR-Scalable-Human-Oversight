@@ -1,0 +1,45 @@
+{
+  "key": "Z56N5GNP",
+  "local_title": "MapCoder: Multi-agent code generation for competitive problem solving",
+  "local_date": "2024",
+  "local_itemType": "preprint",
+  "local_doi": "10.48550/arXiv.2405.11403",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4398191938",
+    "doi": "10.48550/arxiv.2405.11403",
+    "title": "MapCoder: Multi-Agent Code Generation for Competitive Problem Solving",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2024-05-18",
+    "year": 2024,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 1,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "http://arxiv.org/abs/2405.11403",
+        "is_oa": true,
+        "version": "submittedVersion"
+      },
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.48550/arxiv.2405.11403",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4398191938",
+      "doi": "https://doi.org/10.48550/arxiv.2405.11403"
+    },
+    "updated_date": "2026-08-26T07:47:46.906454"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": []
+}

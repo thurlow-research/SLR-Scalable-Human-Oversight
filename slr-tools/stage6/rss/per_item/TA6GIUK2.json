@@ -1,0 +1,92 @@
+{
+  "key": "TA6GIUK2",
+  "local_title": "The specification as quality gate: three hypotheses on AI-assisted code review",
+  "local_date": "2026-03-26",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W7143396605",
+    "doi": "10.48550/arxiv.2603.25773",
+    "title": "The Specification as Quality Gate: Three Hypotheses on AI-Assisted Code Review",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2026-03-26",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.48550/arxiv.2603.25773",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7143396605",
+      "doi": "https://doi.org/10.48550/arxiv.2603.25773"
+    },
+    "updated_date": "2026-07-28T07:46:37.118299"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W7143396605",
+      "doi": "10.48550/arxiv.2603.25773",
+      "title": "The Specification as Quality Gate: Three Hypotheses on AI-Assisted Code Review",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-03-26",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.48550/arxiv.2603.25773",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7143396605",
+        "doi": "https://doi.org/10.48550/arxiv.2603.25773"
+      },
+      "updated_date": "2026-07-28T07:46:37.118299"
+    },
+    {
+      "openalex_id": "W7144391277",
+      "doi": "",
+      "title": "The Specification as Quality Gate: Three Hypotheses on AI-Assisted Code Review",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-03-26",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "http://arxiv.org/abs/2603.25773",
+          "is_oa": true,
+          "version": "submittedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7144391277"
+      },
+      "updated_date": "2026-08-26T07:47:46.906454"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "key": "5DI9B43K",
+  "local_title": "Towards verified code reasoning by LLMs",
+  "local_date": "2025-09-30",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "preprint_to_published",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex: conference-paper at 'Proceedings of the 2026 ACM SIGPLAN International Workshop on Principles of Agentic Engineering', DOI 10.1145/3819802.3820578, 2026-06-11. No editorial notices (Scite, checked by DOI). Title similarity to local record: 1.0."
+  ],
+  "recommended_action": "Metadata-only update: DOI=10.1145/3819802.3820578, date=2026-06-11, itemType -> conference-paper; add orig-type:preprint / orig-date:2025-09-30 lineage tags.",
+  "notes": []
+}

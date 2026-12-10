@@ -1,0 +1,46 @@
+{
+  "key": "5VTAJISY",
+  "local_title": "Human-In-the-loop software development agents",
+  "local_date": "2025",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/ICSE-SEIP66354.2025.00036",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4413360415",
+    "doi": "10.1109/icse-seip66354.2025.00036",
+    "title": "Human-In-The-Loop Software Development Agents",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2025-04-27",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 19,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1109/icse-seip66354.2025.00036",
+        "is_oa": false,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4413360415",
+      "doi": "https://doi.org/10.1109/icse-seip66354.2025.00036"
+    },
+    "updated_date": "2026-08-22T07:34:49.880490"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "2025 IEEE/ACM 47th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+    "published": "2025-4-27",
+    "relation": {},
+    "title": "Human-In-The-Loop Software Development Agents",
+    "is_referenced_by_count": 23,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

@@ -1,0 +1,38 @@
+{
+  "zotero_key": "2KPHQ5IV",
+  "stated_problem": "Vibe coding produces correct, executable code quickly but leaves no record of the structural commitments, dependencies or evidence behind it, so reviewers cannot determine what invariants were assumed, what changed, or why a regression occurred. The authors frame this as a control failure rather than a generation failure: code plus chat history performs 'dimension collapse', flattening system topology into low-dimensional text and leaving systems opaque and fragile under change.",
+  "stated_purpose": "To propose Agentic Consensus, a paradigm in which a consensus layer C -- an operable world model represented as a typed property graph -- replaces code as the primary artifact of engineering, and to argue that evaluation must shift from code correctness to alignment fidelity, consensus entropy and intervention distance.",
+  "study_type": "n/a",
+  "method": "n/a",
+  "population_unit": "n/a",
+  "sample_size": "n/a",
+  "ai_tool_studied": "n/a",
+  "key_finding": "Central theme: meaningful human control over AI-generated code requires a primary artifact that encodes structural commitments, which code and chat history cannot. The authors argue reviewers are 'progressively demoted to rubber-stamping opacity' as agent throughput scales, and that process overhead (tickets, documentation, review rituals) are external patches on a structural deficiency. Their proposal makes the typed property graph C the primary artifact, with executable artifacts derived via a realize operator and rehydrated via an inverse operator, evidence linked directly to structural claims, and under-specification surfaced as measurable consensus entropy rather than a silent guess. Major conclusions: round-trip consistency should be treated as a monitored soft invariant rather than exact isomorphism; ambiguity should escalate to human input instead of silent reinterpretation; and better models will not dissolve the problem, because it is one of human legibility, not model capability. Two worked failure cases (a silent regression and an A/B feature-leakage experiment) are used illustratively. No implementation or empirical evaluation is reported; benchmark task families are proposed as future work.",
+  "quantitative_anchor_verbatim": "This paper reports NO original quantitative results. Figures appearing in it are cited from other work and should be attributed to those sources, not to this paper: \"AIDev's large-scale dataset of 456,000 agent-produced PRs reveals that agent changes are accepted significantly less often than human ones [17]\" (S2); \"FeatureBench exposes a major gap (11% on multi-commit features vs. 74% on SWE-bench [29])\" (S2). The illustrative scenarios in S4 contain invented figures for a hypothetical case (e.g. \"Treatment has 13 features; control has 12\", \"4 days, 3 wasted training cycles\", \"2-3 weeks in production\"); these are narrative illustrations, not measurements, and must not be cited as evidence.",
+  "anchor_location": "S2 Related Work (cited third-party figures); S4.1-4.2 illustrative scenarios (hypothetical figures). arXiv:2604.17883v1; TXT lacks stable page numbers, located by section.",
+  "limitations_stated_by_authors": "S6.2 Limitations, in two areas. Runtime risks: the approach requires careful governance including access control over C, redaction for sharing, and escape hatches for low-friction work; agents may hallucinate structure, which should surface as high-entropy regions and be blocked by required evidence; evidence itself is fallible (flaky tests, noisy traces, false-positive static analyses), so each evidence link should carry a confidence weight and contradictory evidence should surface as explicit inconsistency rather than be silently resolved. Progressive adoption: for large legacy systems full rehydration is intractable, so the rehydrate operator must bootstrap incrementally, covering critical modules first, with uncovered regions marked. S3.2.2 additionally states that tuning the structural-drift threshold 'remains open', balancing interruption cost against the risk of silently misattributing intent. S6.1 concedes that imposing graph schemas too early is a real constraint on early-stage exploratory work.",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "cited_figures_not_own_results",
+      "quantity": "456,000 agent-produced PRs; 11% vs 74% benchmark gap",
+      "body": "S2 Related Work attributes these to AIDev [17] and FeatureBench [29] respectively",
+      "note": "Both figures are transcribed from other papers, not measured here. This item is a position/vision piece with no original data. Citing either number to this paper would misattribute it.",
+      "severity": "medium"
+    },
+    {
+      "type": "record_metadata_anomaly",
+      "quantity": "Publication year",
+      "body": "Document carries unedited ACM submission-template placeholders: \"Conference acronym 'XX, Woodstock, NY\", \"(c) 2018 Copyright held by the owner/author(s)\", \"ACM ISBN 978-1-4503-XXXX-X/2018/06\", and an ACM Reference Format dated 2018.",
+      "note": "The arXiv stamp reads arXiv:2604.17883v1 [cs.SE] 20 Apr 2026 and Zotero records 2026-04-20. The embedded 2018 dates are template boilerplate, not a real publication year. Flagged so the 2018 strings are not mistaken for a version history or an earlier release.",
+      "severity": "low"
+    },
+    {
+      "type": "contribution_type_tension",
+      "quantity": "Contribution type = Design-only framework (prepopulated from cal:human:facet:design-only)",
+      "note": "The paper self-describes as making four arguments and proposing benchmark task families; it specifies no buildable thresholds or decision procedure and reports no instantiation. On the form ladder it sits closer to Position or vision than to Design-only framework. Prepopulated value retained per protocol (Read me A16: copy the adjudicated tag, do not re-decide); flagged for your call.",
+      "severity": "low"
+    }
+  ]
+}

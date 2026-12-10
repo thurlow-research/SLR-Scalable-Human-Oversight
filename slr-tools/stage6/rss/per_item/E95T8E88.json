@@ -1,0 +1,118 @@
+{
+  "key": "E95T8E88",
+  "local_title": "What to cut? Predicting unnecessary methods in agentic code generation",
+  "local_date": "2026-02-19",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W7130762456",
+    "doi": "",
+    "title": "What to Cut? Predicting Unnecessary Methods in Agentic Code Generation",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2026-02-19",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "http://arxiv.org/abs/2602.17091",
+        "is_oa": true,
+        "version": "submittedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7130762456"
+    },
+    "updated_date": "2026-08-26T07:47:46.906454"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W7130762456",
+      "doi": "",
+      "title": "What to Cut? Predicting Unnecessary Methods in Agentic Code Generation",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-02-19",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "http://arxiv.org/abs/2602.17091",
+          "is_oa": true,
+          "version": "submittedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7130762456"
+      },
+      "updated_date": "2026-08-26T07:47:46.906454"
+    },
+    {
+      "openalex_id": "W7172005470",
+      "doi": "10.1145/3793302.3793591",
+      "title": "What to Cut? Predicting Unnecessary Methods in Agentic Code Generation",
+      "type": "conference-paper",
+      "type_crossref": "",
+      "venue": "",
+      "date": "2026-04-13",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "",
+          "type": "",
+          "landing_page_url": "https://doi.org/10.1145/3793302.3793591",
+          "is_oa": true,
+          "version": "publishedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7172005470",
+        "doi": "https://doi.org/10.1145/3793302.3793591"
+      },
+      "updated_date": "2026-08-01T09:00:35.917206"
+    },
+    {
+      "openalex_id": "W7130687589",
+      "doi": "10.48550/arxiv.2602.17091",
+      "title": "What to Cut? Predicting Unnecessary Methods in Agentic Code Generation",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-02-19",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.48550/arxiv.2602.17091",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7130687589",
+        "doi": "https://doi.org/10.48550/arxiv.2602.17091"
+      },
+      "updated_date": "2026-08-16T07:02:28.622633"
+    }
+  ]
+}

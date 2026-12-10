@@ -1,0 +1,18 @@
+{
+  "key": "22JBEZNK",
+  "local_title": "Non-programmers assessing AI-generated code: a case study of business users analyzing data",
+  "local_date": "2025-10-07",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/VL-HCC65237.2025.00044",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2025-10-07, DOI 10.1109/vl-hcc65237.2025.00044. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

@@ -1,0 +1,18 @@
+{
+  "key": "VG6CIDQW",
+  "local_title": "Lumen: developer agency through transparent context control in AI-assisted programming",
+  "local_date": "2025-11-10",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/CASCON66301.2025.00024",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2025-11-10, DOI 10.1109/cascon66301.2025.00024. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

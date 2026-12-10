@@ -1,0 +1,16 @@
+{
+  "key": "XH58CVEM",
+  "local_title": "How to review code written by AI",
+  "local_date": "2025",
+  "local_itemType": "journalArticle",
+  "local_doi": "",
+  "retraction_checked_via": [],
+  "retracted": false,
+  "category": "could_not_determine",
+  "title_changed": false,
+  "evidence": [],
+  "recommended_action": "Could not determine -- see notes.",
+  "notes": [
+    "'How to review code written by AI' -- local record has itemType journalArticle but NO DOI, NO url, and only a bare year (2025), no publicationTitle. Not found in OpenAlex, Scite (title search), or papersflow under this title. The record itself lacks enough identifying metadata to run this check; likely mis-typed grey-lit (blog/newsletter) rather than a journal article. Recommend Scott attach a source URL before the next sweep."
+  ]
+}

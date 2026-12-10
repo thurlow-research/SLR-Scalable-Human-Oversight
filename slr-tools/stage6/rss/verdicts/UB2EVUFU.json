@@ -1,0 +1,18 @@
+{
+  "key": "UB2EVUFU",
+  "local_title": "Self-organizing multi-agent systems for continuous software development",
+  "local_date": "2026-03-26",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex/Scite: TheBotCompany \u2014 still arXiv-only. Local title is a truncated form (drops the 'TheBotCompany:' lead) and local DOI field is empty though a DOI resolves cleanly (10.48550/arxiv.2603.25928)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

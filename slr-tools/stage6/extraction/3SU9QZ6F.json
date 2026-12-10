@@ -1,0 +1,55 @@
+{
+  "zotero_key": "3SU9QZ6F",
+  "stated_problem": "Testing, code review and quality metrics are organised around whether software works, and so catch errors of commission. They are not calibrated to catch code that keeps executing, returns a value and reports success while silently violating guarantees it was meant to maintain. The author argues AI-assisted development increases the prevalence and consistency of exactly this fail-soft class, because RLHF-style optimisation penalises a crash far more than a degraded-but-returning result.",
+  "stated_purpose": "To introduce the Reward-Shaped Failure Hypothesis as a structural account of fail-soft behaviour in AI-assisted code, to define failure truthfulness as a system property distinct from correctness, and to present and empirically evaluate AIRA, a 15-check deterministic inspection framework targeting that failure class.",
+  "study_type": "Observational",
+  "method": "Tool construction plus three empirical studies using a deterministic parser-backed static analysis engine (with optional LLM augmentation treated as enrichment, not ground truth). Study 1: environment audit of a six-system anonymised enterprise AI-assisted development environment, plus an anchor-surface comparison against a cloud LLM evaluator. Study 2: rebuilt balanced public-corpus pilot, 300 AI-attributed vs 300 human-authored files. Study 3: stricter matched-control replication, 955 AI-attributed vs 955 human-control files, matched on language, file-size band and size decile, with a four-file-per-repository cap. Outcome measure is high-severity findings per file. The author states Study 3 'improves control construction but remains observational'.",
+  "population_unit": "Source files. Study 1: files in six systems of one enterprise AI-assisted development environment. Studies 2-3: public-corpus files attributed to AI agents versus human-authored controls, across JavaScript, Python and TypeScript. Unit of analysis = the individual source file; findings are reported as high-severity findings per file.",
+  "sample_size": "Study 1: 4,120 findings across 1,643 files across six systems. Study 2: 600 files (300 AI-attributed spanning 126 repositories vs 300 human-control spanning 21 repositories). Study 3: 955 files per arm (1,910 total), reduced from a targeted 1,000 per arm by a four-file repository cap and scanner filtering.",
+  "ai_tool_studied": "AIRA (the author's own open-source scanner) is the instrument. The code under audit is AI-attributed code from unspecified coding agents; the paper does not name the generating assistants. A cloud LLM evaluator is used as a secondary comparator but is not named.",
+  "key_finding": "Under increasingly strict matched comparison, AI-attributed code shows a higher rate of high-severity fail-soft findings than human-authored controls: 0.435 versus 0.242 high-severity findings per file, a 1.80x differential, with the same direction in JavaScript, Python and TypeScript. The earlier 600-file pilot showed a smaller 1.32x overall differential but a much larger 3.18x JavaScript differential. A cloud LLM evaluator applied to the same surfaces under-reported findings at a 44:1 ratio relative to the deterministic scanner, which the author reads as the evaluation layer exhibiting the same suppression pattern it is meant to detect. The author is explicit that the hypothesis is supported as a real but conditional pattern rather than a uniform field-wide law, and that the replicated claim is specifically about high-severity fail-soft patterns, not about AI code failing every check more often.",
+  "quantitative_anchor_verbatim": "\"AI-attributed files show 0.435 high-severity findings per file versus 0.242 in human controls, a 1.80x excess, with the same direction observed in JavaScript, Python, and TypeScript\" (Abstract; restated in S8). \"A secondary comparison using a cloud LLM evaluator produced findings at a 44:1 ratio below the deterministic scanner\" (Abstract). \"a rebuilt balanced 600-file corpus pilot (300 AI-attributed vs. 300 human-authored) showing a 1.32x overall and 3.18x JavaScript high-severity differential\" (S1.1 Contributions). \"Study 1 results - 4,120 findings across 1,643 files in a six-system enterprise AI-assisted development environment\" (S8). \"the agent-attributed arm spans 126 repositories versus 21 for the human-control arm\" (S7). \"955 files per arm, not the originally targeted 1,000 files per arm\" (S7). Framework size: \"a 15-check inspection framework\"; \"Two checks (C07, C12) require human review\" (S4.1). Cited from other work, not measured here: \"runtime errors dominate at 62.6% versus 37.4% compile-time failures\" [MSR, 2026] (S3).",
+  "anchor_location": "Abstract, p.1; S1.1 Contributions, p.2; S4.1 Design Principles, p.5; S7 Limitations, pp.15-16; S8 Conclusion, p.16. arXiv:2604.17587v1; page numbers as printed in the preprint.",
+  "limitations_stated_by_authors": "S7 Limitations, unusually complete. Cross-file and repo-level semantic reasoning is weaker than single-file structural detection, so findings are per-file and miss emergent cross-module patterns. The framework cannot determine that AI wrote the flagged code -- it measures patterns, not authorship. A PASS result does not mean a system is safe. LLM-assisted scans at repo scale can become optimistic or lossy when prompts are truncated, so the deterministic engine is the appropriate research baseline. Severity ratings are heuristic and not every flagged pattern is a defect in context; human review is always required before remediation. Study 1 is an environment audit rather than a randomly sampled population estimate, is the environment in which the hypothesis originated, and had one remediated candidate system excluded before scanning, so it is best read as operational characterisation rather than comparative proof. Study 2 is file-balanced but not repo-balanced (126 vs 21 repositories), with the TypeScript comparison particularly sensitive to control-side hotspot concentration, and should be read as a directional precursor. Study 3 remains observational, fell short of its 1,000-file-per-arm target, and is matched on language, file-size band and size decile but not on domain, framework or system-role variables. Checks C07 and C12 remain human-review-only by design.",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "attribution_not_authorship",
+      "quantity": "1.80x high-severity differential between AI-attributed and human-control files",
+      "body": "S7: \"The framework cannot determine that AI wrote the flagged code. The hypothesis predicts a higher rate of these patterns in AI-assisted codebases; aira measures the patterns, not the authorship.\"",
+      "note": "The AI arm is ATTRIBUTED, not verified as AI-authored. The headline 1.80x therefore compares a proxy-labelled population against controls, not confirmed AI output against confirmed human output. Any citation should say 'AI-attributed' rather than 'AI-generated'.",
+      "severity": "high"
+    },
+    {
+      "type": "figure_varies_by_study",
+      "quantity": "AI-vs-human high-severity differential",
+      "body": "Study 2 (600 files): 1.32x overall, 3.18x JavaScript. Study 3 (1,910 files): 1.80x overall.",
+      "note": "Three different multipliers are available in this paper for what reads as the same claim. The 3.18x JavaScript figure is the most striking and the least defensible: it comes from the pilot the author himself says is repo-imbalanced (126 vs 21 repositories) and 'should still be interpreted as a directional precursor rather than the final corpus estimate'. Cite 1.80x from Study 3, not 3.18x.",
+      "severity": "high"
+    },
+    {
+      "type": "qualifies_zotero_note",
+      "quantity": "1.8x rate vs human controls",
+      "note": "dissertation-input note is accurate on the multiplier and correctly attributes it to the matched replication. Two qualifications the note omits: the measure is high-severity findings PER FILE (0.435 vs 0.242), not a detection rate over incidents; and the author explicitly narrows the claim in S8 -- 'The strongest replicated evidence is not that AI-attributed code fails every check more often; it is that AI-attributed code shows higher rates of high-severity fail-soft patterns'.",
+      "zotero_notes": [
+        "dissertation-input (high/practice, batch sweep 2026-08-16)"
+      ],
+      "severity": "medium"
+    },
+    {
+      "type": "sample_short_of_target",
+      "quantity": "955 files per arm",
+      "body": "S7: \"The final strict comparison is 955 files per arm, not the originally targeted 1,000 files per arm, because a four-file repository cap and scanner filtering reduced the analyzable matched subset.\"",
+      "note": "Recorded because the shortfall is attributable to filtering that could interact with the outcome measure, and the author discloses it rather than reporting the target.",
+      "severity": "low"
+    },
+    {
+      "type": "cited_figure_not_own_result",
+      "quantity": "62.6% runtime vs 37.4% compile-time failures",
+      "body": "S3 Related Work, attributed to [MSR, 2026]",
+      "note": "Cited from another paper, not measured here. Do not attribute to AIRA.",
+      "severity": "low"
+    }
+  ]
+}

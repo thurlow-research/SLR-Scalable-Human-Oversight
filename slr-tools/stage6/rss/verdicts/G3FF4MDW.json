@@ -1,0 +1,18 @@
+{
+  "key": "G3FF4MDW",
+  "local_title": "AgentCoder: Multi-agent-based code generation with iterative testing and optimisation",
+  "local_date": "2023",
+  "local_itemType": "preprint",
+  "local_doi": "10.48550/arXiv.2312.13010",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex/Scite: AgentCoder \u2014 OpenAlex shows only the arXiv preprint (no journal/conference record found)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

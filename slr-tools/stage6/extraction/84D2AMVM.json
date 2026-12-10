@@ -1,0 +1,49 @@
+{
+  "zotero_key": "84D2AMVM",
+  "stated_problem": "Human-in-the-loop approaches are proposed as a core safeguard for higher-risk AI decision-making, and instruments such as the EU AI Act and the UK ICO toolkit require that overseers be competent, engaged, critical and able to challenge outputs. But implementation-level guidance -- standards and best practices that would make those requirements operational -- is currently limited. Meanwhile a long research history on what undercuts human judgement and the incentive to act on it has largely not been integrated into AI governance, a gap the author argues could frustrate governance implementation entirely.",
+  "stated_purpose": "To examine to what extent the current state of knowledge enables definition of the factors and mitigations necessary for effective implementation of HITL approaches, by surveying research on internal (individual) and external (structural and contextual) factors in human decision-making and assessing its relevance to AI oversight.",
+  "study_type": "n/a",
+  "method": "n/a",
+  "population_unit": "n/a",
+  "sample_size": "n/a",
+  "ai_tool_studied": "n/a",
+  "key_finding": "Central theme: whether a human in the loop constitutes real oversight depends on conditions that current governance instruments do not specify, and the relevant evidence already exists in decision-making research but has not been imported. The author identifies six factor families -- complacency, persuasion, workload, conformity, unequal treatment of different kinds of error, and organizational policies and norms that deter thorough review or challenge of AI recommendations -- and argues governance must impose minimum requirements on both the overseer and the context in which they work and are assessed. Two structural arguments are distinctive. First, the AI overseer is unusually disempowered relative to a supervisor of humans: the AI is impervious to consequences, human and AI are often subject to parallel performance analyses set by outsiders, and the tool was typically adopted to substitute capital for labour, so the overseer's own role is what the system is meant to reduce. Second, both overseer and management may treat the AI as the dominant technical expert, which combined with observed moves toward employing lower-skill staff alongside AI produces deference rather than challenge. On conformity the author notes informational influence may persist in human-AI settings even where normative influence weakens, citing evidence that people weight algorithmic advice more heavily than human advice. The conclusion is that current knowledge supports only a first step, and that delaying operational requirements risks widespread but ineffective HITL implementations.",
+  "quantitative_anchor_verbatim": "This paper reports NO original data. It is a literature synthesis. Cited figures from other work, principally Asch's conformity experiments: \"Over half the test subjects conformed with an erroneous group response at least once. Additionally, over 10% of test subjects chose a 'compromise' answer between the obviously correct answer and the majority answer\"; \"25% of Asch's subjects maintained their independence throughout the main experiment\" (S2.1). Also cited without figures: that people give greater weight to algorithmic than human advice for visual estimation and forecasting tasks [15]; that overall conformity levels have decreased since Asch's time with modest culture and gender differences [16]. No figures in this paper are citable as evidence about AI oversight specifically -- all human-subject results are drawn from human-human or pre-AI automation contexts.",
+  "anchor_location": "Abstract, p.107; S1.1 governance instruments (EU AI Act, NIST AI RMF, UK ICO toolkit), pp.108-109; S1.3 The Overseer's Context, p.109; S2.1 Conformity and Asch figures, pp.110-111; S3.2 Gaps and Future Research Areas, p.119; S4 Conclusions, p.120; S5 Appendix: Methods. HCII 2024, LNCS 15382, pp.107-123, DOI 10.1007/978-3-031-76827-9_7.",
+  "limitations_stated_by_authors": "No dedicated limitations section; constraints are stated inline and in S3.2. Scope exclusions: AI system design is 'largely beyond the scope of this work'; examination of common threads underlying the three research traditions surveyed is 'beyond the scope of a paper on governance implementation', and the author explicitly writes 'Recognizing these limitations, this paper focusses on impacts while attempting to respect the vocabulary specific to each research area'. S3.2 states the real-world effectiveness of the proposed mitigations 'need to be assessed, and appropriate modifications proposed', that there is 'an urgent need for evaluation approaches useful in selecting promising overseer candidates', that decision-theory research must be 'expanded to develop experimentally validated guidelines', and that classifying HITL role complexity and risk requires a systematic approach 'grounded in reproducible research results'. S4 concludes that 'many gaps remain and current findings represent only a first step'. The author also notes that generational decline in conformity levels 'complicates comparisons between studies'. The Appendix describes the method as 'a modified legal research approach', not a systematic review protocol.",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "evidence_transferred_across_domains",
+      "quantity": "All factor evidence (conformity, complacency, persuasion, error asymmetry)",
+      "body": "S2 surveys human-human conformity research (Asch, 1950s), earlier human-automation research, and behavioural economics; S1.3 draws on a fighter-pilot simulator example and structured anecdotal evidence about lower-skill staffing.",
+      "note": "Every empirical claim is imported from human-human or pre-AI automation settings and argued to be relevant by analogy. The author is transparent about this -- the paper's stated purpose is to assess 'potential relevance' and it 'reveals gaps' -- but the resulting factor list is a hypothesis set, not measured AI-oversight risk factors. Cite it as a framework for what to ask, never as evidence that these factors operate at any particular magnitude in AI code review.",
+      "severity": "high"
+    },
+    {
+      "type": "note_slightly_incomplete",
+      "quantity": "Factor list",
+      "body": "Abstract: \"Factors identified as relevant include: complacency, persuasion, workload, conformity, unequal treatment of different kinds of error, and organizational polices and norms which may deter thorough review and human challenge of AI recommendations.\"",
+      "note": "The dissertation-input note records four factors (complacency, workload, conformity, unequal error treatment) but omits persuasion and organisational policies/norms. The latter two are the most directly relevant to an organisational survey -- the paper's argument that org policy and performance measurement can themselves deter challenge is the part closest to a governance instrument. Worth adding to the note.",
+      "zotero_notes": [
+        "dissertation-input (high/theory, batch sweep 2026-08-16)"
+      ],
+      "severity": "medium"
+    },
+    {
+      "type": "non_systematic_method",
+      "quantity": "Literature coverage",
+      "body": "S5 Appendix: Methods: \"A modified legal research approach was taken. This reflects the breadth of disciplines and materials involved in addressing the core research question\".",
+      "note": "Contribution type prepopulates as Literature review, but the method is a modified legal research approach rather than a systematic or scoping review -- no search strings, databases, inclusion criteria, or screening counts are reported. Coverage is selective by design. This does not undermine the synthesis, but it means the factor list is not claimed to be exhaustive and absence of a factor implies nothing.",
+      "severity": "medium"
+    },
+    {
+      "type": "anecdotal_evidence_flagged",
+      "quantity": "Deskilling and lower-skill staffing alongside AI",
+      "body": "S1.3: \"Structured anecdotal evidence suggests that the introduction of AI tools has in some cases already coincided with a move to employing lower-skill humans to work with the AI. This is despite concerns among those subject to the AI's decisions that... the lower-skill employees simply defer to the AI [11].\"",
+      "note": "Directly on-theme for the oversight-scaling argument -- widening the reviewer pool to less-skilled staff who then defer -- but the author labels it 'structured anecdotal evidence' and attributes it to a single source. Treat as a hypothesis worth testing in an organisational survey, not as an established finding.",
+      "severity": "medium"
+    }
+  ]
+}

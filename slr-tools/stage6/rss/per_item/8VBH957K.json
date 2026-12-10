@@ -1,0 +1,38 @@
+{
+  "key": "8VBH957K",
+  "local_title": "Agentic Rubrics as Contextual Verifiers for SWE Agents",
+  "local_date": "2026-01-07",
+  "local_itemType": "preprint",
+  "local_doi": "10.48550/arXiv.2601.04171",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7119533988",
+    "doi": "10.48550/arxiv.2601.04171",
+    "title": "Agentic Rubrics as Contextual Verifiers for SWE Agents",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2026-01-07",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.48550/arxiv.2601.04171",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7119533988",
+      "doi": "https://doi.org/10.48550/arxiv.2601.04171"
+    },
+    "updated_date": "2026-07-28T07:46:37.118299"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": []
+}

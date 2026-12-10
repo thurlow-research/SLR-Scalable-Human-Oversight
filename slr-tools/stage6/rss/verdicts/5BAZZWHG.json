@@ -1,0 +1,18 @@
+{
+  "key": "5BAZZWHG",
+  "local_title": "\"I'm not reading all of that\": understanding software engineers' level of cognitive engagement with agentic coding assistants",
+  "local_date": "2026-03-15",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "scite.editorialNotices (title search)"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "Not found by OpenAlex title search (not yet indexed); found via Scite title search at DOI 10.48550/arxiv.2603.14225 (matches local record, no separate venue, no editorial notices). No status change."
+  ],
+  "recommended_action": "No change. Optional: backfill local DOI field with 10.48550/arxiv.2603.14225 (currently empty).",
+  "notes": []
+}

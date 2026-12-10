@@ -1,0 +1,18 @@
+{
+  "key": "YBHHYR4P",
+  "local_title": "Do users write more insecure code with AI assistants?",
+  "local_date": "2023-11-15",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1145/3576915.3623157",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2023-11-15, DOI 10.1145/3576915.3623157. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

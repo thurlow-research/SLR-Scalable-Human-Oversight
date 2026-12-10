@@ -1,0 +1,102 @@
+{
+  "key": "MFSZPSPU",
+  "local_title": "Towards a human-in-the-loop framework for reliable patch evaluation using an LLM-as-a-judge",
+  "local_date": "2025-11-14",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W4416335858",
+    "doi": "10.1145/3786175.3788348",
+    "title": "Towards a Human-in-the-Loop Framework for Reliable Patch Evaluation Using an LLM-as-a-Judge",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2026-04-12",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1145/3786175.3788348",
+        "is_oa": true,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "http://arxiv.org/abs/2511.10865",
+        "is_oa": true,
+        "version": "submittedVersion"
+      },
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.48550/arxiv.2511.10865",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4416335858",
+      "doi": "https://doi.org/10.1145/3786175.3788348"
+    },
+    "updated_date": "2026-08-26T07:47:46.906454"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "Proceedings of the 1st International Workshop on AI for Software Quality Evaluation - Judgment, Metrics, Benchmarks, and Beyond",
+    "published": "2026-4-12",
+    "relation": {},
+    "title": "Towards a Human-in-the-Loop Framework for Reliable Patch Evaluation Using an LLM-as-a-Judge",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W4416335858",
+      "doi": "10.1145/3786175.3788348",
+      "title": "Towards a Human-in-the-Loop Framework for Reliable Patch Evaluation Using an LLM-as-a-Judge",
+      "type": "conference-paper",
+      "type_crossref": "",
+      "venue": "",
+      "date": "2026-04-12",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "",
+          "type": "",
+          "landing_page_url": "https://doi.org/10.1145/3786175.3788348",
+          "is_oa": true,
+          "version": "publishedVersion"
+        },
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "http://arxiv.org/abs/2511.10865",
+          "is_oa": true,
+          "version": "submittedVersion"
+        },
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.48550/arxiv.2511.10865",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4416335858",
+        "doi": "https://doi.org/10.1145/3786175.3788348"
+      },
+      "updated_date": "2026-08-26T07:47:46.906454"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "key": "6ZW9QNQH",
+  "local_title": "Position: vibe coding needs vibe reasoning: improving vibe coding with formal verification",
+  "local_date": "October 9, 2025",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1145/3759425.3763390",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2025-10-09, DOI 10.1145/3759425.3763390. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": [
+    "KNOWN DEFECT: free-text `date` field ('October 9, 2025') breaks positional year extraction. Report only, per instructions -- do not fix in this pass."
+  ]
+}

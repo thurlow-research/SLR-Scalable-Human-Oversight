@@ -1,0 +1,18 @@
+{
+  "key": "UW2R6BBJ",
+  "local_title": "Secure AI-SDLC for critical infrastructure: operationalizing the NIST AI RMF with evidence-driven controls",
+  "local_date": "2025-12-22",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/ICCA66035.2025.11430939",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2025-12-22, DOI 10.1109/icca66035.2025.11430939. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

@@ -1,0 +1,18 @@
+{
+  "key": "PDYJGF2R",
+  "local_title": "The hidden risks of\u00a0LLM-generated web application code: a security-centric evaluation of\u00a0code generation capabilities in\u00a0large language models",
+  "local_date": "2026",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1007/978-3-032-13714-2_3",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, Lecture notes in computer science, 2025-12-13, DOI 10.1007/978-3-032-13714-2_3. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

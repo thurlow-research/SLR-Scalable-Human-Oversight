@@ -1,0 +1,23 @@
+{
+  "zotero_key": "Z56N5GNP",
+  "stated_problem": "",
+  "stated_purpose": "",
+  "key_finding": "Central theme (from a 162-character Zotero abstract stub, not a published abstract): multi-agent code generation replicating the human programming cycle via retrieval, planning, coding and debugging agents. NOTE: the Zotero abstract is a one-line editorial summary rather than the paper's abstract, so even the abstract-only reading is thin.",
+  "abstract_figures_not_transcribed": "Zotero abstract is a 162-char stub ('Multi-agent code generation replicating the human programming cycle via retrieval, planning, coding, and debugging agents. Cited by ~331 (as reported 2026-08-26).'), not the published abstract. Stated problem/purpose left blank rather than invented from a stub.",
+  "study_type": "",
+  "method": "",
+  "population_unit": "",
+  "sample_size": "",
+  "ai_tool_studied": "",
+  "quantitative_anchor_verbatim": "",
+  "anchor_location": "",
+  "limitations_stated_by_authors": "",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Abstract only",
+  "discrepancies": [],
+  "_provenance": {
+    "attachment_key": null,
+    "attachment_choice": "no TXT child attachment",
+    "reason": "Extraction basis set to Abstract only; full-text fields left blank per protocol."
+  }
+}

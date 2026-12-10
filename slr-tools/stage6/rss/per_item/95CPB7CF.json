@@ -1,0 +1,127 @@
+{
+  "key": "95CPB7CF",
+  "local_title": "Beyond the 'diff': addressing agentic entropy in agentic software development",
+  "local_date": "2026-03-03",
+  "local_itemType": "journalArticle",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W7155047279",
+    "doi": "10.48550/arxiv.2604.16323",
+    "title": "Beyond the 'Diff': Addressing Agentic Entropy in Agentic Software Development",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2026-03-03",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.48550/arxiv.2604.16323",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7155047279",
+      "doi": "https://doi.org/10.48550/arxiv.2604.16323"
+    },
+    "updated_date": "2026-07-28T07:46:37.118299"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W7155047279",
+      "doi": "10.48550/arxiv.2604.16323",
+      "title": "Beyond the 'Diff': Addressing Agentic Entropy in Agentic Software Development",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-03-03",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.48550/arxiv.2604.16323",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7155047279",
+        "doi": "https://doi.org/10.48550/arxiv.2604.16323"
+      },
+      "updated_date": "2026-07-28T07:46:37.118299"
+    },
+    {
+      "openalex_id": "W7155208463",
+      "doi": "10.5281/zenodo.19700281",
+      "title": "Beyond the 'Diff': Addressing Agentic Entropy in Agentic Software Development",
+      "type": "conference-paper",
+      "type_crossref": "",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-04-13",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "Zenodo (CERN European Organization for Nuclear Research)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.5281/zenodo.19700281",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7155208463",
+        "doi": "https://doi.org/10.5281/zenodo.19700281"
+      },
+      "updated_date": "2026-07-29T14:22:42.915294"
+    },
+    {
+      "openalex_id": "W7155162480",
+      "doi": "10.5281/zenodo.19700282",
+      "title": "Beyond the 'Diff': Addressing Agentic Entropy in Agentic Software Development",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-04-13",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://arxiv.org/abs/2604.16323",
+          "is_oa": true,
+          "version": "submittedVersion"
+        },
+        {
+          "source": "Zenodo (CERN European Organization for Nuclear Research)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.5281/zenodo.19700282",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7155162480",
+        "doi": "https://doi.org/10.5281/zenodo.19700282"
+      },
+      "updated_date": "2026-08-26T07:47:46.906454"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "key": "I6FZ5GD2",
+  "local_title": "Illuminating LLM coding agents: visual analytics for deeper understanding and enhancement",
+  "local_date": "2025-08-18",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W4414489483",
+    "doi": "10.1109/tvcg.2026.3694444",
+    "title": "Illuminating LLM Coding Agents: Visual Analytics for Deeper Understanding and Enhancement",
+    "type": "article",
+    "type_crossref": "",
+    "venue": "IEEE Transactions on Visualization and Computer Graphics",
+    "date": "2026-05-19",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "IEEE Transactions on Visualization and Computer Graphics",
+        "type": "journal",
+        "landing_page_url": "https://doi.org/10.1109/tvcg.2026.3694444",
+        "is_oa": false,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "PubMed",
+        "type": "repository",
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/42154682",
+        "is_oa": false,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "http://arxiv.org/abs/2508.12555",
+        "is_oa": true,
+        "version": "submittedVersion"
+      },
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.48550/arxiv.2508.12555",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4414489483",
+      "doi": "https://doi.org/10.1109/tvcg.2026.3694444",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/42154682"
+    },
+    "updated_date": "2026-08-26T07:47:46.906454"
+  },
+  "crossref": {
+    "type": "journal-article",
+    "container_title": "IEEE Transactions on Visualization and Computer Graphics",
+    "published": "2026-6",
+    "relation": {},
+    "title": "Illuminating LLM Coding Agents: Visual Analytics for Deeper Understanding and Enhancement",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W4414489483",
+      "doi": "10.1109/tvcg.2026.3694444",
+      "title": "Illuminating LLM Coding Agents: Visual Analytics for Deeper Understanding and Enhancement",
+      "type": "article",
+      "type_crossref": "",
+      "venue": "IEEE Transactions on Visualization and Computer Graphics",
+      "date": "2026-05-19",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "IEEE Transactions on Visualization and Computer Graphics",
+          "type": "journal",
+          "landing_page_url": "https://doi.org/10.1109/tvcg.2026.3694444",
+          "is_oa": false,
+          "version": "publishedVersion"
+        },
+        {
+          "source": "PubMed",
+          "type": "repository",
+          "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/42154682",
+          "is_oa": false,
+          "version": "publishedVersion"
+        },
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "http://arxiv.org/abs/2508.12555",
+          "is_oa": true,
+          "version": "submittedVersion"
+        },
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.48550/arxiv.2508.12555",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4414489483",
+        "doi": "https://doi.org/10.1109/tvcg.2026.3694444",
+        "pmid": "https://pubmed.ncbi.nlm.nih.gov/42154682"
+      },
+      "updated_date": "2026-08-26T07:47:46.906454"
+    }
+  ]
+}

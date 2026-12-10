@@ -1,0 +1,76 @@
+{
+  "key": "2K5GNIJU",
+  "local_title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+  "local_date": "2024-12",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1038/s41562-024-02024-1",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4403839497",
+    "doi": "10.1038/s41562-024-02024-1",
+    "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+    "type": "review",
+    "type_crossref": "",
+    "venue": "Nature Human Behaviour",
+    "date": "2024-10-28",
+    "year": 2024,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 472,
+    "locations": [
+      {
+        "source": "Nature Human Behaviour",
+        "type": "journal",
+        "landing_page_url": "https://doi.org/10.1038/s41562-024-02024-1",
+        "is_oa": true,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "PubMed",
+        "type": "repository",
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/39468277",
+        "is_oa": false,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "PubMed Central",
+        "type": "repository",
+        "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/11659167",
+        "is_oa": true,
+        "version": "submittedVersion"
+      },
+      {
+        "source": "RePEc: Research Papers in Economics",
+        "type": "repository",
+        "landing_page_url": "https://www.nature.com/articles/s41562-024-02024-1",
+        "is_oa": false,
+        "version": "submittedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4403839497",
+      "doi": "https://doi.org/10.1038/s41562-024-02024-1",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/39468277"
+    },
+    "updated_date": "2026-09-06T09:10:53.072986"
+  },
+  "crossref": {
+    "type": "journal-article",
+    "container_title": "Nature Human Behaviour",
+    "published": "2024-10-28",
+    "relation": {
+      "has-preprint": [
+        {
+          "id-type": "doi",
+          "id": "10.21203/rs.3.rs-2787476/v1",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+    "is_referenced_by_count": 512,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

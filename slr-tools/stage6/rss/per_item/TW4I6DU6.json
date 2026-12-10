@@ -1,0 +1,67 @@
+{
+  "key": "TW4I6DU6",
+  "local_title": "On the Quest for Effectiveness in Human Oversight: Interdisciplinary Perspectives",
+  "local_date": "June 5, 2024",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1145/3630106.3659051",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4394591918",
+    "doi": "10.1145/3630106.3659051",
+    "title": "On the Quest for Effectiveness in Human Oversight: Interdisciplinary Perspectives",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2024-06-03",
+    "year": 2024,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 74,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1145/3630106.3659051",
+        "is_oa": true,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "http://arxiv.org/abs/2404.04059",
+        "is_oa": true,
+        "version": "submittedVersion"
+      },
+      {
+        "source": "FreiDok plus (Universit\u00e4tsbibliothek Freiburg)",
+        "type": "repository",
+        "landing_page_url": "https://freidok.uni-freiburg.de/data/261099",
+        "is_oa": false,
+        "version": "submittedVersion"
+      },
+      {
+        "source": "Publications of the UdS (Saarland University)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.22028/d291-48050",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4394591918",
+      "doi": "https://doi.org/10.1145/3630106.3659051"
+    },
+    "updated_date": "2026-08-31T07:19:18.363097"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "The 2024 ACM Conference on Fairness Accountability and Transparency",
+    "published": "2024-6-3",
+    "relation": {},
+    "title": "On the Quest for Effectiveness in Human Oversight: Interdisciplinary Perspectives",
+    "is_referenced_by_count": 77,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

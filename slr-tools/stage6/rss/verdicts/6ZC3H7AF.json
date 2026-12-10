@@ -1,0 +1,18 @@
+{
+  "key": "6ZC3H7AF",
+  "local_title": "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale",
+  "local_date": "2026-01-15",
+  "local_itemType": "preprint",
+  "local_doi": "10.48550/arXiv.2601.10338",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): preprint, arXiv (Cornell University), 2026-01-15, DOI 10.48550/arxiv.2601.10338. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

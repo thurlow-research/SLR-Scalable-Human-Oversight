@@ -1,0 +1,18 @@
+{
+  "key": "CTGGMIX9",
+  "local_title": "SGCR: A Specification-Grounded Framework for Trustworthy LLM Code Review",
+  "local_date": "2025-11",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/ASE63991.2025.00315",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2025-11-16, DOI 10.1109/ase63991.2025.00315. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

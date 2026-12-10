@@ -1,0 +1,16 @@
+{
+  "key": "RPHK78A9",
+  "local_title": "Vibe coding: building production-grade software with GenAI, chat, agents, and beyond",
+  "local_date": "2025",
+  "local_itemType": "book",
+  "local_doi": "",
+  "retraction_checked_via": [],
+  "retracted": false,
+  "category": "could_not_determine",
+  "title_changed": false,
+  "evidence": [],
+  "recommended_action": "Could not determine -- see notes.",
+  "notes": [
+    "Kim & Yegge, 'Vibe Coding' (IT Revolution trade book). No DOI; local record's stored OpenAlex id (W7114300968) now 404s (stale/merged id). Not indexed under this title in OpenAlex, Scite, or papersflow. Retraction-tracking does not apply to trade books; recommend refreshing the dead OpenAlex link but no evidence of any status change."
+  ]
+}

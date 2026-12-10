@@ -1,0 +1,147 @@
+{
+  "key": "5RLPIA3K",
+  "local_title": "Adversarial verification as reference architecture for EU AI act article 14 compliance in employment AI",
+  "local_date": "2026-01-16",
+  "local_itemType": "journalArticle",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W7172524586",
+    "doi": "10.5281/zenodo.21809284",
+    "title": "Adversarial Verification as Reference Architecture for EU AI Act Article 14 Compliance in Employment AI",
+    "type": "article",
+    "type_crossref": "",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "date": "2025-12-05",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "Zenodo (CERN European Organization for Nuclear Research)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.5281/zenodo.21809284",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7172524586",
+      "doi": "https://doi.org/10.5281/zenodo.21809284"
+    },
+    "updated_date": "2026-08-06T08:24:18.245995"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W7172524586",
+      "doi": "10.5281/zenodo.21809284",
+      "title": "Adversarial Verification as Reference Architecture for EU AI Act Article 14 Compliance in Employment AI",
+      "type": "article",
+      "type_crossref": "",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2025-12-05",
+      "year": 2025,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "Zenodo (CERN European Organization for Nuclear Research)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.5281/zenodo.21809284",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7172524586",
+        "doi": "https://doi.org/10.5281/zenodo.21809284"
+      },
+      "updated_date": "2026-08-06T08:24:18.245995"
+    },
+    {
+      "openalex_id": "W7172502814",
+      "doi": "10.5281/zenodo.21809283",
+      "title": "Adversarial Verification as Reference Architecture for EU AI Act Article 14 Compliance in Employment AI",
+      "type": "article",
+      "type_crossref": "",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2025-12-05",
+      "year": 2025,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "Zenodo (CERN European Organization for Nuclear Research)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.5281/zenodo.21809283",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7172502814",
+        "doi": "https://doi.org/10.5281/zenodo.21809283"
+      },
+      "updated_date": "2026-08-06T08:24:18.245995"
+    },
+    {
+      "openalex_id": "W7172520508",
+      "doi": "10.5281/zenodo.21810044",
+      "title": "Adversarial Verification as Reference Architecture for EU AI Act Article 14 Compliance in Employment AI",
+      "type": "article",
+      "type_crossref": "",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2025-12-05",
+      "year": 2025,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "Zenodo (CERN European Organization for Nuclear Research)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.5281/zenodo.21810044",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7172520508",
+        "doi": "https://doi.org/10.5281/zenodo.21810044"
+      },
+      "updated_date": "2026-08-06T08:24:18.245995"
+    },
+    {
+      "openalex_id": "W7125700392",
+      "doi": "10.2139/ssrn.5958495",
+      "title": "Adversarial Verification as Reference Architecture for EU AI Act Article 14 Compliance in Employment AI",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "SSRN Electronic Journal",
+      "date": "2026-01-01",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "SSRN Electronic Journal",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.2139/ssrn.5958495",
+          "is_oa": true,
+          "version": "acceptedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7125700392",
+        "doi": "https://doi.org/10.2139/ssrn.5958495"
+      },
+      "updated_date": "2026-08-21T09:56:20.448147"
+    }
+  ]
+}

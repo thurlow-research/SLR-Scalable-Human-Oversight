@@ -1,0 +1,90 @@
+{
+  "zotero_key": "59KP8GTP",
+  "short_cite": "Gao et al. (2026)",
+  "year": "2026",
+  "venue": "MSR '26 (23rd Int'l Conf. on Mining Software Repositories), short paper, 5 pp.",
+  "venue_type": "Peer-reviewed conference",
+  "primary_theme": "oversight-scaling-inversion",
+  "stated_problem": "LLM-powered coding agents have been rapidly adopted as 'teammates' in open source, but how developers prepare for and interact with these agents remains understudied. Because agent output lands directly in the codebase, the authors frame effective governance and monitoring of AI-assisted contributions as an open and increasingly critical gap.",
+  "stated_purpose": "To empirically characterise project-level AI-agent usage guidelines and developer engagement/review practices for AI-assisted pull requests, against a comparative baseline of human-created PRs from the same repositories and period.",
+  "contribution_type": "Empirical",
+  "study_type": "Observational",
+  "method": "Repository mining; extension of the AIDev PR dataset with a human-created PR baseline and Git-Blame-derived contributor code ownership; keyword filtering plus manual annotation of governance artefacts (two raters, Cohen's k = 0.85); descriptive comparison of comments, reviews, automated feedback and time-to-close across paradigms and ownership cohorts.",
+  "population_unit": "Pull requests in public GitHub OSS repositories drawn from the AIDev 'popular' dataset and matched human-created PRs; unit of analysis = the pull request. Secondary unit for RQ2 = the repository governance artefact (CONTRIBUTING, README, Code of Conduct, PR template).",
+  "sample_size": "201,611 closed PRs analysed in Table 2 (8,596 AI-only; 23,765 Human+AI; 169,250 Human-only). Baseline collection: 243,306 PRs across 2,253 repositories, filtered to 174,567 Human-only PRs across 2,134 repositories. RQ2: 196 artefacts (116 initial, 80 patches) from 145 repositories.",
+  "evaluation_basis": "Real-world data",
+  "ai_tool_studied": "Multiple AI coding agents, identified via co-author trailer attribution inherited from the AIDev dataset. The paper refers to 'the five AI agent names' used for keyword filtering but does not enumerate them in the text; only Copilot is named, and only inside a quoted repository guideline.",
+  "key_finding": "AI-co-authored PRs are merged faster and with markedly less human scrutiny than human-authored PRs, and the scrutiny gradient inverts by contributor standing. In Human-only PRs, contributors without prior code ownership receive the most feedback; in Human+AI PRs, that same group receives the least, with 86.8% of their merged PRs closing with no human comment or review at all. Most repositories have no AI-agent usage guidance (86.9% of the 145 sampled). The authors read this as a governance gap, and explicitly decline to analyse causes, hypothesising that Human+AI PRs may target 'low-hanging fruit'.",
+  "quantitative_anchor_verbatim": "\"over 67.5% of AI-co-authored PRs originate from contributors without prior code ownership\" (Abstract); \"the majority of users (67.5%) initiating AI-assisted PRs possess no prior code ownership\" (RQ1); \"(67.5% vs 61.0%)\" (RQ1 Summary); \"approximately 80% merged without any explicit review\" (Abstract); \"the majority (79.0% merged, 59.9% closed) received no external reviews or comments\" (RQ3); Table 2, Human+AI-Out, Merged: \"# Entries 13,618\", \"# No Human 11,817\", \"Time to Close 0.18 days\"; \"the majority (86.9%) of projects lack guidelines for AI agent usage\" (Introduction); \"13.1% (19/145) possess at least one artefact mentioning AI usage\" (RQ2); \"only 21 (10.7%) contain AI agent guidelines\" (RQ2); \"AI-only PRs received only 55.3%\" merge rate (RQ3); Human-only merge rate \"89.7%\" top-50% vs \"78.4%\" non-owners; Human+AI merge rates \"73.2%\" and \"73.3%\" for top/lower 50% vs \"84.8%\" for non-owners (RQ3).",
+  "anchor_location": "Abstract, p. 777; Introduction, p. 777; RQ1 and RQ1 Summary, p. 779; RQ2 and RQ2 Summary, p. 779; RQ3, p. 779; Table 2, p. 780; Table 1, p. 778.",
+  "limitations_stated_by_authors": "Section 5 Threats to Validity: (1) developer profile assessed solely via code ownership, omitting profile metadata and full commit history; (2) username aliases unresolved, so one person may appear as several contributors; (3) the Golzadeh et al. bot-detection algorithm relies on comment patterns and may miss bots in low-activity repositories, affecting PR classification; (4) artefact collection limited to standard contribution files, potentially missing specialised documentation such as Agent.md. Section 4 additionally states that, due to space constraints, the causes of the observed review pattern were not analysed.",
+  "limitations_i_assess": "",
+  "conflict_of_interest_funding": "None declared",
+  "confidence": "",
+  "disconfirming": "",
+  "rq_alignment": "",
+  "intended_use": "",
+  "extraction_basis": "Full text",
+  "extraction_date": "2026-09-04",
+  "_provenance": {
+    "attachment_key": "RPIQ6R4W",
+    "attachment_choice": "MSR '26 conference version selected over arXiv preprint NTRMVDZR per version precedence (journal > conference > preprint); all cited figures verified identical in both.",
+    "txt_bytes": 29995
+  },
+  "discrepancies": [
+    {
+      "type": "abstract_vs_body",
+      "quantity": "Share of non-owner Human+AI PRs merged without explicit review",
+      "abstract": "\"approximately 80% merged without any explicit review\" (Abstract, p.777)",
+      "body": "Table 2, Human+AI-Out Merged: # Entries 13,618, # No Human 11,817 = 86.8% (p.780)",
+      "note": "The 79.0% quoted in RQ3 is for ALL Human+AI merged PRs (15,219/19,263 = 79.01%), not non-owners. The abstract's ~80% appears to borrow the all-PR figure while attaching it to the non-owner claim.",
+      "severity": "high"
+    },
+    {
+      "type": "missing_baseline",
+      "quantity": "67.5% non-owner share of AI-co-authored PRs",
+      "body": "RQ1 Summary gives the human comparator: \"(67.5% vs 61.0%)\" (p.779)",
+      "note": "Cited alone the 67.5% reads as striking; against the 61.0% human baseline the gap is 6.5 points.",
+      "severity": "high"
+    },
+    {
+      "type": "denominator_shift",
+      "quantity": "86.9% of projects lack AI-agent guidelines",
+      "body": "Derived from RQ2 \"13.1% (19/145)\" \u2014 denominator is 145 sampled repositories (p.779)",
+      "note": "Not the 2,253 repositories in the collected dataset. The Introduction states the 86.9% without naming the sampled denominator.",
+      "severity": "high"
+    },
+    {
+      "type": "unit_inconsistency",
+      "quantity": "67.5%",
+      "abstract": "\"over 67.5% of AI-co-authored PRs originate from contributors without prior code ownership\" (PRs)",
+      "body": "RQ1: \"the majority of users (67.5%) initiating AI-assisted PRs possess no prior code ownership\" (users)",
+      "note": "Same figure described as a share of PRs and a share of users. Table 2 settles it as PRs: (13,618+2,435)/23,765 = 67.55%. The RQ1 body's 'users' is the error.",
+      "severity": "medium"
+    },
+    {
+      "type": "arithmetic_internal",
+      "quantity": "61.0% human-only non-owner baseline",
+      "body": "Table 2 Human-only: (80,396+22,130)/169,250 = 60.6%",
+      "note": "Paper reports 61.0%. Recomputation from its own Table 2 gives 60.6%. Possibly a different denominator (the 174,567 pre-exclusion figure) but not reconcilable as printed.",
+      "severity": "low"
+    },
+    {
+      "type": "arithmetic_internal",
+      "quantity": "RQ2 guideline-artefact proportions",
+      "body": "\"CONTRIBUTING files (13/21, 62.5%)\" and \"PR templates (5/21, 32.8%)\" (p.779)",
+      "note": "13/21 = 61.9%, not 62.5%. 5/21 = 23.8%, not 32.8%. Both printed percentages disagree with their own stated fractions; the second is off by 9 points.",
+      "severity": "medium"
+    },
+    {
+      "type": "contradicts_zotero_note",
+      "quantity": "Non-owner no-review share",
+      "note": "dissertation-input note BMQV9HEP reads \"about 80% of those merge with zero review\", attaching the abstract's ~80% to the 67.5% non-owner subset. Table 2 gives 86.8% for that subset. Problem-statement anchor note F4U7FUXZ repeats the same ~80%. Both UNDERSTATE the actual non-owner figure by ~7 points.",
+      "zotero_notes": [
+        "BMQV9HEP",
+        "F4U7FUXZ"
+      ],
+      "severity": "high"
+    }
+  ]
+}

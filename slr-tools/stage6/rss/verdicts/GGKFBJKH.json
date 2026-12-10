@@ -1,0 +1,18 @@
+{
+  "key": "GGKFBJKH",
+  "local_title": "Improving factuality and reasoning in language models through multiagent debate",
+  "local_date": "2023",
+  "local_itemType": "preprint",
+  "local_doi": "10.48550/arxiv.2305.14325",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex/Scite: Du et al., multi-agent debate \u2014 still arXiv-only per Scite/OpenAlex, well-cited (261 citing pubs) but no journal placement found."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

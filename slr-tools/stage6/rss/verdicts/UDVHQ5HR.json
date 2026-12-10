@@ -1,0 +1,20 @@
+{
+  "key": "UDVHQ5HR",
+  "local_title": "Are LLMs reliable code reviewers? systematic overcorrection in requirement conformance judgement",
+  "local_date": "2026-06-26",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1007/s10515-026-00638-5",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "discrepancy_flagged_opus",
+  "title_changed": false,
+  "evidence": [
+    "Zotero relations.dc:replaces = [HTIV4UNJ, A5WDGC7J]; A5WDGC7J is soft-deleted (data.deleted=1) but its `data.collections` list still shows WVZFNSEC/4PE2T47Q/XPPEXKBN/etc. (stale on a trashed item). UDVHQ5HR carries orig-type:preprint, orig-date:2026, orig-title:'Uncovering systematic failures...', extra: 'merged-from: A5WDGC7J (2026-08-29, preprint+journal one-record-per-study)'."
+  ],
+  "recommended_action": "Flag for Opus / arbiter: reconcile \u00a7B12 with live state; decide whether to add the standard tag-pair lineage alongside the native relation.",
+  "notes": [
+    "DISCREPANCY vs Post_Accept_Closeout \u00a7B12: B12 (2026-08-29) describes the consolidation as `superseded-by:A5WDGC7J` on the preprint UDVHQ5HR with the journal record living at A5WDGC7J, and calls A5WDGC7J's `04-Superseded` placement 'still open'. The LIVE library state is the mirror image and further along: UDVHQ5HR is now itself the surviving journalArticle (published DOI, orig-* lineage tags), and A5WDGC7J has been trashed with a native Zotero `dc:replaces` relation pointing to it -- not the tag-pair convention (`superseded-by:`/`supersedes:`) the project otherwise uses everywhere else (e.g. 6ZW9QNQH, ZGST9CY6). Two things need Scott's/the arbiter's call, not mine: (1) B12 should be corrected/superseded to match the live state; (2) whether the native `relations.dc:replaces` field is an accepted substitute for the tag-pair convention here, or whether `supersedes:A5WDGC7J` should also be added to UDVHQ5HR for consistency with how every other superseded record in this corpus is tracked."
+  ]
+}

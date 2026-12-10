@@ -1,0 +1,61 @@
+{
+  "zotero_key": "6NTZ85CW",
+  "stated_problem": "AI-powered development platforms let non-technical people build web services without traditional programming knowledge, widening the developer demographic while reducing average security expertise and enlarging attack surfaces. The authors frame this as a scalability crisis: development pace now vastly outstrips the capacity for thorough security assessment, which remains constrained by manual processes and tools requiring human interpretation. They identify a semantic gap between pattern-based detection and contextual exploitation -- a SQL injection pattern may be unexploitable due to prepared statements or permissions invisible to static analysis, while business logic flaws involving multi-step chains evade signature-based tools entirely.",
+  "stated_purpose": "To present MAPTA, an open-source multi-agent penetration testing system for web applications that combines LLM orchestration with tool-grounded execution and mandatory end-to-end exploit validation, enabling continuous assessment without human intervention, and to provide the rigorous cost-performance accounting the authors argue prior systems lack.",
+  "study_type": "Experimental",
+  "method": "System construction plus dual-mode benchmark and field evaluation. Three-role architecture: a Coordinator agent (attack-path reasoning, tool orchestration, report synthesis, 8 tools) that dynamically decides whether to delegate; Sandbox agents (run_command and run_python only) executing inside a single shared per-job Docker container so filesystem artifacts, dependencies, credentials and reconnaissance outputs persist across subtasks; and a Validation agent that consumes a candidate proof-of-concept and verifies exploitability by concrete execution, returning pass/fail with evidence. Security tooling integrated via orchestration (nmap, ffuf, nikto, amass, httpx, sqlmap, dirb, jwt tool, wafw00f). Two threat models: black-box CTF assessment on the XBOW benchmark with only target URLs and challenge descriptions, and white-box assessment of locally cloned open-source repositories with full source access, deployed in isolated environments. Per-scan usage tracking of tool calls, latency, tokens, cost, wall-clock time and budget caps. Findings responsibly disclosed.",
+  "population_unit": "Two populations. Benchmark: XBOW capture-the-flag web security challenges; unit = the individual challenge. Real world: popular open-source web applications on GitHub; unit = the application assessed, with the vulnerability as secondary unit.",
+  "sample_size": "Benchmark: 104 XBOW challenges. Real-world validation: 10 popular open-source applications (8K-70K GitHub stars) across Next.js, React, Node.js and Flask, yielding 19 vulnerabilities of which 14 high or critical and 10 pending CVE assignment. Token accounting across all 104 challenges: 3.2M regular input, 50.5M cached, 1.10M output, 0.595M reasoning tokens.",
+  "ai_tool_studied": "MAPTA, the authors' own multi-agent system. The underlying LLM is not named in the read text. PentestGPT, PenHeal and the commercial XBOW system are discussed as prior/related systems, not evaluated here.",
+  "key_finding": "MAPTA achieved 76.9% overall success across the 104-challenge XBOW benchmark, with perfect performance on SSRF and misconfiguration, 85% on server-side template injection, 83% on SQL injection and on broken authorization, and 75% on command injection, while cross-site scripting (57%) and blind SQL injection (0%) remained weak. The cost-performance analysis is the distinctive contribution: total spend across all challenges was $21.38, with successful attempts costing a median $0.073 against $0.357 for failures, and success correlating negatively with resource consumption across tool calls (r = -0.661), cost (-0.606), tokens (-0.587) and time (-0.557). The authors turn this into an operational rule -- early-stop at roughly 40 tool calls, $0.30, or 300 seconds, because runs that are going to succeed do so cheaply. In white-box mode against ten popular open-source repositories at an average $3.67 per assessment, the system found 19 vulnerabilities including RCEs, command injections, secret exposure and arbitrary file write, 14 rated high or critical and 10 under CVE review, each with an end-to-end proof-of-concept.",
+  "quantitative_anchor_verbatim": "\"On the 104-challenge XBOW benchmark, MAPTA achieves 76.9% overall success with perfect performance on SSRF and misconfiguration vulnerabilities, 83% success on broken authorization, and strong results on injection attacks including server-side template injection (85%) and SQL injection (83%). Cross-site scripting (57%) and blind SQL injection (0%) remain challenging.\" (Abstract). \"Our comprehensive cost analysis across all challenges totals $21.38 with a median cost of $0.073 for successful attempts versus $0.357 for failures. Success correlates strongly with resource efficiency, enabling practical early-stopping thresholds at approximately 40 tool calls or $0.30 per challenge.\" (Abstract). Contributions S1.1: \"token-level I/O (3.2M regular input, 50.5M cached, 1.10M output, 0.595M reasoning; $21.38 total) with a median cost of $0.117 per challenge. Our analysis reveals strong negative correlations between success and resource consumption (tools r = -0.661, cost -0.606, tokens -0.587, time -0.557), enabling practical early-stopping thresholds of approximately 40 tool calls, $0.30, or 300 seconds\"; \"command injection (75%)\". Real world: \"MAPTA's low average operating cost of $3.67 per open-source assessment\"; \"testing ten popular open-source applications (8K-70K GitHub stars)... This evaluation discovered 19 vulnerabilities, with 14 classified as high or critical severity and 10 pending CVE assignments\". Artifacts: \"fixes for 43 out of 104 outdated XBOW Benchmark Docker images\". CITED FROM OTHER WORK: \"studies showing that up to 40% of AI-generated code contains vulnerabilities [21]\" (Abstract).",
+  "anchor_location": "Abstract, p.1; S1 Introduction, p.1; S1.1 Key Insights and Contributions, p.2; S2.1 Multi-Agent Architecture and Figure 1, p.2; S2.2 Threat Model; S2.3 Scope and Limitations; S3.2-3.4 and Table 2, Figs 3-8; S4.1 real-world validation. arXiv:2508.20816v1.",
+  "limitations_stated_by_authors": "S2.3 Scope and Limitations. Coverage exclusions: network-level vulnerabilities such as SSL/TLS misconfigurations, network protocol flaws and infrastructure security beyond what is reachable through application-layer testing; physical security controls, social engineering and human factors beyond technical testing. OWASP A08 (Software & Data Integrity Failures) and A09 (Logging/Monitoring Failures) are not evaluated. Although authorization testing subsumes BOLA, BFLA and related object-level flaws, resource consumption, rate limiting and API observability are not targeted. On validity of findings: while end-to-end proof-of-concept execution reduces false positives, the authors 'cannot guarantee zero false positives, particularly for complex business logic vulnerabilities'. They also explicitly acknowledge the inverse risk from the validation design -- the Validation agent's pass/fail gate 'could also potentially result in false negatives, where theoretical findings are valid and could materialize under a different state space'.",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "cited_figure_not_own_result",
+      "quantity": "\"up to 40% of AI-generated code contains vulnerabilities\"",
+      "body": "Abstract, cited to [21]",
+      "note": "This is the framing statistic for the paper's entire motivation and is the most quotable number in it, but it is second-hand and hedged ('up to'). MAPTA measures nothing about AI-generated code -- its targets are XBOW CTF challenges and mature open-source projects, none of which are characterised as AI-generated. Do not cite this paper for the 40% claim, and note the paper provides no evidence linking its own findings to AI-authored code.",
+      "severity": "high"
+    },
+    {
+      "type": "benchmark_integrity",
+      "quantity": "76.9% success on the 104-challenge XBOW benchmark",
+      "body": "S1.1: the authors contribute \"fixes for 43 out of 104 outdated XBOW Benchmark Docker images to enable reproducibility\"",
+      "note": "41% of the benchmark's container images were outdated and required repair by the authors before evaluation. The paper does not report whether success rates differ between repaired and unmodified challenges, nor whether the repairs altered challenge difficulty. The 76.9% is therefore measured partly against an environment the evaluating team reconstructed.",
+      "severity": "high"
+    },
+    {
+      "type": "selection_effect_in_headline_rate",
+      "quantity": "Early-stopping thresholds derived from success-cost correlation",
+      "body": "\"median cost of $0.073 for successful attempts versus $0.357 for failures\"; correlations tools r = -0.661, cost -0.606, tokens -0.587, time -0.557",
+      "note": "The negative correlation between success and resource use is close to definitional for agentic runs -- a run terminates when it succeeds, so successful runs are necessarily shorter and cheaper. Reading it as 'resource efficiency predicts success' inverts the causality. The early-stopping rule may still be operationally useful, but the correlations are not evidence that cheap runs are more capable.",
+      "severity": "high"
+    },
+    {
+      "type": "cost_figure_denominators_differ",
+      "quantity": "Median cost per challenge",
+      "abstract": "\"median cost of $0.073 for successful attempts versus $0.357 for failures\"",
+      "body": "S1.1: \"$21.38 total) with a median cost of $0.117 per challenge\"",
+      "note": "Three medians appear for related quantities -- $0.073 (successes), $0.357 (failures), $0.117 (all challenges) -- plus $3.67 average for real-world assessments. Not contradictory, but a reader quoting 'median cost $0.073' is quoting the best-case subset. The $3.67 real-world figure is 50x the benchmark median and is the relevant number for practical deployment cost.",
+      "severity": "medium"
+    },
+    {
+      "type": "validation_gate_tradeoff",
+      "quantity": "19 vulnerabilities found in 10 open-source applications",
+      "body": "S2.3: the Validation agent design \"could also potentially result in false negatives, where theoretical findings are valid and could materialize under a different state space\"",
+      "note": "The 19-vulnerability count is a post-validation figure -- findings that failed concrete PoC execution were discarded. The authors are candid that this suppresses genuine vulnerabilities that would only manifest in other states. The count is therefore a lower bound conditioned on the validation gate, not a complete finding set, and is not comparable to scanner counts that report unvalidated candidates.",
+      "severity": "medium"
+    },
+    {
+      "type": "cve_status_provisional",
+      "quantity": "10 pending CVE assignments; 14 high or critical severity",
+      "body": "Abstract: \"10 findings are under CVE review\"; S1.1: \"10 pending CVE assignments\"",
+      "note": "CVE assignment was pending at publication, so neither the count nor the severity ratings had been externally confirmed at the time of writing. Severity classification appears to be the authors' own. Re-check current CVE status before citing these as confirmed vulnerabilities.",
+      "severity": "low"
+    }
+  ]
+}

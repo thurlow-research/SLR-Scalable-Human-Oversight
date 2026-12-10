@@ -1,0 +1,46 @@
+{
+  "zotero_key": "59ZW4R58",
+  "stated_problem": "Vibe coding lets developers and non-developers generate working software from natural-language prompts, but the resulting code often ends up not understandable even to the people who prompted it. The author argues the under-discussed consequence is support and maintenance: an unmaintainable codebase may not matter for a side project but does for a supported product with a release roadmap, where fixing defects, adding capability and preserving backward compatibility require comprehension the vibe-coding process never produced.",
+  "stated_purpose": "To review AI coding and vibe coding tools and their challenges, and to propose VIBE4M, a framework of workflows, policies and practices intended to make vibe-coded software supportable and maintainable.",
+  "study_type": "n/a",
+  "method": "n/a",
+  "population_unit": "n/a",
+  "sample_size": "n/a",
+  "ai_tool_studied": "n/a (no tool is evaluated). Surveyed descriptively: GitHub Copilot, Google Vertex AI Codey and Gemini in Android Studio, IBM watsonx Code Assistant (including for Z), Amazon Q Developer/CodeWhisperer, Tabnine, Replit Ghostwriter, Cursor, and ChatGPT.",
+  "key_finding": "Central theme: the cost of AI coding is deferred to support and maintenance, and the mitigations that would control it undo the two things vibe coding is sold on. The author's major conclusions are stated as trade-offs he does not resolve. First, rigorous verification of AI-generated code negates the productivity gain, because developers must now treat all output as junior-programmer work and review and test every step. Second, the practices required for maintainability are not ones non-programmers can perform, which undercuts the democratisation claim. Third, organisations expecting to eliminate senior developer roles are likely mistaken, since those roles are exactly what the mitigation framework requires -- 'no more thinking of getting rid of senior developer positions'. VIBE4M is offered as a set of processes, rules, guidelines and policies including a dual-review protocol in which reviewers must explicitly confirm their understanding of AI-generated code, alongside documentation and refactoring practices. The author states VIBE4M is not automated and identifies automating it, ideally toward an autonomous framework, as the subject of future papers.",
+  "quantitative_anchor_verbatim": "This paper reports NO original quantitative results. One cited figure appears: \"recent studies indicate leading AI coding tools like ChatGPT and GitHub Copilot produce correct code only 65.2% and 46.3% of the time respectively [25,26]\" (S4.5 QA testing) -- attributed to other sources, not measured here. Related claims in the same section are asserted without figures: that developers \"tend to scrutinize AI-generated code less rigorously than their own creations, feeling diminished responsibility for its quality [26]\" and that reduced ownership \"contributes to consistent outages in production, directly attributed to inadequately tested AI-generated implementations [25]\".",
+  "anchor_location": "S4.5 QA testing. No stable pagination -- self-published PDF; located by section. DOI 10.5281/zenodo.15343349.",
+  "limitations_stated_by_authors": "None stated. The paper has no limitations, threats-to-validity, or methodology section. Section 8 (Conclusions) states only that future papers will discuss ways to automate the framework. The closest limitation-adjacent statements are properties of the proposal rather than of the argument: that VIBE4M is 'a framework with a set of processes, rules and guidelines, or policies' that 'are not automated', and the abstract's acknowledgement that the approach 'goes against the trend that AI makes developers more productive' and 'goes against the objective of democratization of coding', and 'may be hard to follow for non-programmers'.",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "non_refereed_self_published",
+      "quantity": "Venue and review status",
+      "body": "\"Cite as: Stephane H. Maes, (2025) ... https://doi.org/10.5281/zenodo.15343349, https://shmaes.wordpress.com/2025/04/28/the-gotchas-of-ai-coding-and-vibe-coding-its-all-about-support-and-maintenance/\"",
+      "note": "This is a single-author blog post deposited to Zenodo for a DOI, not a preprint of a submitted paper. There is no venue, no review, and no methodology section. Venue type prepopulates to 'Preprint (unrefereed)', which is the closest available value but slightly flatters the record -- 'self-published' would be more accurate. The Zenodo DOI should not be read as a publication credential.",
+      "severity": "high"
+    },
+    {
+      "type": "cited_figures_not_own_results",
+      "quantity": "65.2% and 46.3% correct-code rates for ChatGPT and GitHub Copilot",
+      "body": "S4.5, cited to [25,26]",
+      "note": "Not measured here, and cited without stating the benchmark, task set, language, or definition of 'correct'. A bare correctness percentage with no task population is not usable as evidence. If this claim matters, retrieve [25]/[26] and transcribe from the primary source.",
+      "severity": "high"
+    },
+    {
+      "type": "self_citation_evidence_base",
+      "quantity": "Reference list composition",
+      "body": "References [1], [2], [13] and [14] are the author's own prior blog posts on the same WordPress site with Zenodo/viXra deposits; [3]-[12] are vendor product pages (GitHub, Google, IBM, AWS) retrieved April 2025.",
+      "note": "The evidence base is largely vendor marketing pages and the author's own self-published prior work. The paper also repeatedly claims priority for its own earlier work ([13]) as having anticipated vibe coding. Relevant to how much independent support the argument carries.",
+      "severity": "medium"
+    },
+    {
+      "type": "unquantified_claim",
+      "quantity": "\"consistent outages in production, directly attributed to inadequately tested AI-generated implementations\"",
+      "body": "S4.5, cited to [25]",
+      "note": "A strong causal claim about production incidents with no figures, no incident population, and no attribution method. Directly relevant to the oversight-failure argument, which is why it needs the primary source rather than this paper.",
+      "severity": "medium"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "key": "VG8PSMM7",
+  "local_title": "Benchmarking and validation of prompting techniques for AI-assisted industrial PLC programming",
+  "local_date": "2026",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1016/j.mlwa.2025.100804",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7106819161",
+    "doi": "10.1016/j.mlwa.2025.100804",
+    "title": "Benchmarking and validation of prompting techniques for AI-assisted industrial PLC programming",
+    "type": "article",
+    "type_crossref": "",
+    "venue": "Machine Learning with Applications",
+    "date": "2025-11-27",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 4,
+    "locations": [
+      {
+        "source": "Machine Learning with Applications",
+        "type": "journal",
+        "landing_page_url": "https://doi.org/10.1016/j.mlwa.2025.100804",
+        "is_oa": true,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7106819161",
+      "doi": "https://doi.org/10.1016/j.mlwa.2025.100804"
+    },
+    "updated_date": "2026-08-21T09:56:20.448147"
+  },
+  "crossref": {
+    "type": "journal-article",
+    "container_title": "Machine Learning with Applications",
+    "published": "2026-3",
+    "relation": {},
+    "title": "Benchmarking and validation of prompting techniques for AI-assisted industrial PLC programming",
+    "is_referenced_by_count": 4,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

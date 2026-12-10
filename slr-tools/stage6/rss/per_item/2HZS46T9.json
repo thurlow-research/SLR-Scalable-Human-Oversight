@@ -1,0 +1,46 @@
+{
+  "key": "2HZS46T9",
+  "local_title": "ChatDev: communicative agents for software development",
+  "local_date": "2023",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.18653/v1/2024.acl-long.810",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4402684050",
+    "doi": "10.18653/v1/2024.acl-long.810",
+    "title": "ChatDev: Communicative Agents for Software Development",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2024-01-01",
+    "year": 2024,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 341,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.18653/v1/2024.acl-long.810",
+        "is_oa": true,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4402684050",
+      "doi": "https://doi.org/10.18653/v1/2024.acl-long.810"
+    },
+    "updated_date": "2026-09-06T09:10:53.072986"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "published": "2024",
+    "relation": {},
+    "title": "ChatDev: Communicative Agents for Software Development",
+    "is_referenced_by_count": 369,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

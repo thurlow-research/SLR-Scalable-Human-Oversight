@@ -1,0 +1,78 @@
+{
+  "key": "DJMBHHZN",
+  "local_title": "MOSAICO: management, orchestration and supervision of AI-agent COmmunities for reliable AI in software engineering",
+  "local_date": "2025",
+  "local_itemType": "conferencePaper",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W7113516457",
+    "doi": "",
+    "title": "MOSAICO: Management, Orchestration and Supervision of AI-agent COmmunities for reliable AI in software engineering",
+    "type": "article",
+    "type_crossref": "",
+    "venue": "White Rose Research Online (University of Leeds, The University of Sheffield, University of York)",
+    "date": "2025-06-16",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "White Rose Research Online (University of Leeds, The University of Sheffield, University of York)",
+        "type": "repository",
+        "landing_page_url": "https://eprints.whiterose.ac.uk/id/eprint/233675/1/paper07.pdf",
+        "is_oa": false,
+        "version": "acceptedVersion"
+      },
+      {
+        "source": "HAL (Le Centre pour la Communication Scientifique Directe)",
+        "type": "repository",
+        "landing_page_url": "https://hal.science/hal-05677463",
+        "is_oa": true,
+        "version": "submittedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7113516457"
+    },
+    "updated_date": "2026-08-26T07:47:46.906454"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W7113516457",
+      "doi": "",
+      "title": "MOSAICO: Management, Orchestration and Supervision of AI-agent COmmunities for reliable AI in software engineering",
+      "type": "article",
+      "type_crossref": "",
+      "venue": "White Rose Research Online (University of Leeds, The University of Sheffield, University of York)",
+      "date": "2025-06-16",
+      "year": 2025,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "White Rose Research Online (University of Leeds, The University of Sheffield, University of York)",
+          "type": "repository",
+          "landing_page_url": "https://eprints.whiterose.ac.uk/id/eprint/233675/1/paper07.pdf",
+          "is_oa": false,
+          "version": "acceptedVersion"
+        },
+        {
+          "source": "HAL (Le Centre pour la Communication Scientifique Directe)",
+          "type": "repository",
+          "landing_page_url": "https://hal.science/hal-05677463",
+          "is_oa": true,
+          "version": "submittedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7113516457"
+      },
+      "updated_date": "2026-08-26T07:47:46.906454"
+    }
+  ]
+}

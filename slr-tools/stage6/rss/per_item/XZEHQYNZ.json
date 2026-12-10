@@ -1,0 +1,46 @@
+{
+  "key": "XZEHQYNZ",
+  "local_title": "Architecting trust: designing human oversight and accountability for AI-driven software engineering under the EU AI act",
+  "local_date": "2025-10-27",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/CONISOFT66928.2025.00048",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7127888189",
+    "doi": "10.1109/conisoft66928.2025.00048",
+    "title": "Architecting Trust: Designing Human Oversight and Accountability for AI-Driven Software Engineering Under the EU AI Act",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2025-10-27",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1109/conisoft66928.2025.00048",
+        "is_oa": false,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7127888189",
+      "doi": "https://doi.org/10.1109/conisoft66928.2025.00048"
+    },
+    "updated_date": "2026-07-29T14:22:42.915294"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "2025 13th International Conference in Software Engineering Research and Innovation (CONISOFT)",
+    "published": "2025-10-27",
+    "relation": {},
+    "title": "Architecting Trust: Designing Human Oversight and Accountability for AI-Driven Software Engineering Under the EU AI Act",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

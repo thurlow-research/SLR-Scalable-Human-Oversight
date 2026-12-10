@@ -1,0 +1,18 @@
+{
+  "key": "YA7XNWYE",
+  "local_title": "Cybersecurity risks of AI-generated code",
+  "local_date": "2024-11",
+  "local_itemType": "report",
+  "local_doi": "10.51593/2023CA010",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): report, , 2024-11-01, DOI 10.51593/2023ca010. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

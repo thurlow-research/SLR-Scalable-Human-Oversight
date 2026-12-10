@@ -1,0 +1,20 @@
+{
+  "key": "PPMTM4DG",
+  "local_title": "Fight fire with fire: how much can we trust ChatGPT on source code-related tasks?",
+  "local_date": "Dec. 2024",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1109/TSE.2024.3492204",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): article, IEEE Transactions on Software Engineering, 2024-11-05, DOI 10.1109/tse.2024.3492204. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": [
+    "KNOWN DEFECT: free-text `date` field ('Dec. 2024') breaks positional year extraction. Report only, per instructions -- do not fix in this pass."
+  ]
+}

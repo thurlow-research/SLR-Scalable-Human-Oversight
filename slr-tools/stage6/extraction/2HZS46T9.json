@@ -1,0 +1,22 @@
+{
+  "zotero_key": "2HZS46T9",
+  "stated_problem": "Software development requires cooperation among members with diverse skills, and prior deep-learning work improved individual waterfall phases with phase-specific model designs, producing technical inconsistencies across phases and a fragmented, ineffective development process.",
+  "stated_purpose": "To introduce ChatDev, a chat-powered software development framework in which LLM-driven specialised agents are guided in what to communicate (chat chain) and how to communicate (communicative dehallucination) across design, coding and testing.",
+  "key_finding": "Central theme: natural language can serve as a unifying bridge for autonomous multi-agent task solving across the software lifecycle. The authors report that natural language is advantageous for system design while communicating in programming language helps debugging, and position the paradigm as evidence that linguistic communication facilitates multi-agent collaboration. NOTE: recorded from the abstract only; the reported evidence was not verified against full text.",
+  "study_type": "",
+  "method": "",
+  "population_unit": "",
+  "sample_size": "",
+  "ai_tool_studied": "",
+  "quantitative_anchor_verbatim": "",
+  "anchor_location": "",
+  "limitations_stated_by_authors": "",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Abstract only",
+  "discrepancies": [],
+  "_provenance": {
+    "attachment_key": null,
+    "attachment_choice": "no TXT child attachment",
+    "reason": "Extraction basis set to Abstract only; full-text fields left blank per protocol."
+  }
+}

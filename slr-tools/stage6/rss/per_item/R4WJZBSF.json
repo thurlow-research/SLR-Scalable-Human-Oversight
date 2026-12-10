@@ -1,0 +1,46 @@
+{
+  "key": "R4WJZBSF",
+  "local_title": "A framework for quantifying ethical and regulatory risks in big data analytics and AI-assisted banking software development",
+  "local_date": "2025-08-22",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/ASIANCON66527.2025.11280739",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4417404531",
+    "doi": "10.1109/asiancon66527.2025.11280739",
+    "title": "A Framework for Quantifying Ethical and Regulatory Risks in Big Data Analytics and AI-Assisted Banking Software Development",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2025-08-22",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 1,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1109/asiancon66527.2025.11280739",
+        "is_oa": false,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4417404531",
+      "doi": "https://doi.org/10.1109/asiancon66527.2025.11280739"
+    },
+    "updated_date": "2026-07-29T14:22:42.915294"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "2025 5th Asian Conference on Innovation in Technology (ASIANCON)",
+    "published": "2025-8-22",
+    "relation": {},
+    "title": "A Framework for Quantifying Ethical and Regulatory Risks in Big Data Analytics and AI-Assisted Banking Software Development",
+    "is_referenced_by_count": 1,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

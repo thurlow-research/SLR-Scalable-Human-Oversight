@@ -1,0 +1,18 @@
+{
+  "key": "72W6R4JG",
+  "local_title": "Vibe-coding: feedback-based automated verification with no human code inspection, a feasibility study",
+  "local_date": "2026-04-16",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-04-16, DOI 10.48550/arxiv.2604.14867. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

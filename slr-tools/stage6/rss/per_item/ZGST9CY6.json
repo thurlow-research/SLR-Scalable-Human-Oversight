@@ -1,0 +1,46 @@
+{
+  "key": "ZGST9CY6",
+  "local_title": "Designing meaningful human oversight in AI",
+  "local_date": "2026-05-04",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1007/s43681-026-01147-7",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7160161627",
+    "doi": "10.1007/s43681-026-01147-7",
+    "title": "Designing meaningful human oversight in AI",
+    "type": "article",
+    "type_crossref": "",
+    "venue": "AI and Ethics",
+    "date": "2026-05-04",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 5,
+    "locations": [
+      {
+        "source": "AI and Ethics",
+        "type": "journal",
+        "landing_page_url": "https://doi.org/10.1007/s43681-026-01147-7",
+        "is_oa": true,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7160161627",
+      "doi": "https://doi.org/10.1007/s43681-026-01147-7"
+    },
+    "updated_date": "2026-09-02T07:38:04.252551"
+  },
+  "crossref": {
+    "type": "journal-article",
+    "container_title": "AI and Ethics",
+    "published": "2026-5-4",
+    "relation": {},
+    "title": "Designing meaningful human oversight in AI",
+    "is_referenced_by_count": 5,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

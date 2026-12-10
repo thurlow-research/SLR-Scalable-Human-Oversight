@@ -1,0 +1,92 @@
+{
+  "key": "JCTP8VXP",
+  "local_title": "ZORO: active rules for reliable vibe coding",
+  "local_date": "2026-04-17",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W7154952732",
+    "doi": "10.48550/arxiv.2604.15625",
+    "title": "ZORO: Active Rules for Reliable Vibe Coding",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2026-04-17",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.48550/arxiv.2604.15625",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7154952732",
+      "doi": "https://doi.org/10.48550/arxiv.2604.15625"
+    },
+    "updated_date": "2026-07-28T07:46:37.118299"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W7154952732",
+      "doi": "10.48550/arxiv.2604.15625",
+      "title": "ZORO: Active Rules for Reliable Vibe Coding",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-04-17",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.48550/arxiv.2604.15625",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7154952732",
+        "doi": "https://doi.org/10.48550/arxiv.2604.15625"
+      },
+      "updated_date": "2026-07-28T07:46:37.118299"
+    },
+    {
+      "openalex_id": "W7155245987",
+      "doi": "",
+      "title": "ZORO: Active Rules for Reliable Vibe Coding",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-04-17",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://arxiv.org/abs/2604.15625",
+          "is_oa": true,
+          "version": "submittedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7155245987"
+      },
+      "updated_date": "2026-08-26T07:47:46.906454"
+    }
+  ]
+}

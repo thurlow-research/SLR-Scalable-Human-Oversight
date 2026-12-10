@@ -1,0 +1,42 @@
+{
+  "zotero_key": "22JBEZNK",
+  "stated_problem": "Non-technical end-users increasingly rely on AI code generation for technical work such as data analysis, but LLMs remain unreliable and it is unclear whether such users can identify model errors in realistic, domain-specific scenarios. The authors frame this as a safety problem: if end-users cannot catch the AI's mistakes and the AI errs often enough, they cannot safely complete technical tasks under this setup.",
+  "stated_purpose": "To determine whether business end-users can safely use code-generating AI for advanced data analysis by testing their ability to identify flaws in natural-language explanations of AI-generated analyses, and to test whether restructured explanations and presented alternatives improve that ability.",
+  "study_type": "Experimental",
+  "method": "Two task-based surveys with author-planted flaws. Study 1 (n=10): participants read natural-language explanations of LLM-generated analyses for 8 high-level marketing tasks over a shared 27-week dataset and listed shortcomings; responses coded into technical / domain / neither and safety-critical categories. Study 2 (n=18): within-subject Latin Square design alternating two conditions (delineated-step formatting; formatting plus two alternatives per decision), 4 tasks per condition, 9 participants per condition-task pair, compared against 9 randomly sampled Study 1 participants. Participants were primed that the AI often errs, incentivised with a $6 bonus over $8 base pay, and required to restate the AI's methods first. CODER NOTE: Study 1 alone reads as a survey; Study 2 is a controlled within-subject experiment. Coded Experimental for the manipulated design; flip to Survey if the descriptive phase is treated as dominant.",
+  "population_unit": "Marketing, sales and business-development professionals with no professional programming or data-science experience, degree-educated, US/UK, using marketing data at least monthly; recruited via Prolific. Unit of analysis = the participant's assessment of one AI response (condition-task pair); secondary unit = the individual flaw identified.",
+  "sample_size": "Study 1: 10 participants x 8 tasks. Study 2: 18 participants, within-subject, 9 per condition-task pair, compared against 9 resampled Study 1 participants. 79 flaws identified in total across Study 1 participants. Dataset: 27 weeks of marketing/sales data for a hypothetical TV company.",
+  "ai_tool_studied": "Llama-3.1-70B-Instruct-Turbo (used both to generate the analysis code and to produce the natural-language explanations and alternatives).",
+  "key_finding": "Skeptical, incentivised, explicitly primed non-programmers still failed to detect safety-critical flaws in AI-generated data analyses, including flaws requiring no technical knowledge. No flaw was consistently detected and some safety-critical issues were missed by every participant. Participants did demonstrate the ability to identify technically-grounded flaws, but inconsistently. Restructuring explanations into delineated steps and offering alternatives had a positive but inconsistent effect, substantially improving detection for only one relatively obvious flaw; participants struggled to evaluate technical alternatives and showed low tolerance for deep engagement. The authors conclude business professionals cannot reliably verify AI-generated data analyses on their own.",
+  "quantitative_anchor_verbatim": "\"Of the 79 total flaws identified across all participants, 72.2% involved technical content, 33.3% involved domain-specific content, and 40.7% could be identified without technical or domain expertise.\" (S IV.B.1); \"With formatted responses, 8/9 participants identified the issue, versus 4/9 with formatting & alternatives and 5/10 in the preliminary study.\" (S V.B, Flaw 4.1); \"18 of 26 marketing/sales professionals reported using tools like ChatGPT to analyze data daily or weekly\" (S I); \"27 weeks of marketing and sales data for a hypothetical TV company\" (S IV); participants n=10 (Study 1) and n=18 (Study 2), \"Each condition-task pair is seen by 9 participants\" (S V.A); incentives \"$6 bonus (a 75% increase over the $8 base pay)\" (S IV.A).",
+  "anchor_location": "S I Introduction, p. 337; S IV.A-B Preliminary Survey and Results, pp. 338-339; Table I, p. 339; Fig. 3, p. 339; S V.A-B, pp. 339-340. Pages as printed in the IEEE VL/HCC 2025 proceedings (337-342).",
+  "limitations_stated_by_authors": "S VII Limitations & Future Work: verification was evaluated only through natural-language descriptions, and alternative representations such as visual diagrams may align better with non-technical users' mental models; user capabilities were treated as fixed, with skill-building left to future work; small sample sizes, especially in the second survey, limit definitive conclusions about the effects of formatting and alternatives; findings may not generalise to other non-technical user groups or to tasks with different demands; participants might detect more errors in their usual work environments or specialised marketing sub-domains. S V.B additionally states that, given the unclear mechanism and small sample size, the alternatives result \"remains early evidence\". S III scopes code-only issues such as hallucinated API calls out of the study.",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "scope_qualifies_headline",
+      "quantity": "\"business professionals cannot reliably verify AI-generated data analyses on their own\"",
+      "body": "S III: \"Participants see only natural language descriptions, with code hidden. Thus, code-only issues-like hallucinated API calls-are out of scope.\"",
+      "note": "The headline negative result is about verifying natural-language EXPLANATIONS of code, not about reviewing code. Participants never saw code. Used as evidence about widening the reviewer pool for AI-generated CODE, the claim needs that qualification stated, since the study deliberately excludes the code-inspection task.",
+      "zotero_notes": [
+        "Dissertation note - Primary (\u00a7109a named uses)"
+      ],
+      "severity": "high"
+    },
+    {
+      "type": "sample_size_qualifies_claim",
+      "quantity": "Effect of formatting and alternatives",
+      "body": "S VII: \"Our surveys are limited by their small sample sizes, especially in the second survey, which limit our ability to draw definitive conclusions about the effects of formatting and alternatives\"; S V.B: \"Given the unclear mechanism and small sample size, this remains early evidence.\"",
+      "note": "The headline verification-failure result rests on n=10; the formatting/alternatives result on n=18 with 9 per cell. The authors twice decline to draw definitive conclusions from the second study.",
+      "severity": "medium"
+    },
+    {
+      "type": "arithmetic_unreconcilable",
+      "quantity": "Flaw category percentages",
+      "body": "\"Of the 79 total flaws ... 72.2% ... 33.3% ... 40.7%\" (S IV.B.1)",
+      "note": "72.2% reconciles to 57/79 (72.15%). 33.3% and 40.7% do not resolve to integer counts out of 79 (26/79=32.9%, 27/79=34.2%; 32/79=40.5%, 33/79=41.8%). Categories are explicitly multi-label so the sum exceeding 100% is expected, but the denominator for the latter two is not recoverable as printed. Transcribe the fraction, not the percentage, if citing.",
+      "severity": "low"
+    }
+  ]
+}

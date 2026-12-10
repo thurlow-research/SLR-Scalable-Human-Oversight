@@ -1,0 +1,20 @@
+{
+  "key": "NRVQT89E",
+  "local_title": "LLM Critics Help Catch LLM Bugs",
+  "local_date": "2024-06-28",
+  "local_itemType": "preprint",
+  "local_doi": "10.48550/arXiv.2407.00215",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex/Scite: McAleese et al., LLM Critics Help Catch LLM Bugs \u2014 OpenAI paper, still arXiv-only per Scite. Also a Post_Accept_Closeout B7 partially-tagged item."
+  ],
+  "recommended_action": "No change.",
+  "notes": [
+    "Also one of the Post_Accept_Closeout \u00a7B7 'partially tagged' Accept-band papers -- when that adjudication pass reaches this paper, use the PUBLISHED text identified below, not the preprint."
+  ]
+}

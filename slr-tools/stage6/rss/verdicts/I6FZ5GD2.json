@@ -1,0 +1,21 @@
+{
+  "key": "I6FZ5GD2",
+  "local_title": "Illuminating LLM coding agents: visual analytics for deeper understanding and enhancement",
+  "local_date": "2025-08-18",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "preprint_to_published",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex: article at 'IEEE Transactions on Visualization and Computer Graphics', DOI 10.1109/tvcg.2026.3694444, 2026-05-19. No editorial notices (Scite, checked by DOI). Title similarity to local record: 1.0."
+  ],
+  "recommended_action": "Metadata-only update: DOI=10.1109/tvcg.2026.3694444, date=2026-05-19, itemType -> article; add orig-type:preprint / orig-date:2025-08-18 lineage tags.",
+  "notes": [
+    "Also one of the Post_Accept_Closeout \u00a7B7 'partially tagged' Accept-band papers -- when that adjudication pass reaches this paper, use the PUBLISHED text identified below, not the preprint.",
+    "Journal (IEEE TVCG) expansion of what may originate as a shorter workshop/vis paper -- title unchanged, but journal versions of visualization papers are sometimes substantially expanded. Recommend a light content spot-check against the published PDF even though the 'title unchanged -> copy-edit only' prior applies."
+  ]
+}

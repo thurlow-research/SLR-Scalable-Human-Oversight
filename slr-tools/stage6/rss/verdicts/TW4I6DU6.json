@@ -1,0 +1,20 @@
+{
+  "key": "TW4I6DU6",
+  "local_title": "On the Quest for Effectiveness in Human Oversight: Interdisciplinary Perspectives",
+  "local_date": "June 5, 2024",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1145/3630106.3659051",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2024-06-03, DOI 10.1145/3630106.3659051. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": [
+    "KNOWN DEFECT: free-text `date` field ('June 5, 2024') breaks positional year extraction. Report only, per instructions -- do not fix in this pass."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "key": "5VTAJISY",
+  "local_title": "Human-In-the-loop software development agents",
+  "local_date": "2025",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/ICSE-SEIP66354.2025.00036",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2025-04-27, DOI 10.1109/icse-seip66354.2025.00036. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

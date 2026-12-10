@@ -1,0 +1,74 @@
+{
+  "key": "HBR7QZ2C",
+  "local_title": "Designing a policy engine for agentic AI systems: from governance requirements to runtime enforcement",
+  "local_date": "2025-12-12",
+  "local_itemType": "journalArticle",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W7114906097",
+    "doi": "10.2139/ssrn.5904104",
+    "title": "Designing a Policy Engine for Agentic AI Systems: From Governance Requirements to Runtime Enforcement",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "SSRN Electronic Journal",
+    "date": "2025-01-01",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "SSRN Electronic Journal",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.2139/ssrn.5904104",
+        "is_oa": true,
+        "version": "acceptedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7114906097",
+      "doi": "https://doi.org/10.2139/ssrn.5904104"
+    },
+    "updated_date": "2026-08-04T08:18:43.703281"
+  },
+  "crossref": {
+    "type": "posted-content",
+    "container_title": null,
+    "published": "2025",
+    "relation": {},
+    "title": "Designing a Policy Engine for Agentic AI Systems: From Governance Requirements to Runtime Enforcement",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W7114906097",
+      "doi": "10.2139/ssrn.5904104",
+      "title": "Designing a Policy Engine for Agentic AI Systems: From Governance Requirements to Runtime Enforcement",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "SSRN Electronic Journal",
+      "date": "2025-01-01",
+      "year": 2025,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "SSRN Electronic Journal",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.2139/ssrn.5904104",
+          "is_oa": true,
+          "version": "acceptedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7114906097",
+        "doi": "https://doi.org/10.2139/ssrn.5904104"
+      },
+      "updated_date": "2026-08-04T08:18:43.703281"
+    }
+  ]
+}

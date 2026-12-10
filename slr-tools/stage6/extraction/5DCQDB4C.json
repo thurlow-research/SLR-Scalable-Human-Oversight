@@ -1,0 +1,53 @@
+{
+  "zotero_key": "5DCQDB4C",
+  "stated_problem": "Legislation and ethical guidelines worldwide -- most prominently Article 14 of the EU AI Act -- assign a central role to effective human oversight of high-risk AI systems, meaning oversight that reliably reduces risk. But research casts doubt on whether humans can actually be effective overseers: distinguishing accurate from inaccurate outputs is hard even for experts, people underestimate that systems produce unfair outputs, and they sometimes introduce unfairness by overwriting fair outputs. The conditions under which error detection succeeds are therefore poorly understood, despite oversight regimes depending on it.",
+  "stated_purpose": "To argue that reliable error detection (covering both inaccuracy and unfairness) is the foundation of effective human oversight, and to propose Signal Detection Theory as a framework for understanding what affects overseers' sensitivity and response bias -- including the specifics required to extend it to unfairness detection -- together with a research agenda.",
+  "study_type": "n/a",
+  "method": "n/a",
+  "population_unit": "n/a",
+  "sample_size": "n/a",
+  "ai_tool_studied": "n/a",
+  "key_finding": "Central theme: effective human oversight reduces, in practice, to effective error detection plus effective intervention, and error detection can be decomposed with Signal Detection Theory into two separable quantities -- sensitivity (how well an overseer distinguishes erroneous from normal outputs) and response bias (how much evidence they require before declaring an error). The authors argue this separation matters because interventions that look like they improve oversight may only shift the threshold rather than the discrimination. They extend SDT beyond its classical accuracy framing to unfairness detection, which requires first choosing a standard for what counts as unfair -- a step with no analogue in classical signal detection. They then map task-, system- and person-related moderators onto each of the two quantities. A notable integrative claim is that algorithm aversion, algorithm appreciation and automation bias can all be re-described as response-bias effects rather than as distinct phenomena. The paper proposes that SDT could supply concrete measures for auditing and certification, giving regulators a way to test when oversight is actually effective under AI Act Articles 13 and 14. No data are collected; the contribution is the framework mapping plus a research agenda.",
+  "quantitative_anchor_verbatim": "This paper reports NO empirical results and no data. It is a conceptual/theoretical contribution. The only formal quantities are imported SDT definitions: \"A common measure of sensitivity is d'\" (S3) and \"A common measure of the response bias is c. It reflects where the overseer's response [criterion lies]\" (S3), with formulas cited to Stanislaw & Todorov (1999) and Hautus et al. (2022). Table 2 lists proposed task-, system- and person-related factors affecting sensitivity and response bias; these are hypotheses for future research, not measured effects. No figure in this paper is citable as evidence about oversight performance.",
+  "anchor_location": "S3 Signal Detection Theory and the Detection of Errors (d' and c definitions, ~p.7); Table 2 (proposed moderators); S4 future research directions, pp.22-23; S5 Conclusion, p.23. Minds and Machines (2025) 35:1, 30 pages, DOI 10.1007/s11023-024-09701-0.",
+  "limitations_stated_by_authors": "No dedicated limitations section; constraints are stated within the future-research discussion (S4). The authors note there is very little empirical work using an SDT perspective on detection of inaccurate AI outputs and 'none we are aware of' using it for detection of unfair outputs -- so the framework is untested in its main proposed application. They caution that the paper's treatment assumes equal-variance SDT for binary decisions, that this assumption may not fit empirical data, and that conclusions about sensitivity and response bias 'may be inappropriate if assumptions for specific variants of SDT are not met' -- explicitly noting a significant sensitivity difference under equal-variance assumptions may not survive unequal-variance assumptions. They recommend mixed-level regressions modelling participants and stimuli as random factors as the current state of the art. They also scope the paper to oversight at runtime or inspection time, excluding lifecycle oversight by other stakeholders, and note that unfairness detection requires first choosing a fairness standard.",
+  "conflict_of_interest_funding": "Funding declared: \"Open Access funding enabled and organized by Projekt DEAL. Work on this article was partially funded by the VolkswagenStiftung in the project 'Explainable Intelligent System' (AZ 98513), by the German Research Foundation DFG in the project 389792660 as part of the Transregional Collaborative Research Center TRR 248 'Foundations of Perspicuous Software Systems', and by the European Regional Development Fund (ERDF) and the Saarland within the scope of the (To)CERTAIN project as part of the Center for European Research in Trusted Artificial Intelligence (CERTAIN).\" Public and foundation research funding; no vendor or commercial interest declared.",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "framework_untested_in_target_domain",
+      "quantity": "Applicability of SDT to unfairness detection",
+      "body": "S4: there are few empirical studies using an SDT perspective for detection of inaccurate AI outputs \"and none we are aware of using an SDT perspective for the detection of unfair outputs of AI-based systems\"",
+      "note": "The paper's distinctive extension -- SDT for unfairness detection -- has, by the authors' own statement, zero empirical instances. The sensitivity/response-bias decomposition can be cited as a conceptual instrument; it cannot be cited as a validated measurement approach for oversight.",
+      "severity": "high"
+    },
+    {
+      "type": "domain_scope_mismatch",
+      "quantity": "Applicability to AI-generated code",
+      "body": "Worked examples throughout are hiring, medical diagnosis, autonomous driving, judicial decisions and loan/benefit fairness. No code-generation or code-review example appears.",
+      "note": "Corroborates the arbiter's Context demotion recorded in the Zotero note. The framework is general-AI output evaluation; applying sensitivity/response-bias to code review requires defining what counts as signal and noise in a diff, which this paper does not do. Any use in a code-oversight argument is an extension by the citing author, not a claim of this paper.",
+      "zotero_notes": [
+        "arbiter (2026-08-24)"
+      ],
+      "severity": "medium"
+    },
+    {
+      "type": "note_verified",
+      "quantity": "SDT sensitivity/response-bias distinction and moderator levels",
+      "body": "S3 defines d' and c; Table 2 and S4 present task-, system- and person-related factors affecting each.",
+      "note": "dissertation-input note (\"distinguishing detection sensitivity from response bias and naming task/system/person-level moderators of each\") is CONFIRMED against the full text. The arbiter note's quoted strings \"a common measure of sensitivity is d'\" and \"a common measure of the response bias is c\" are also verbatim accurate, as is the attribution to Stanislaw (Stanislaw & Todorov 1999).",
+      "zotero_notes": [
+        "dissertation-input (high/theory, batch sweep 2026-08-16)",
+        "arbiter (2026-08-24)"
+      ],
+      "severity": "low"
+    },
+    {
+      "type": "prepopulated_field_empty",
+      "quantity": "Contribution type and Evaluation basis",
+      "body": "cal:human facets on this item are general-ai, intro-framing, risk-bias, risk-overreliance -- none of which maps to a contribution type or evaluation basis in prepopulate_extraction.py.",
+      "note": "Both fields prepopulate blank. On reading, the paper is a theoretical/conceptual contribution with no evaluation. Flagged so the blank is understood as a vocabulary gap rather than an extraction miss; the Codebook dropdown has no 'Theoretical' value, with 'Position or vision' the nearest fit.",
+      "severity": "low"
+    }
+  ]
+}

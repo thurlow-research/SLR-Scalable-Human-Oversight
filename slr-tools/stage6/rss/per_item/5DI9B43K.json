@@ -1,0 +1,101 @@
+{
+  "key": "5DI9B43K",
+  "local_title": "Towards verified code reasoning by LLMs",
+  "local_date": "2025-09-30",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W7164375192",
+    "doi": "10.1145/3819802.3820578",
+    "title": "Towards Verified Code Reasoning by LLMs",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2026-06-11",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1145/3819802.3820578",
+        "is_oa": true,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7164375192",
+      "doi": "https://doi.org/10.1145/3819802.3820578"
+    },
+    "updated_date": "2026-07-29T14:22:42.915294"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "Proceedings of the 2026 ACM SIGPLAN International Workshop on Principles of Agentic Engineering",
+    "published": "2026-6-15",
+    "relation": {},
+    "title": "Towards Verified Code Reasoning by LLMs",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W7164375192",
+      "doi": "10.1145/3819802.3820578",
+      "title": "Towards Verified Code Reasoning by LLMs",
+      "type": "conference-paper",
+      "type_crossref": "",
+      "venue": "",
+      "date": "2026-06-11",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "",
+          "type": "",
+          "landing_page_url": "https://doi.org/10.1145/3819802.3820578",
+          "is_oa": true,
+          "version": "publishedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7164375192",
+        "doi": "https://doi.org/10.1145/3819802.3820578"
+      },
+      "updated_date": "2026-07-29T14:22:42.915294"
+    },
+    {
+      "openalex_id": "W4415250830",
+      "doi": "10.1109/hpec67600.2025.11196666",
+      "title": "Towards Automated Reasoning Chains for Verification of LLM-Generated Scientific Code",
+      "type": "conference-paper",
+      "type_crossref": "",
+      "venue": "",
+      "date": "2025-09-15",
+      "year": 2025,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "",
+          "type": "",
+          "landing_page_url": "https://doi.org/10.1109/hpec67600.2025.11196666",
+          "is_oa": false,
+          "version": "publishedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4415250830",
+        "doi": "https://doi.org/10.1109/hpec67600.2025.11196666"
+      },
+      "updated_date": "2026-07-29T14:22:42.915294"
+    }
+  ]
+}

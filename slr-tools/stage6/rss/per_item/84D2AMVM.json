@@ -1,0 +1,53 @@
+{
+  "key": "84D2AMVM",
+  "local_title": "Realizing the promise of AI governance involving humans-in-the-loop",
+  "local_date": "2024",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1007/978-3-031-76827-9_7",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4405897668",
+    "doi": "10.1007/978-3-031-76827-9_7",
+    "title": "Realizing the Promise of AI Governance Involving Humans-in-the-Loop",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "Lecture notes in computer science",
+    "date": "2024-01-01",
+    "year": 2024,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 8,
+    "locations": [
+      {
+        "source": "Lecture notes in computer science",
+        "type": "book series",
+        "landing_page_url": "https://doi.org/10.1007/978-3-031-76827-9_7",
+        "is_oa": false,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "NPARC",
+        "type": "repository",
+        "landing_page_url": "https://nrc-publications.canada.ca/eng/view/object/?id=a4d815b0-eab9-432f-9f43-95b5ad52ff24",
+        "is_oa": false,
+        "version": "acceptedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4405897668",
+      "doi": "https://doi.org/10.1007/978-3-031-76827-9_7"
+    },
+    "updated_date": "2026-08-28T12:50:07.497085"
+  },
+  "crossref": {
+    "type": "book-chapter",
+    "container_title": "Lecture Notes in Computer Science",
+    "published": "2024",
+    "relation": {},
+    "title": "Realizing the Promise of AI Governance Involving Humans-in-the-Loop",
+    "is_referenced_by_count": 10,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

@@ -1,0 +1,45 @@
+{
+  "key": "H2BEFSP9",
+  "local_title": "MetaGPT: meta programming for multi-agent collaborative framework",
+  "local_date": "2024",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.48550/arxiv.2308.00352",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4385963839",
+    "doi": "10.48550/arxiv.2308.00352",
+    "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2023-08-01",
+    "year": 2023,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 152,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "http://arxiv.org/abs/2308.00352",
+        "is_oa": true,
+        "version": "submittedVersion"
+      },
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.48550/arxiv.2308.00352",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4385963839",
+      "doi": "https://doi.org/10.48550/arxiv.2308.00352"
+    },
+    "updated_date": "2026-08-26T07:47:46.906454"
+  },
+  "crossref": null,
+  "title_similarity": 0.9846,
+  "candidates": []
+}

@@ -1,0 +1,46 @@
+{
+  "key": "22JBEZNK",
+  "local_title": "Non-programmers assessing AI-generated code: a case study of business users analyzing data",
+  "local_date": "2025-10-07",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/VL-HCC65237.2025.00044",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7117237513",
+    "doi": "10.1109/vl-hcc65237.2025.00044",
+    "title": "Non-programmers Assessing AI-Generated Code: A Case Study of Business Users Analyzing Data",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2025-10-07",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1109/vl-hcc65237.2025.00044",
+        "is_oa": false,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7117237513",
+      "doi": "https://doi.org/10.1109/vl-hcc65237.2025.00044"
+    },
+    "updated_date": "2026-07-29T14:22:42.915294"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "2025 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC)",
+    "published": "2025-10-7",
+    "relation": {},
+    "title": "Non-programmers Assessing AI-Generated Code: A Case Study of Business Users Analyzing Data",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

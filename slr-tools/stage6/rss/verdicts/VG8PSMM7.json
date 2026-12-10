@@ -1,0 +1,18 @@
+{
+  "key": "VG8PSMM7",
+  "local_title": "Benchmarking and validation of prompting techniques for AI-assisted industrial PLC programming",
+  "local_date": "2026",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1016/j.mlwa.2025.100804",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): article, Machine Learning with Applications, 2025-11-27, DOI 10.1016/j.mlwa.2025.100804. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

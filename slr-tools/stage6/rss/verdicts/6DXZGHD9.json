@@ -1,0 +1,18 @@
+{
+  "key": "6DXZGHD9",
+  "local_title": "A generative AI cybersecurity risks mitigation model for code generation: using ANN-ISM hybrid approach",
+  "local_date": "2026",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1038/s41598-025-34350-3",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): article, Scientific Reports, 2026-01-14, DOI 10.1038/s41598-025-34350-3. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

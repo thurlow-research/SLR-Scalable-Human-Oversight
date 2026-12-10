@@ -1,0 +1,46 @@
+{
+  "key": "PPMTM4DG",
+  "local_title": "Fight fire with fire: how much can we trust ChatGPT on source code-related tasks?",
+  "local_date": "Dec. 2024",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1109/TSE.2024.3492204",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4404057519",
+    "doi": "10.1109/tse.2024.3492204",
+    "title": "Fight Fire With Fire: How Much Can We Trust ChatGPT on Source Code-Related Tasks?",
+    "type": "article",
+    "type_crossref": "",
+    "venue": "IEEE Transactions on Software Engineering",
+    "date": "2024-11-05",
+    "year": 2024,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 23,
+    "locations": [
+      {
+        "source": "IEEE Transactions on Software Engineering",
+        "type": "journal",
+        "landing_page_url": "https://doi.org/10.1109/tse.2024.3492204",
+        "is_oa": false,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4404057519",
+      "doi": "https://doi.org/10.1109/tse.2024.3492204"
+    },
+    "updated_date": "2026-08-30T07:30:35.949966"
+  },
+  "crossref": {
+    "type": "journal-article",
+    "container_title": "IEEE Transactions on Software Engineering",
+    "published": "2024-12",
+    "relation": {},
+    "title": "Fight Fire With Fire: How Much Can We Trust ChatGPT on Source Code-Related Tasks?",
+    "is_referenced_by_count": 26,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

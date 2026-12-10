@@ -1,0 +1,127 @@
+{
+  "key": "ZUM76CCG",
+  "local_title": "Generative AI in systems engineering: a framework for risk assessment of large language models",
+  "local_date": "2026-02-04",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W7160522032",
+    "doi": "10.1109/syscon66367.2026.11503606",
+    "title": "Generative AI in Systems Engineering: A Framework for Risk Assessment of Large Language Models",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2026-04-06",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1109/syscon66367.2026.11503606",
+        "is_oa": false,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7160522032",
+      "doi": "https://doi.org/10.1109/syscon66367.2026.11503606"
+    },
+    "updated_date": "2026-07-29T14:22:42.915294"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "2026 IEEE International Systems Conference (SysCon)",
+    "published": "2026-4-6",
+    "relation": {},
+    "title": "Generative AI in Systems Engineering: A Framework for Risk Assessment of Large Language Models",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W7160522032",
+      "doi": "10.1109/syscon66367.2026.11503606",
+      "title": "Generative AI in Systems Engineering: A Framework for Risk Assessment of Large Language Models",
+      "type": "conference-paper",
+      "type_crossref": "",
+      "venue": "",
+      "date": "2026-04-06",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "",
+          "type": "",
+          "landing_page_url": "https://doi.org/10.1109/syscon66367.2026.11503606",
+          "is_oa": false,
+          "version": "publishedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7160522032",
+        "doi": "https://doi.org/10.1109/syscon66367.2026.11503606"
+      },
+      "updated_date": "2026-07-29T14:22:42.915294"
+    },
+    {
+      "openalex_id": "W7128096375",
+      "doi": "",
+      "title": "Generative AI in Systems Engineering: A Framework for Risk Assessment of Large Language Models",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-02-04",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "http://arxiv.org/abs/2602.04358",
+          "is_oa": true,
+          "version": "submittedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7128096375"
+      },
+      "updated_date": "2026-08-26T07:47:46.906454"
+    },
+    {
+      "openalex_id": "W7127922231",
+      "doi": "10.48550/arxiv.2602.04358",
+      "title": "Generative AI in Systems Engineering: A Framework for Risk Assessment of Large Language Models",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-02-04",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.48550/arxiv.2602.04358",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7127922231",
+        "doi": "https://doi.org/10.48550/arxiv.2602.04358"
+      },
+      "updated_date": "2026-08-16T07:02:28.622633"
+    }
+  ]
+}

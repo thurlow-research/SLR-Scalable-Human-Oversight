@@ -1,0 +1,60 @@
+{
+  "key": "REZGA5WF",
+  "local_title": "Speed at the cost of quality: how cursor AI increases short-term velocity and long-term complexity in open-source projects",
+  "local_date": "2026",
+  "local_itemType": "preprint",
+  "local_doi": "10.1145/3793302.3793349",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4416026021",
+    "doi": "10.1145/3793302.3793349",
+    "title": "Speed at the Cost of Quality",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2026-04-13",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 5,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1145/3793302.3793349",
+        "is_oa": true,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "http://arxiv.org/abs/2511.04427",
+        "is_oa": true,
+        "version": "submittedVersion"
+      },
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.48550/arxiv.2511.04427",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4416026021",
+      "doi": "https://doi.org/10.1145/3793302.3793349"
+    },
+    "updated_date": "2026-08-29T07:29:34.045763"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "Proceedings of the 23rd International Conference on Mining Software Repositories",
+    "published": "2026-4-13",
+    "relation": {},
+    "title": "Speed at the Cost of Quality",
+    "is_referenced_by_count": 3,
+    "update_to": []
+  },
+  "title_similarity": 0.3758,
+  "candidates": []
+}

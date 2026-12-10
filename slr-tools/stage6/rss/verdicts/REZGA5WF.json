@@ -1,0 +1,18 @@
+{
+  "key": "REZGA5WF",
+  "local_title": "Speed at the cost of quality: how cursor AI increases short-term velocity and long-term complexity in open-source projects",
+  "local_date": "2026",
+  "local_itemType": "preprint",
+  "local_doi": "10.1145/3793302.3793349",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "preprint_to_published",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex: conference-paper at 'Proceedings of the 23rd International Conference on Mining Software Repositories', DOI 10.1145/3793302.3793349, 2026-04-13. No editorial notices (Scite, checked by DOI). Title similarity to local record: 0.3758."
+  ],
+  "recommended_action": "Metadata-only update: DOI=10.1145/3793302.3793349, date=2026-04-13, itemType -> conference-paper; add orig-type:preprint / orig-date:2026 lineage tags.",
+  "notes": []
+}

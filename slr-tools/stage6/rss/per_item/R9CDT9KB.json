@@ -1,0 +1,46 @@
+{
+  "key": "R9CDT9KB",
+  "local_title": "Trust-calibrated multi-stage large language model pipeline for vulnerability assessment in DevSecOps workflows",
+  "local_date": "2025-12-08",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/ACSACW69556.2025.00074",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7134958717",
+    "doi": "10.1109/acsacw69556.2025.00074",
+    "title": "Trust-Calibrated Multi-Stage Large Language Model Pipeline for Vulnerability Assessment in DevSecOps Workflows",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2025-12-08",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 3,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1109/acsacw69556.2025.00074",
+        "is_oa": false,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7134958717",
+      "doi": "https://doi.org/10.1109/acsacw69556.2025.00074"
+    },
+    "updated_date": "2026-08-28T12:50:07.497085"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "2025 Annual Computer Security Applications Conference Workshops (ACSAC Workshops)",
+    "published": "2025-12-8",
+    "relation": {},
+    "title": "Trust-Calibrated Multi-Stage Large Language Model Pipeline for Vulnerability Assessment in DevSecOps Workflows",
+    "is_referenced_by_count": 3,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}
