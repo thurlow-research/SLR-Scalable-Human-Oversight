@@ -10,7 +10,9 @@
 # OS / tooling
 .DS_Store
 **/.DS_Store
-.claude/
+# .claude/ is local session state EXCEPT the project skills, which are versioned here
+.claude/*
+!.claude/skills/
 # python build/cache artifacts (regenerable)
 __pycache__/
 **/__pycache__/
