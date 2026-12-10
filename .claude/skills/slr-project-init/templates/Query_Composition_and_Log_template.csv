@@ -1,0 +1,2 @@
+query_id,category,database,search_field,query_string,date_run,hit_count,status,notes
+Q-IEX-01,EXAMPLE,IEEE Xplore,abstract,"(""example phrase"" OR example*) AND (governance OR oversight)",2026-MM-DD,0,draft,"Calibration query — verify field syntax before locking"
