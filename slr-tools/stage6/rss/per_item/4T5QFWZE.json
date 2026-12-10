@@ -1,0 +1,118 @@
+{
+  "key": "4T5QFWZE",
+  "local_title": "More code, less reuse: investigating code quality and reviewer sentiment towards AI-generated pull requests",
+  "local_date": "2026-01-29",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W7126282240",
+    "doi": "",
+    "title": "More Code, Less Reuse: Investigating Code Quality and Reviewer Sentiment towards AI-generated Pull Requests",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2026-01-29",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "http://arxiv.org/abs/2601.21276",
+        "is_oa": true,
+        "version": "submittedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7126282240"
+    },
+    "updated_date": "2026-08-26T07:47:46.906454"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W7126282240",
+      "doi": "",
+      "title": "More Code, Less Reuse: Investigating Code Quality and Reviewer Sentiment towards AI-generated Pull Requests",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-01-29",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "http://arxiv.org/abs/2601.21276",
+          "is_oa": true,
+          "version": "submittedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7126282240"
+      },
+      "updated_date": "2026-08-26T07:47:46.906454"
+    },
+    {
+      "openalex_id": "W7126208042",
+      "doi": "10.48550/arxiv.2601.21276",
+      "title": "More Code, Less Reuse: Investigating Code Quality and Reviewer Sentiment towards AI-generated Pull Requests",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-01-29",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.48550/arxiv.2601.21276",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7126208042",
+        "doi": "https://doi.org/10.48550/arxiv.2601.21276"
+      },
+      "updated_date": "2026-08-16T07:02:28.622633"
+    },
+    {
+      "openalex_id": "W7171989356",
+      "doi": "10.1145/3793302.3793622",
+      "title": "More Code, Less Reuse: Investigation on Code Quality and Reviewer Sentiment towards AI-generated Pull Requests",
+      "type": "conference-paper",
+      "type_crossref": "",
+      "venue": "",
+      "date": "2026-04-13",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "",
+          "type": "",
+          "landing_page_url": "https://doi.org/10.1145/3793302.3793622",
+          "is_oa": true,
+          "version": "publishedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7171989356",
+        "doi": "https://doi.org/10.1145/3793302.3793622"
+      },
+      "updated_date": "2026-08-27T14:10:00.468798"
+    }
+  ]
+}

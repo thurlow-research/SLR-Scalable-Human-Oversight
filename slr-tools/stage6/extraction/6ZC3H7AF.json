@@ -1,0 +1,63 @@
+{
+  "zotero_key": "6ZC3H7AF",
+  "stated_problem": "AI agent frameworks now load modular 'agent skills' -- packages of instructions plus executable code that extend agent capability on demand -- and these execute with implicit trust and minimal vetting, creating a significant but uncharacterised attack surface. Marketplaces aggregate third-party skills without mandatory security review. The authors identify a consent gap: users approve an entire skill without reviewing its capabilities, after which it holds persistent permissions to read and write files, download code and open network connections without further prompts. Prior LLM security work targets model behaviour (jailbreaks, prompt injection) rather than the code and instructions agents trust implicitly, so basic questions about prevalence and pattern remained unanswered.",
+  "stated_purpose": "To conduct the first large-scale empirical security analysis of the agent skill ecosystem, answering what vulnerability types exist in real-world skills (RQ1), how common they are across categories (RQ2), and what patterns characterise vulnerable skills (RQ3).",
+  "study_type": "Observational",
+  "method": "Large-scale marketplace mining plus tool-based detection. An automated pipeline crawled two major skill marketplaces (skills.rest, skillsmp.com); after filtering and deduplication the surviving skills were analysed with SkillScan, a purpose-built multi-stage framework combining static code analysis with LLM-based semantic classification (LLMGuard classifiers for prompt injection, secrets detection and content moderation). Two person-months of manual annotation produced a ground-truth dataset used to build and evaluate the detector: taxonomy grounded by iterative coding on a development sample, calibrated on 300 skills, and validated against 200 manually annotated labels with inter-annotator agreement of Cohen's kappa = 0.83. A separate dynamic-validation exercise and an appendix comparison against Bandit, Semgrep and Snyk Code on a 100-skill balanced subset were also run. Findings responsibly disclosed to platform maintainers before publication.",
+  "population_unit": "Publicly listed agent skills on community marketplaces, snapshot December 2025. Unit of analysis = the individual skill package; secondary unit = the vulnerability instance.",
+  "sample_size": "42,447 skills collected; 31,132 unique skills analysed after filtering and deduplication, spanning 8 functional categories. 8,126 skills found vulnerable. Ground truth: 500 skills manually annotated (300 calibration, 200 validation). Tool comparison: 100-skill subset (50 vulnerable, 50 benign). Per-category detection metrics based on n=28-45 per category. Dynamic validation covered 0.3% of flagged skills.",
+  "ai_tool_studied": "Agent skills as an artifact class rather than one assistant. Platforms named as supporting the architecture: Claude Code, Codex CLI, Gemini CLI. Detection tooling built by the authors (SkillScan, using LLMGuard); comparison tools Bandit, Semgrep, Snyk Code.",
+  "key_finding": "26.1% of 31,132 analysed agent skills contained at least one vulnerability, spanning 14 distinct patterns across four categories. Data exfiltration (13.3%) and privilege escalation (11.8%) were most prevalent, and 5.2% exhibited high-severity patterns the authors describe as strongly suggesting malicious intent. The strongest structural predictor is whether a skill bundles executable code: skills shipping scripts were 2.12 times more likely to be vulnerable than instruction-only skills (OR = 2.12, p < 0.001). Security and red-team skills showed the highest raw rate at 67.4%, though the authors caution this conflates legitimate security-tool functionality with genuine vulnerability. The wider argument is that agent skills inherit the risk profile of browser extensions, IDE plugins and npm packages but with full code execution, dynamic task-triggered loading, minimal vetting and high autonomy -- and that dynamic context-triggered loading reduces human review opportunity relative to traditional packages. The authors call for capability-based permission systems and mandatory security vetting.",
+  "quantitative_anchor_verbatim": "\"collecting 42,447 skills from two major marketplaces and systematically analyzing 31,132 using SkillScan\"; \"26.1% of skills contain at least one vulnerability, spanning 14 distinct patterns across four categories--prompt injection, data exfiltration, privilege escalation, and supply chain risks. Data exfiltration (13.3%) and privilege escalation (11.8%) are most prevalent, while 5.2% of skills exhibit high-severity patterns strongly suggesting malicious intent. We find that skills bundling executable scripts are 2.12x more likely to contain vulnerabilities than instruction-only skills (OR=2.12, p < 0.001).\" (Abstract). \"(1) a grounded vulnerability taxonomy derived from 8,126 vulnerable skills, (2) a validated detection methodology achieving 86.7% precision and 82.5% recall\" (Abstract). \"Security/Red-team skills have the highest raw vulnerability rate (67.4%), though this conflates legitimate security tool functionality with actual vulnerabilities.\" (S1). Taxonomy validation: \"validated against 200 manually annotated ground truth labels (Cohen's kappa = 0.83)\" (S1). Replication variance: \"5.5% run-to-run variance and 9.0% prompt-variant variance may compound to 10-15% total variance under replication\" (Internal Validity). Per-category: \"wide confidence intervals (+/-10-14%) due to small sample sizes (n=28-45 per category)\". Dynamic validation: \"This validation covers only 0.3% of flagged skills and only high-confidence cases.\" CITED FROM OTHER WORK: MCP study found \"7.2% of servers vulnerable and 5.5% exhibiting tool poisoning [15]\"; \"5.6% of 52,000 [VS Code] extensions with suspicious behavior [10]\"; \"24 CVEs across AI-powered IDEs\" [18]; GTG-1002 campaign \"with 80-90% of tactical operations running autonomously [6]\".",
+  "anchor_location": "Abstract, p.1; S1 Introduction and Contributions, pp.1-2; S2.1 Agent Skills and Ecosystem, Table 1, p.3; S2.2 Threat Model; Threats to Validity (Construct/Internal/External/Statistical Conclusion); Appendix F tool comparison, Table 16. arXiv:2601.10338v1, 23 pages.",
+  "limitations_stated_by_authors": "Four-part threats section plus appendix limitations. Construct validity: the authors explicitly question whether 'vulnerability' measures what they intend. Internal validity: 86.7% precision and 82.5% recall on a 200-skill validation set; false positives arise from legitimate uses of flagged patterns (e.g. security skills accessing credentials) and false negatives from obfuscated or delayed-execution attacks; the hybrid LLM classifier is non-deterministic with 5.5% run-to-run and 9.0% prompt-variant variance that 'may compound to 10-15% total variance under replication', mitigated by using static patterns as primary signal, documenting API versions and releasing annotations. External validity: the December 2025 snapshot of 31,132 public skills may not represent enterprise deployments with proprietary skills, informally shared skills, or future ecosystem states; the temporal limitation is called 'fundamental' since prevalence may fall as vetting improves or rise as attackers develop evasion, so the findings characterise only the initial ecosystem state. Statistical conclusion validity: per-category detection metrics have +/-10-14% confidence intervals from small per-category samples (n=28-45), so differences between categories are NOT statistically significant at alpha = 0.05. Appendix: dynamic validation covered only 0.3% of flagged skills and only high-confidence cases, leaving lower-confidence predictions and subtle vulnerabilities such as delayed execution and conditional triggers unvalidated.",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "headline_is_detector_output_not_ground_truth",
+      "quantity": "26.1% of skills contain at least one vulnerability",
+      "body": "Detection performance: \"86.7% precision and 82.5% recall on a 200-skill validation set\"; replication variance \"10-15% total variance under replication\"",
+      "note": "The 26.1% is the output of an imperfect, partly non-deterministic detector, not a verified count. At 86.7% precision roughly one in seven flagged skills is a false positive; at 82.5% recall some are missed. The authors' own stated 10-15% replication variance means a re-run could plausibly report anywhere from roughly 22% to 30%. Cite 26.1% as a detector-estimated prevalence with those bounds, never as a measured proportion. The existing Zotero theme-anchor note states the 26.1% without this caveat.",
+      "zotero_notes": [
+        "Theme anchor: AI-tooling supply chain"
+      ],
+      "severity": "high"
+    },
+    {
+      "type": "category_rate_self_acknowledged_confound",
+      "quantity": "67.4% vulnerability rate for Security/Red-team skills",
+      "body": "S1: \"though this conflates legitimate security tool functionality with actual vulnerabilities\"; Internal Validity: \"False positives arise from legitimate uses of flagged patterns (e.g., security skills accessing credentials)\"",
+      "note": "The highest and most alarming category rate is one the authors say is contaminated by design -- a penetration-testing skill legitimately reads credentials and executes shell commands. This is the single most quotable figure in the paper and the least defensible. Do not cite 67.4% as a vulnerability rate.",
+      "severity": "high"
+    },
+    {
+      "type": "category_differences_not_significant",
+      "quantity": "Per-category vulnerability rates",
+      "body": "Statistical Conclusion Validity: \"Per-category detection metrics have wide confidence intervals (+/-10-14%) due to small sample sizes (n=28-45 per category), meaning differences between categories are not statistically significant at alpha = 0.05.\"",
+      "note": "Any claim that one skill category is riskier than another is unsupported by this paper's own statistics. Only the aggregate figure and the scripts-vs-instructions odds ratio (which is tested, p < 0.001) carry statistical weight.",
+      "severity": "high"
+    },
+    {
+      "type": "internal_inconsistency",
+      "quantity": "Whether the paper compares SkillScan against existing static analysis tools",
+      "body": "Internal Validity section: \"A limitation is the absence of direct comparison to existing static analysis tools (e.g., Semgrep, Bandit, Snyk)... future work should benchmark against standard scanners to quantify incremental value.\" Appendix F: \"we compared performance against three established static analysis tools on a 100-skill subset (50 vulnerable, 50 benign per ground truth)\" -- naming Bandit, Semgrep and Snyk Code, with results in Table 16.",
+      "note": "The threats section declares the comparison absent and defers it to future work; Appendix F performs exactly that comparison against exactly those three tools. One of the two sections was not updated. If the incremental-value question matters, use Appendix F Table 16, not the threats statement.",
+      "severity": "medium"
+    },
+    {
+      "type": "validation_coverage",
+      "quantity": "Dynamic validation of flagged skills",
+      "body": "Appendix: \"This validation covers only 0.3% of flagged skills and only high-confidence cases.\"",
+      "note": "0.3% of 8,126 flagged skills is roughly 24 skills, and only the easiest ones. The claim that flagged patterns are exploitable in practice rests on that sample. Static detection plus a 200-skill annotation set is the real evidentiary base.",
+      "severity": "medium"
+    },
+    {
+      "type": "cited_figures_not_own_results",
+      "quantity": "7.2% of MCP servers vulnerable; 5.6% of 52,000 VS Code extensions suspicious; 24 CVEs in AI IDEs; 80-90% autonomous tactical operations in GTG-1002",
+      "body": "S2.1 and S2.2, cited to [15], [10], [18], [6]",
+      "note": "All second-hand context figures. The GTG-1002 '80-90% of tactical operations running autonomously' in particular is an attractive oversight-collapse statistic but originates in a vendor threat report cited here, not in this study.",
+      "severity": "medium"
+    }
+  ]
+}

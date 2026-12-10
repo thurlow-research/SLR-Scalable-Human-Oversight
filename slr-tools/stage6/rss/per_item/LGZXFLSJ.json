@@ -1,0 +1,130 @@
+{
+  "key": "LGZXFLSJ",
+  "local_title": "Causal mapping of the risks of using generative ai in software development",
+  "local_date": "2025-05-28",
+  "local_itemType": "journalArticle",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W4410799909",
+    "doi": "10.1016/j.infsof.2026.108202",
+    "title": "Causal mapping of the risks of using generative AI in software development",
+    "type": "article",
+    "type_crossref": "",
+    "venue": "Information and Software Technology",
+    "date": "2026-05-22",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "Information and Software Technology",
+        "type": "journal",
+        "landing_page_url": "https://doi.org/10.1016/j.infsof.2026.108202",
+        "is_oa": true,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "SSRN Electronic Journal",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.2139/ssrn.5273073",
+        "is_oa": true,
+        "version": "acceptedVersion"
+      },
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://pure.au.dk/portal/en/publications/242ed98b-cdb3-4e3e-9c65-d7220c869eb8",
+        "is_oa": true,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "VBN Forskningsportal (Aalborg Universitet)",
+        "type": "repository",
+        "landing_page_url": "https://vbn.aau.dk/da/publications/cd8bba98-fd37-43e8-a7cd-f9f06f18e31e",
+        "is_oa": true,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "VBN Forskningsportal (Aalborg Universitet)",
+        "type": "repository",
+        "landing_page_url": "https://vbn.aau.dk/da/publications/ec48c5ca-0a5a-4721-b695-a9962fbc168a",
+        "is_oa": false,
+        "version": "submittedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4410799909",
+      "doi": "https://doi.org/10.1016/j.infsof.2026.108202"
+    },
+    "updated_date": "2026-08-26T07:47:46.906454"
+  },
+  "crossref": {
+    "type": "journal-article",
+    "container_title": "Information and Software Technology",
+    "published": "2026-9",
+    "relation": {},
+    "title": "Causal mapping of the risks of using generative AI in software development",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W4410799909",
+      "doi": "10.1016/j.infsof.2026.108202",
+      "title": "Causal mapping of the risks of using generative AI in software development",
+      "type": "article",
+      "type_crossref": "",
+      "venue": "Information and Software Technology",
+      "date": "2026-05-22",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "Information and Software Technology",
+          "type": "journal",
+          "landing_page_url": "https://doi.org/10.1016/j.infsof.2026.108202",
+          "is_oa": true,
+          "version": "publishedVersion"
+        },
+        {
+          "source": "SSRN Electronic Journal",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.2139/ssrn.5273073",
+          "is_oa": true,
+          "version": "acceptedVersion"
+        },
+        {
+          "source": "",
+          "type": "",
+          "landing_page_url": "https://pure.au.dk/portal/en/publications/242ed98b-cdb3-4e3e-9c65-d7220c869eb8",
+          "is_oa": true,
+          "version": "publishedVersion"
+        },
+        {
+          "source": "VBN Forskningsportal (Aalborg Universitet)",
+          "type": "repository",
+          "landing_page_url": "https://vbn.aau.dk/da/publications/cd8bba98-fd37-43e8-a7cd-f9f06f18e31e",
+          "is_oa": true,
+          "version": "publishedVersion"
+        },
+        {
+          "source": "VBN Forskningsportal (Aalborg Universitet)",
+          "type": "repository",
+          "landing_page_url": "https://vbn.aau.dk/da/publications/ec48c5ca-0a5a-4721-b695-a9962fbc168a",
+          "is_oa": false,
+          "version": "submittedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4410799909",
+        "doi": "https://doi.org/10.1016/j.infsof.2026.108202"
+      },
+      "updated_date": "2026-08-26T07:47:46.906454"
+    }
+  ]
+}

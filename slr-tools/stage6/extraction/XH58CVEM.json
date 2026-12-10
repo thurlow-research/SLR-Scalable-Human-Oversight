@@ -1,0 +1,23 @@
+{
+  "zotero_key": "XH58CVEM",
+  "stated_problem": "",
+  "stated_purpose": "",
+  "key_finding": "NOT EXTRACTED. No TXT attachment and no abstract recorded in Zotero. Identity fields only.",
+  "abstract_figures_not_transcribed": "No abstract in Zotero (0 chars) and no TXT attachment. This row carries no content beyond identity; it needs a source document before it can be extracted at all.",
+  "study_type": "",
+  "method": "",
+  "population_unit": "",
+  "sample_size": "",
+  "ai_tool_studied": "",
+  "quantitative_anchor_verbatim": "",
+  "anchor_location": "",
+  "limitations_stated_by_authors": "",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Abstract only",
+  "discrepancies": [],
+  "_provenance": {
+    "attachment_key": null,
+    "attachment_choice": "no TXT child attachment",
+    "reason": "Extraction basis set to Abstract only; full-text fields left blank per protocol."
+  }
+}

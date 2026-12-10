@@ -1,0 +1,53 @@
+{
+  "key": "5DCQDB4C",
+  "local_title": "Effective human oversight of AI-based systems: a signal detection perspective on the detection of inaccurate and unfair outputs",
+  "local_date": "2024-11-05",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1007/s11023-024-09701-0",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4404061654",
+    "doi": "10.1007/s11023-024-09701-0",
+    "title": "Effective Human Oversight of AI-Based Systems: A Signal Detection Perspective on the Detection of Inaccurate and Unfair Outputs",
+    "type": "article",
+    "type_crossref": "",
+    "venue": "Minds and Machines",
+    "date": "2024-11-05",
+    "year": 2024,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 45,
+    "locations": [
+      {
+        "source": "Minds and Machines",
+        "type": "journal",
+        "landing_page_url": "https://doi.org/10.1007/s11023-024-09701-0",
+        "is_oa": true,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "FreiDok plus (Universit\u00e4tsbibliothek Freiburg)",
+        "type": "repository",
+        "landing_page_url": "https://freidok.uni-freiburg.de/data/258931",
+        "is_oa": false,
+        "version": "submittedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4404061654",
+      "doi": "https://doi.org/10.1007/s11023-024-09701-0"
+    },
+    "updated_date": "2026-09-05T08:02:43.246662"
+  },
+  "crossref": {
+    "type": "journal-article",
+    "container_title": "Minds and Machines",
+    "published": "2024-11-5",
+    "relation": {},
+    "title": "Effective Human Oversight of AI-Based Systems: A Signal Detection Perspective on the Detection of Inaccurate and Unfair Outputs",
+    "is_referenced_by_count": 45,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

@@ -1,0 +1,18 @@
+{
+  "key": "N7E3MR2V",
+  "local_title": "SDLC AutoPilot AI: agentic automation of software development life cycle",
+  "local_date": "2025-11-19",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/ICOIICS67115.2025.11390299",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2025-11-19, DOI 10.1109/icoiics67115.2025.11390299. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

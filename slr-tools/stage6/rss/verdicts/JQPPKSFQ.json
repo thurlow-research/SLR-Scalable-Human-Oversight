@@ -1,0 +1,18 @@
+{
+  "key": "JQPPKSFQ",
+  "local_title": "LGTM! Characteristics of Auto-Merged LLM-based Agentic PRs",
+  "local_date": "2026",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1145/3793302.3793621",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2026-04-13, DOI 10.1145/3793302.3793621. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

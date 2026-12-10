@@ -1,0 +1,18 @@
+{
+  "key": "BU73N7PC",
+  "local_title": "Moving Faster and Reducing Risk: Using LLMs in Release Deployment",
+  "local_date": "2025-04",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/ICSE-SEIP66354.2025.00045",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2025-04-27, DOI 10.1109/icse-seip66354.2025.00045. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

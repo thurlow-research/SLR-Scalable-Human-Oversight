@@ -1,0 +1,38 @@
+{
+  "key": "B644HQFS",
+  "local_title": "\"An Endless Stream of AI Slop\": How Developers Discuss the Burden of AI-Assisted Software Development",
+  "local_date": "2026-06-13",
+  "local_itemType": "preprint",
+  "local_doi": "10.48550/arXiv.2603.27249",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7147163188",
+    "doi": "10.48550/arxiv.2603.27249",
+    "title": "\"An Endless Stream of AI Slop\": How Developers Discuss the Burden of AI-Assisted Software Development",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2026-03-28",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.48550/arxiv.2603.27249",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7147163188",
+      "doi": "https://doi.org/10.48550/arxiv.2603.27249"
+    },
+    "updated_date": "2026-07-28T07:46:37.118299"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": []
+}

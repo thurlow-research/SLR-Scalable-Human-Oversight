@@ -1,0 +1,46 @@
+{
+  "key": "HJMKADKU",
+  "local_title": "Bugdar: AI-augmented secure code review for GitHub pull requests",
+  "local_date": "2025-05-05",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/CAI64502.2025.00113",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4412082648",
+    "doi": "10.1109/cai64502.2025.00113",
+    "title": "Bugdar: AI-Augmented Secure Code Review for GitHub Pull Requests",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2025-05-05",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 4,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1109/cai64502.2025.00113",
+        "is_oa": false,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4412082648",
+      "doi": "https://doi.org/10.1109/cai64502.2025.00113"
+    },
+    "updated_date": "2026-07-29T14:22:42.915294"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "2025 IEEE Conference on Artificial Intelligence (CAI)",
+    "published": "2025-5-5",
+    "relation": {},
+    "title": "Bugdar: AI-Augmented Secure Code Review for GitHub Pull Requests",
+    "is_referenced_by_count": 6,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

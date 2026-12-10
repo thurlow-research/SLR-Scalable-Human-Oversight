@@ -1,0 +1,55 @@
+{
+  "zotero_key": "5RLPIA3K",
+  "stated_problem": "The EU AI Act designates employment AI as high-risk under Annex III Point 4(a), and Article 14 requires human oversight that is meaningful rather than nominal. The author argues current applicant tracking systems and AI hiring tools cannot meet this: they present a score or recommendation, so the reviewer cannot 'correctly interpret' the output as 14(4)(c) requires, and the predictable result is rubber-stamping -- 'automation bias codified into a workflow'. Explainability dashboards showing factor contributions are argued to be insufficient because they still do not let a human judge whether the reasoning was sound or whether bias affected it.",
+  "stated_purpose": "To present VARI (Verified Adversarial Reasoning Intelligence) as a reference architecture that the author claims satisfies Article 14 requirements through its fundamental design rather than through procedural additions.",
+  "study_type": "n/a",
+  "method": "n/a",
+  "population_unit": "n/a",
+  "sample_size": "n/a",
+  "ai_tool_studied": "VARI, the author's own commercial architecture. Component models named: Claude Sonnet 4 (Anthropic) for both the Advocate and Adversary agents, and GPT-5.2 (OpenAI) for the Arbitrator, the cross-vendor split being a stated design choice to reduce single-source bias.",
+  "key_finding": "Central theme: oversight should be architectural rather than procedural -- 'AI does not decide. AI informs. Human decides' -- and the mechanism proposed is adversarial multi-agent debate whose full transcript, not just a score, is what the human reviews. Three agents (Advocate builds the strongest case for the candidate; Adversary must challenge it on mandatory BIAS, LOGIC, DATA and RISK dimensions and must document bias concerns for every evaluation; Arbitrator synthesises and returns PROCEED / MODIFY / REJECT / ESCALATE with a confidence level). Supporting mechanisms: a UI that disables decision buttons until all three agent outputs have been viewed, time-on-task tracking to detect rubber-stamping, random engagement audits, an escalation queue that fires automatically on flagged bias, low arbitrator confidence, irreconcilable agent positions or insufficient data quality and 'cannot be overridden by configuration', and an audit trail with SHA-256 hashing and a hash chain for tamper detection. Section 5 maps each Article 14(4) clause to a specific feature. Mobley v. Workday is used as the motivating failure case. CRITICAL: the paper contains no evaluation of any kind -- no study, measurement, comparison, pilot, or deployment data. Every claim that VARI satisfies Article 14, reduces bias, or prevents rubber-stamping is asserted by its vendor and is unevidenced in this document.",
+  "quantitative_anchor_verbatim": "This document reports NO original data and NO evaluation. It contains no measurements, no performance figures, no deployment statistics, and no comparison against any baseline. The only numbers are legal and illustrative: EU AI Act Article 14(4)(a)-(e) and Annex III Point 4(a); patent references \"USPTO 63/916,064 (November 12, 2025)\" and \"USPTO 63/931,683 (December 5, 2025)\"; and litigation details from Mobley v. Workday -- \"rejection notifications were sent at 1:00 AM\", applications \"rejected within minutes of submission\", the plaintiff \"applied to over 100 positions\" with a \"100% rejection rate\", and \"The class was certified on May 16, 2025\". The illustrative interface mock-up figure (\"Match Score: 78%\") is a hypothetical example, not data. Nothing in this document is citable as evidence about oversight effectiveness.",
+  "anchor_location": "Title page (patent references); S1 Executive Summary; S2.1-2.2 Article 14 requirements; S3.1-3.3 Mobley v. Workday case study, pp.4-5; S4.1-4.5 VARI architecture, pp.5-7; S5 Article 14 requirement mapping table, p.8; S7 Conclusion. 10 pages, Thirty Seven Inc., dated December 2025.",
+  "limitations_stated_by_authors": "None stated. The document has no limitations, threats-to-validity, evaluation, or future-work section. Section 6 discusses deployer obligations under Article 26 -- responsibilities transferred to the customer -- rather than limitations of the architecture or of the claims made for it. The author does not anywhere acknowledge that the Article 14 compliance claim is untested.",
+  "conflict_of_interest_funding": "DECLARED ON THE FACE OF THE DOCUMENT. It is labelled 'A Technical White Paper' by Thirty Seven Inc.; the sole author, Eric Swidey, is identified as 'Founder & CEO' of that company; and the title page lists two USPTO provisional patent filings covering the described architecture (63/916,064, 12 Nov 2025; 63/931,683, 5 Dec 2025), with S4.2 stating the Adversarial Verification System is 'protected under USPTO provisional patent 63/931,683'. The author therefore holds a direct commercial and patent interest in VARI being accepted as the Article 14 answer. This corroborates the existing Zotero conflict-of-interest note on the item.",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "note_verified",
+      "quantity": "Vendor white paper with patent interest; no evaluation of any kind",
+      "body": "Title page: 'A Technical White Paper', 'Thirty Seven Inc.', 'Author: Eric Swidey, Founder & CEO', 'Patent References: USPTO 63/916,064 (November 12, 2025), USPTO 63/931,683 (December 5, 2025)'. No results, methods, evaluation, or data section exists anywhere in the 10 pages.",
+      "note": "The existing Zotero conflict-of-interest note is CONFIRMED in every particular against the full text: commercial white paper not independent research, author is Founder & CEO of the selling company, both patent numbers and dates correct, single author, and no study, measurement, comparison or deployment data appears. The note's usage guidance -- cite the mechanisms as an industry proposal, never the claims -- is the correct handling.",
+      "zotero_notes": [
+        "Conflict of interest - vendor white paper with patent interest"
+      ],
+      "severity": "high"
+    },
+    {
+      "type": "unevidenced_compliance_claim",
+      "quantity": "\"a reference architecture that satisfies Article 14 requirements\"",
+      "body": "S1 Executive Summary asserts satisfaction of Article 14; S5 provides a requirement-to-feature mapping table.",
+      "note": "The Article 14 mapping is an assertion by the vendor, not a legal determination, a conformity assessment, a notified-body opinion, or an empirical demonstration. No regulator, auditor, or independent party has evaluated the claim, and the document does not say otherwise. Claims that VARI satisfies Article 14, reduces bias, or prevents rubber-stamping are all in this category.",
+      "severity": "high"
+    },
+    {
+      "type": "litigation_facts_are_allegations",
+      "quantity": "Mobley v. Workday: 1:00 AM rejections, rejections within minutes, 100% rejection rate across 100+ applications",
+      "body": "S3.2: \"The plaintiffs presented evidence that Workday's AI system operated autonomously\"; S3.1: \"alleging that Workday's AI-powered hiring platform discriminated\"; \"The class was certified on May 16, 2025.\"",
+      "note": "These are plaintiff allegations in an ongoing class action, not adjudicated findings. Class certification is a procedural ruling on whether the case may proceed as a class, not a finding of liability. The document itself concedes 'Workday's defense will likely argue' the point. If the 1:00 AM detail is used as evidence of oversight collapse, it must be attributed as an allegation and sourced to the case record rather than to this white paper.",
+      "severity": "high"
+    },
+    {
+      "type": "record_date_mismatch",
+      "quantity": "Publication date",
+      "body": "Document header and footer read 'December 2025'; the later of the two patent filings is dated 5 December 2025. Zotero records the item date as 2026-01-16 with itemType journalArticle.",
+      "note": "The Zotero date is roughly a month later than the document's own date, likely the SSRN posting date rather than authorship date. Item type journalArticle is also inaccurate for a self-published vendor white paper; prepopulate maps it to 'Working paper (SSRN/OSF)' because no publication title is recorded, which is the closest available and reasonable value. The Zotero note records 'SSRN downloads: 21'.",
+      "severity": "medium"
+    },
+    {
+      "type": "prepopulated_field_empty",
+      "quantity": "Contribution type and Evaluation basis",
+      "note": "Both prepopulate blank because this item carries no design-only, lit-review, method-* or evaluated-* cal:human facet. On reading, the nearest Codebook values are Contribution type = Design-only framework (or Position or vision) and Evaluation basis = None. Flagged as a tag-coverage gap; values not written, since the derivation is authoritative per protocol.",
+      "severity": "low"
+    }
+  ]
+}

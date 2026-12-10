@@ -1,0 +1,20 @@
+{
+  "key": "XK3P9C96",
+  "local_title": "When Should Users Check? Modeling Confirmation Frequency in Multi-Step Agentic AI Tasks",
+  "local_date": "April 13, 2026",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1145/3772318.3790655",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2026-04-13, DOI 10.1145/3772318.3790655. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": [
+    "KNOWN DEFECT: free-text `date` field ('April 13, 2026') breaks positional year extraction. Report only, per instructions -- do not fix in this pass."
+  ]
+}

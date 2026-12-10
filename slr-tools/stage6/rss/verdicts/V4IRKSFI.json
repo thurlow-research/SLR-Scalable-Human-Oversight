@@ -1,0 +1,18 @@
+{
+  "key": "V4IRKSFI",
+  "local_title": "BitsAI-CR: automated code review via LLM in practice",
+  "local_date": "2025",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1145/3696630.3728552",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2025-06-23, DOI 10.1145/3696630.3728552. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

@@ -1,0 +1,62 @@
+{
+  "key": "ING3D89M",
+  "local_title": "Complacency and bias in human use of automation: an attentional integration",
+  "local_date": "2010",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1177/0018720810376055",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W1979004942",
+    "doi": "10.1177/0018720810376055",
+    "title": "Complacency and Bias in Human Use of Automation: An Attentional Integration",
+    "type": "article",
+    "type_crossref": "",
+    "venue": "Human Factors The Journal of the Human Factors and Ergonomics Society",
+    "date": "2010-06-01",
+    "year": 2010,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 1539,
+    "locations": [
+      {
+        "source": "Human Factors The Journal of the Human Factors and Ergonomics Society",
+        "type": "journal",
+        "landing_page_url": "https://doi.org/10.1177/0018720810376055",
+        "is_oa": false,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "PubMed",
+        "type": "repository",
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/21077562",
+        "is_oa": false,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://depositonce.tu-berlin.de/handle/11303/8923",
+        "is_oa": false,
+        "version": "submittedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W1979004942",
+      "doi": "https://doi.org/10.1177/0018720810376055",
+      "mag": "1979004942",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/21077562"
+    },
+    "updated_date": "2026-09-06T09:10:53.072986"
+  },
+  "crossref": {
+    "type": "journal-article",
+    "container_title": "Human Factors: The Journal of the Human Factors and Ergonomics Society",
+    "published": "2010-6",
+    "relation": {},
+    "title": "Complacency and Bias in Human Use of Automation: An Attentional Integration",
+    "is_referenced_by_count": 1273,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

@@ -1,0 +1,18 @@
+{
+  "key": "P837LJWE",
+  "local_title": "Modernization of enterprise payment infrastructure: a case study on LLM-assisted migration of legacy distributed systems",
+  "local_date": "2026",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1016/j.array.2026.100806",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): article, Array, 2026-04-08, DOI 10.1016/j.array.2026.100806. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

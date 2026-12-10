@@ -1,0 +1,18 @@
+{
+  "key": "ZUM76CCG",
+  "local_title": "Generative AI in systems engineering: a framework for risk assessment of large language models",
+  "local_date": "2026-02-04",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "preprint_to_published",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex: conference-paper at '2026 IEEE International Systems Conference (SysCon)', DOI 10.1109/syscon66367.2026.11503606, 2026-04-06. No editorial notices (Scite, checked by DOI). Title similarity to local record: 1.0."
+  ],
+  "recommended_action": "Metadata-only update: DOI=10.1109/syscon66367.2026.11503606, date=2026-04-06, itemType -> conference-paper; add orig-type:preprint / orig-date:2026-02-04 lineage tags.",
+  "notes": []
+}

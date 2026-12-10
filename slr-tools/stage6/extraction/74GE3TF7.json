@@ -1,0 +1,61 @@
+{
+  "zotero_key": "74GE3TF7",
+  "stated_problem": "As AI coding agents shift from autocomplete tools to autonomous teammates, human maintainers must manage complex interaction loops rather than simply review code. Agents flood repositories with contributions, some of which force-multiply productivity while others devolve into approval churning -- changes submitted without resolving the core issue, ending in abandonment. This splits the maintainer's role between stamping simple fixes and rescuing flailing agents, imposing a hidden attention tax that is invisible until a human has already context-switched into the PR.",
+  "stated_purpose": "To ask whether review effort can be predicted at creation time using only structural signals (RQ1), and what behaviours correlate with agentic ghosting (RQ2), in order to enable automated governance that gates costly agent contributions before any human context switch.",
+  "study_type": "Observational",
+  "method": "Repository mining plus supervised prediction. Source: AIDev dataset v1.0, filtered to agent-authored PRs identified by AIDev metadata (type='Bot') plus generative agent names (Codex, Claude, Devin, Copilot), excluding deterministic bots, with a manual audit confirming 94% precision on that identification. 35 features extracted across Intent, Context and Complexity at two stages: T0 creation-time (additions, deletions, changed_files, entropy, body_length, has_plan detected by regex on keywords such as 'plan:' or 'steps:' and validated at 91% precision, plus language, agent and file types) and T1 pre-review (adds CI status and bot comments). Binary classification of High Cost PRs using LightGBM, evaluated under a chronological 80/20 temporal split and a repo-disjoint split, with 95% confidence intervals via bootstrap. Baselines: TF-IDF, patch tokens, CodeBERT, and a size-only model. Robustness work includes SHAP attribution, leave-one-agent-out testing, within-size-quartile analysis to address size tautology, and sensitivity of the ghosting definition to timeouts from 7 to 30 days.",
+  "population_unit": "Agent-authored pull requests in public GitHub repositories with more than 100 stars. Unit of analysis = the pull request.",
+  "sample_size": "33,707 agent-authored PRs from 2,807 repositories. Per-agent: Codex 21,799; GitHub Copilot 5,017; Devin 4,827; Claude 3.5 523 (32,166 accounted for in Table 2). Label audit: 2,364 PRs with human feedback. Within-quartile analysis: roughly 1,666-1,699 PRs per size quartile.",
+  "ai_tool_studied": "Codex, Claude 3.5, Devin, and GitHub Copilot, disaggregated in Table 2. Modelling done with LightGBM; CodeBERT used as a text baseline.",
+  "key_finding": "Agent-authored PRs show a two-regime structure: 28.3% merge almost immediately, reflecting narrow low-interaction automation, while PRs entering the iterative review loop frequently fail, with acceptance dropping to 68.7% for non-instant PRs. Review effort is highly predictable from creation-time structural signals alone -- LightGBM on T0 features reaches AUC 0.9571 on a temporal split, far above CodeBERT on descriptions (0.52), leading the authors to conclude that agents 'tell less than they touch' and that semantic analysis is unnecessary for initial triage. At a 20% review budget the model intercepts 69% of high-effort PRs. Generalisation across repositories is weaker but non-trivial (AUC 0.8345 repo-disjoint). On mechanism, unplanned multi-component changes are disproportionately associated with abandonment; has_plan is a strong negative predictor of ghosting, and CI-related features lose their apparent benefit once agent identity is controlled, which the authors read as failure being driven by how a change is proposed rather than what it modifies. They also note a false-negative pattern of silent abandonment: small, safe-looking PRs that stall because the agent cannot handle subjective feedback.",
+  "quantitative_anchor_verbatim": "\"Analyzing 33,707 agent-authored PRs, we uncover a stark two-regime reality: agents excel at narrow automation (28.3% of PRs merge instantly)\"; \"our model identifies the 'expensive tail' of contributions with AUC 0.96, enabling a gated triage process. At a 20% review budget, this approach captures 69% of the high-effort PRs\" (Abstract). \"33,707 agent-authored PRs from 2,807 repositories (>100 stars)... Manual audit confirmed 94% precision\"; has_plan \"validated with 91% precision\"; \"Using lightGBM, we achieve AUC 0.958\" (S2). Table 1: High Cost = \"Top 20% of PRs by Effort Score\"; True Ghosting = \"PR Status = Rejected AND Received Human Feedback AND No follow-up commit > 14 days after feedback\"; \"99% label agreement\" excluding bot messages. Table 2 per agent (Total PRs / Instant % / Ghosting %): Codex 21,799 / 42.9 / 10.0; Claude 3.5 523 / 2.9 / 3.1; Devin 4,827 / 1.0 / 0.9; GitHub Copilot 5,017 / 0.1 / 2.3. S2.1: \"We analyzed 2,364 PRs with human feedback: overall ghosting rate is 3.8%.\" Table 3 (AUC / PR-AUC): LightGBM Temporal 0.9571 / 0.8812; Size-Only Temporal 0.9330 / 0.8700; LightGBM Repo-Disjoint 0.8345 / 0.8719; Stacking Ensemble Repo-Disjoint 0.8342 / 0.8747; repo-disjoint baselines TF-IDF 0.57, Patch Tokens 0.75, CodeBERT 0.52, Size-Only 0.65. Table 4 within-quartile AUC: Small (<51 LOC) 0.96 (n=1,699); Medium (51-124) 0.88 (n=1,666); Large (124-324) 0.82 (n=1,682); XL (>324) 0.88 (n=1,680). Table 5 Precision@20% Size-Only vs Full Model: Small 0.009 vs 0.035 (+2.7pp); Medium 0.069 vs 0.144 (+7.5pp); Large 0.329 vs 0.504 (+17.5pp). S3.2: \"the acceptance rate drops to 68.7% for non-instant PRs\". Fig 3: instant merges median 68 total changes vs 104, touching critical config 7.1% vs 18.4%. Finding 2 callout: \"agents are perfect at discrete tasks (28% instant merges) but fragile in iterative loops (10% ghosting)\".",
+  "anchor_location": "Abstract, p.1; S2 Methodology and Table 1, p.2; S2.1 Label Audit and Table 2, p.2; S3.1 RQ1 with Tables 3-5, pp.2-3; S3.2 RQ2 and Figure 3, p.3; S4 Robustness Evaluation; S6 Threats to Validity, p.4. arXiv:2601.00753v2; MSR '26, 5 pages, DOI 10.1145/3793302.3793609.",
+  "limitations_stated_by_authors": "S6 Threats to Validity. Construct validity: the effort metric aggregates review comments including bot messages, which may overestimate absolute effort, though sensitivity analysis restricting to human-only interactions gave near-identical labels (99% agreement). Claims are explicitly 'correlational rather than causal', with controls introduced to rule out trivial size explanations -- performance remains stable within size strata and non-size signals retain predictive value after controlling for change magnitude. The planning signal's precision was validated but imperfect recall may underestimate its protective effect. The ghosting definition relies on a fixed inactivity threshold, though varying it produces negligible change, and the authors acknowledge that open-but-stale PRs without explicit rejection are not captured, deferring survival-based formulations to future work. External validity: generalisation across agents was tested with leave-one-agent-out and found consistent, suggesting agent-agnostic structural patterns; agent identification relies on public metadata and naming conventions.",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "internal_inconsistency",
+      "quantity": "Overall ghosting rate",
+      "body": "S2.1 Label Audit: \"We analyzed 2,364 PRs with human feedback: overall ghosting rate is 3.8%.\" S3.2 repeats \"yielding an overall ghosting rate of 3.8%\". But the Finding 2 callout box states: \"agents are perfect at discrete tasks (28% instant merges) but fragile in iterative loops (10% ghosting).\"",
+      "note": "10% is Codex's ghosting rate from Table 2, not the overall rate. The paper's own headline callout box misstates its central figure by a factor of 2.6. The correct overall figure is 3.8% of PRs that were rejected AND received human feedback -- itself a narrow subset, since the denominator is 2,364 not 33,707. Cite 3.8% with the conditioning stated, and never the 10% as a general rate.",
+      "severity": "high"
+    },
+    {
+      "type": "pooled_rate_hides_extreme_heterogeneity",
+      "quantity": "28.3% of agent PRs merge instantly",
+      "body": "Table 2 Instant %: Codex 42.9, Claude 3.5 2.9, Devin 1.0, GitHub Copilot 0.1",
+      "note": "The instant-merge rate ranges from 42.9% to 0.1% across the four agents -- a 429-fold spread -- and Codex alone supplies 21,799 of 32,166 PRs in Table 2, so the pooled 28.3% is essentially Codex's behaviour. It is not a property of 'AI agents'. The same applies to ghosting (10.0% Codex vs 0.9% Devin). Any claim about agent behaviour from this paper must be stated per agent.",
+      "severity": "high"
+    },
+    {
+      "type": "headline_auc_is_best_split",
+      "quantity": "AUC 0.96",
+      "abstract": "\"our model identifies the 'expensive tail' of contributions with AUC 0.96\"",
+      "body": "Table 3: LightGBM Temporal split 0.9571; LightGBM Repo-Disjoint 0.8345. Size-Only alone reaches 0.9330 on the temporal split.",
+      "note": "Two issues. First, 0.96 is the chronological-split figure; the repo-disjoint split, which tests whether the model transfers to unseen repositories -- the actual deployment condition -- gives 0.83. Second, a size-only baseline reaches 0.9330 on the same temporal split, so the 35-feature model adds roughly 0.024 AUC over simply counting lines changed. The paper notes size-only collapses to 0.65 repo-disjoint, which is the stronger argument, but the abstract's 0.96 overstates both generalisation and incremental value.",
+      "severity": "high"
+    },
+    {
+      "type": "recall_reported_precision_omitted",
+      "quantity": "\"At a 20% review budget, this approach captures 69% of the high-effort PRs\"",
+      "body": "Table 5 Precision@20% for the full model within size quartiles: Small 0.035, Medium 0.144, Large 0.504.",
+      "note": "69% is RECALL at a 20% budget. The corresponding precision is not stated in the abstract, and Table 5 shows it is very low in the smaller size quartiles -- in the small-PR quartile only 3.5% of the flagged PRs are actually high-cost. Note also that 'High Cost' is defined as the top 20% by effort score, so the target prevalence is 20% by construction. A reviewer operating this gate on small PRs would be triaging almost entirely false positives.",
+      "severity": "high"
+    },
+    {
+      "type": "unsupported_rhetoric",
+      "quantity": "\"agents are perfect at discrete tasks\"",
+      "body": "Finding 2 callout box, S3.2",
+      "note": "28.3% of PRs merging instantly does not establish that agents are 'perfect' at discrete tasks -- it says nothing about the other 71.7%, nor about the correctness of the instantly-merged code, which by definition received no review. Given the corpus theme, note the inverse reading: 28.3% of agent PRs merged with no human review interaction at all.",
+      "severity": "medium"
+    },
+    {
+      "type": "dataset_reconciliation",
+      "quantity": "Total PRs",
+      "body": "S2 states 33,707 agent-authored PRs; Table 2 per-agent totals sum to 32,166 (21,799 + 523 + 4,827 + 5,017).",
+      "note": "1,541 PRs (4.6%) are unaccounted for in the per-agent breakdown, with no 'other' row and no explanation. Minor, but it means per-agent percentages and the pooled rates are computed over slightly different populations.",
+      "severity": "low"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "key": "74GE3TF7",
+  "local_title": "Early-Stage Prediction of Review Effort in AI-Generated Pull Requests",
+  "local_date": "2026-01-27",
+  "local_itemType": "preprint",
+  "local_doi": "10.1145/3793302.3793609",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7125983974",
+    "doi": "10.1145/3793302.3793609",
+    "title": "Early-Stage Prediction of Review Effort in AI-Generated Pull Requests",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2026-04-13",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1145/3793302.3793609",
+        "is_oa": true,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "http://arxiv.org/abs/2601.00753",
+        "is_oa": true,
+        "version": "submittedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7125983974",
+      "doi": "https://doi.org/10.1145/3793302.3793609"
+    },
+    "updated_date": "2026-08-26T07:47:46.906454"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "Proceedings of the 23rd International Conference on Mining Software Repositories",
+    "published": "2026-4-13",
+    "relation": {},
+    "title": "Early-Stage Prediction of Review Effort in AI-Generated Pull Requests",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

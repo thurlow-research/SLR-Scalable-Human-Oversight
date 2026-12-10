@@ -1,0 +1,38 @@
+{
+  "key": "9H6FWJME",
+  "local_title": "Debt Behind the AI Boom: A Large-Scale Empirical Study of AI-Generated Code in the Wild",
+  "local_date": "2026-04-26",
+  "local_itemType": "preprint",
+  "local_doi": "10.48550/arXiv.2603.28592",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7147672442",
+    "doi": "10.48550/arxiv.2603.28592",
+    "title": "Debt Behind the AI Boom: A Large-Scale Empirical Study of AI-Generated Code in the Wild",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2026-03-30",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.48550/arxiv.2603.28592",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7147672442",
+      "doi": "https://doi.org/10.48550/arxiv.2603.28592"
+    },
+    "updated_date": "2026-08-12T21:12:35.861297"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": []
+}

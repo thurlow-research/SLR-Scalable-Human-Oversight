@@ -1,0 +1,63 @@
+{
+  "zotero_key": "9H6FWJME",
+  "stated_problem": "Prior work shows AI-generated code carries quality issues under controlled conditions, but little is known about what happens after that code enters production repositories: whether the issues are quickly fixed or persist and accumulate as technical debt. Existing real-world studies are limited -- most cover a single tool, most identify AI code by project-level signals such as the presence of .cursorrules or .claude/ rather than at commit level, and most evaluate at a single point in time. Because AI and human code interleave and AI use often leaves no trace, how AI-generated code ages in production was unknown.",
+  "stated_purpose": "To conduct a large-scale empirical study of the technical debt introduced by AI coding assistants in the wild -- how often it is introduced, what kinds of issues appear, and whether those issues remain in the codebase over time.",
+  "study_type": "Observational",
+  "method": "Three-stage repository mining with differential static analysis and lifecycle tracking. (1) Data collection: AI-authored commits identified from explicit Git metadata only -- bot actor logins, AI author emails, and Co-authored-by trailers -- across public GitHub repositories with at least 100 stars, restricted to production source files in Python, JavaScript and TypeScript. (2) Commit-level quality analysis: static analysis run on the source immediately before and after each AI-authored commit, with introduced issues restricted to changed lines, so that code smells, correctness issues and security issues can be attributed to the specific commit that introduced or fixed them. (3) Debt lifecycle analysis: each introduced issue tracked from its introducing commit to the latest repository revision (HEAD) to determine survival or resolution, matching issues across revisions by rule identifier, message and surrounding code context. The authors explicitly frame the metadata-based attribution as analogous to self-admitted technical debt research -- a visible, attributable subset rather than the full population.",
+  "population_unit": "AI-authored commits in public GitHub repositories. Units of analysis: the commit (introduction rates), and the individual static-analysis issue tracked from introduction to HEAD (lifecycle).",
+  "sample_size": "302,600 verified AI-authored commits from 6,299 GitHub repositories, covering five AI coding assistants (GitHub Copilot, Claude, Cursor, Gemini, Devin). 484,366 distinct issues identified.",
+  "ai_tool_studied": "GitHub Copilot, Claude, Cursor, Gemini, and Devin.",
+  "key_finding": "AI-introduced code-level technical debt is common and a substantial fraction of it never gets cleaned up. Across 302.6k verified AI-authored commits in 6,299 repositories the authors identified 484,366 distinct issues; more than 15% of commits from every assistant introduced at least one issue, with rates varying across tools; and 22.7% of tracked AI-introduced issues were still present at the latest repository revision. The composition matters: code smells account for 89.3% of all issues, so the bulk of the measured debt is maintainability rather than correctness or security. Two worked examples illustrate the mechanism -- a Copilot commit introducing a shell=True subprocess call creating command-injection risk, later removed by a human; and a Copilot commit referencing an undefined constant that caused a runtime error and sat in Intel's librealsense for over three weeks before a maintainer fixed it. The authors' framing motivation is that at observed volumes -- Claude appearing as top contributor in Anthropic's own claudes-c-compiler repository with 3,957 commits and nearly 500K lines added in weeks -- 'it is unlikely that all AI-generated code receives a thorough human review'.",
+  "quantitative_anchor_verbatim": "\"we built a dataset of 302.6k verified AI-authored commits from 6,299 GitHub repositories, covering five widely used AI coding assistants... Our results show that we identified 484,366 distinct issues, and that code smells are by far the most common type, accounting for 89.3% of all issues. We also find that more than 15% of commits from every AI coding assistant introduce at least one issue, although the rates vary across tools. More importantly, 22.7% of tracked AI-introduced issues still survive at the latest version of the repository.\" (Abstract). Illustrative scale: \"in Anthropic's claudes-c-compiler repository, Claude appears as the top contributor, with 3,957 commits and nearly 500K lines of code added within just a few weeks\" (S II.A). CITED FROM OTHER WORK, not measured here: \"84% of professional developers are using or are planning to use AI coding tools\" (2025 Stack Overflow Developer Survey [2]); \"both Google and Microsoft disclosed in 2025 that AI now writes over 20% of their new code\" [3],[4]; \"more than 1.1 million public repositories used AI coding tools between 2024 and 2025\" [1]; \"Pearce et al. found that about 40% of AI-generated code in security-sensitive contexts contains critical vulnerabilities\" [7]; He et al. found \"Cursor adoption in 807 GitHub repositories led to a transient velocity boost but persistent increases in code complexity\" [15].",
+  "anchor_location": "Abstract, p.1; S I Introduction, pp.1-2; S II.A Figure 1 and the claudes-c-compiler example, p.2; S II.C Motivation with Figures 2-3, pp.2-3; S III Approach; S V Results; S VIII Threats to Validity. arXiv:2603.28592v2.",
+  "limitations_stated_by_authors": "S VIII, thorough and candid. External validity: restricted to public GitHub repositories with 100+ stars and to Python, JavaScript and TypeScript, so findings may not generalise to private repositories, smaller projects or other languages; only commits leaving explicit Git traces are analysed, and AI-assisted contributions leaving no trace are out of scope, characterising 'a visible and attributable subset rather than the entire population of AI-assisted work'. Crucially: 'We also do not compare AI-authored commits against a baseline of purely human-written commits', because developers may use AI without leaving a trace and even AI-labelled commits may mix human edits, so 'a reliable human-only baseline is difficult to construct, and comparing against an unreliable baseline could bias the results.' Internal validity: attribution, issue matching and lifecycle tracking may err; some commits may mix AI and human contributions; where a file is deleted or rewritten between the introducing commit and HEAD the issue is counted resolved even if not deliberately fixed, so 'our reported survival rates may therefore slightly underestimate the true persistence of AI-introduced debt'. Construct validity: debt is operationalised only as static-analysis code smells, correctness and security issues; static analysis produces false positives; security findings mix active vulnerabilities and latent unsafe patterns without quantitative separation; architectural debt, design erosion, documentation debt and test adequacy are out of scope, so results are 'evidence about code-level technical debt, not the full spectrum of quality challenges'.",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "missing_baseline",
+      "quantity": "22.7% of AI-introduced issues survive at HEAD; >15% of commits introduce an issue",
+      "body": "S VIII External Validity: \"We also do not compare AI-authored commits against a baseline of purely human-written commits.\"",
+      "note": "There is NO human comparator anywhere in this study, and the authors say so explicitly and explain why they judged one infeasible. So neither 22.7% nor 15% can support a claim that AI code is worse than human code, or that AI-introduced debt persists more than human-introduced debt. Human-written commits also introduce smells that survive to HEAD, at an unknown rate. Cite these figures as characterising AI-introduced debt in absolute terms only.",
+      "zotero_notes": [
+        "dissertation-input (high/survey-insight, batch sweep 2026-08-16)"
+      ],
+      "severity": "high"
+    },
+    {
+      "type": "composition_qualifies_headline",
+      "quantity": "484,366 issues",
+      "body": "Abstract: \"code smells are by far the most common type, accounting for 89.3% of all issues\"",
+      "note": "Roughly 89% of the 484k issues are maintainability code smells; correctness and security issues together make up about 11%. Citing '484,366 issues introduced by AI' without the composition implies a severity the data does not support. The same applies to the 22.7% survival figure, which is dominated by surviving smells rather than surviving vulnerabilities -- the paper does not report survival broken down by issue type in the abstract.",
+      "severity": "high"
+    },
+    {
+      "type": "attribution_not_authorship",
+      "quantity": "302.6k 'verified AI-authored commits'",
+      "body": "S VIII: identified via \"bot actor logins, AI author emails, or Co-authored-by trailers\"; \"some commits may still include both AI and human contributions\"; framed as analogous to self-admitted technical debt research.",
+      "note": "'Verified' means the AI involvement is declared in Git metadata, not that the code was verified as AI-written. Commits are frequently co-authored, so an issue attributed to an AI commit may originate in the human's edits within it. The dataset is also a self-selected subset -- teams that label AI commits may differ systematically from those that do not.",
+      "severity": "high"
+    },
+    {
+      "type": "survival_rate_direction_of_bias",
+      "quantity": "22.7% survival rate",
+      "body": "S VIII Internal Validity: \"a file may be deleted or entirely rewritten between the introducing commit and HEAD. In such cases, the issue is classified as resolved, even though the resolution may not be a deliberate fix. Our reported survival rates may therefore slightly underestimate the true persistence of AI-introduced debt.\"",
+      "note": "Useful and unusual: the authors identify the direction of their own bias. Issues erased by wholesale file deletion or rewrite count as fixed, so 22.7% is a floor, not a point estimate. This cuts in favour of the oversight argument rather than against it.",
+      "severity": "medium"
+    },
+    {
+      "type": "cited_figures_not_own_results",
+      "quantity": "84% developer adoption; 20%+ of Google/Microsoft new code; 1.1M repositories; 40% of AI code vulnerable",
+      "body": "S I Introduction, cited to [1],[2],[3],[4],[7]",
+      "note": "All second-hand framing statistics. The Google/Microsoft '20% of new code' figures are company disclosures, not independent measurements. The Pearce 40% figure is the same one circulating through several other items in this corpus and is specific to security-sensitive prompts in a controlled setting -- it is not a general rate for AI code.",
+      "severity": "medium"
+    },
+    {
+      "type": "static_analysis_construct",
+      "quantity": "All issue counts",
+      "body": "S VIII Construct Validity: static analysis \"can produce false positives, flagging code that is technically correct but matches a known risky pattern\"; security findings \"include both active vulnerabilities and latent unsafe patterns (i.e., security debt). We do not separate these quantitatively\".",
+      "note": "Issue counts are static-analysis findings, not confirmed defects, and the security subset conflates exploitable vulnerabilities with latent risky patterns. Architectural debt, design erosion, documentation debt and test adequacy are excluded entirely, so the study bounds code-level debt only.",
+      "severity": "medium"
+    }
+  ]
+}

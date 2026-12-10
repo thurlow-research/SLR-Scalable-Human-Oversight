@@ -1,0 +1,1929 @@
+{
+  "22JBEZNK": {
+    "key": "22JBEZNK",
+    "local_title": "Non-programmers assessing AI-generated code: a case study of business users analyzing data",
+    "local_date": "2025-10-07",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1109/VL-HCC65237.2025.00044",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2025-10-07, DOI 10.1109/vl-hcc65237.2025.00044. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "2HZS46T9": {
+    "key": "2HZS46T9",
+    "local_title": "ChatDev: communicative agents for software development",
+    "local_date": "2023",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.18653/v1/2024.acl-long.810",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2024-01-01, DOI 10.18653/v1/2024.acl-long.810. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "2K5GNIJU": {
+    "key": "2K5GNIJU",
+    "local_title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+    "local_date": "2024-12",
+    "local_itemType": "journalArticle",
+    "local_doi": "10.1038/s41562-024-02024-1",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): review, Nature Human Behaviour, 2024-10-28, DOI 10.1038/s41562-024-02024-1. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "2KPHQ5IV": {
+    "key": "2KPHQ5IV",
+    "local_title": "Scaling human-AI coding collaboration requires a governable consensus layer",
+    "local_date": "2026-04-20",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-04-20, DOI . Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "399HN438": {
+    "key": "399HN438",
+    "local_title": "Turbocharging pull request reviews: exploring generative AI for\u00a0code review",
+    "local_date": "2025",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1007/978-3-031-91340-2_12",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, Communications in computer and information science, 2025-01-01, DOI 10.1007/978-3-031-91340-2_12. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "3SU9QZ6F": {
+    "key": "3SU9QZ6F",
+    "local_title": "AIRA: AI-induced risk audit: a structured inspection framework for AI-generated code",
+    "local_date": "2026-04-19",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-04-19, DOI . Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "3Z45M3V3": {
+    "key": "3Z45M3V3",
+    "local_title": "Security weaknesses of copilot generated code in GitHub",
+    "local_date": "2023",
+    "local_itemType": "preprint",
+    "local_doi": "10.48550/arxiv.2310.02059",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "preprint_to_published",
+    "title_changed": false,
+    "evidence": [
+      "Crossref: DOI 10.1145/3716848, ACM Transactions on Software Engineering and Methodology, 2025-10-06, type=journal-article. No editorial notices (Scite, checked by DOI)."
+    ],
+    "recommended_action": "Metadata-only update: set DOI=10.1145/3716848, date=2025-10-06, itemType=journalArticle/conferencePaper as appropriate; add orig-type:preprint / orig-date:2023 lineage tags per convention.",
+    "notes": [
+      "Fu et al., TOSEM 2025. Confirmed via Crossref bibliographic search + Scite (no editorial notices). Local Zotero record still carries the arXiv DOI/date(2023)/type(preprint)."
+    ]
+  },
+  "3ZVMBGPB": {
+    "key": "3ZVMBGPB",
+    "local_title": "Rethinking code review in the age of AI: a vision for agentic code review",
+    "local_date": "2026-05-17",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-05-17, DOI 10.48550/arxiv.2605.17548. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "4AXDVW7J": {
+    "key": "4AXDVW7J",
+    "local_title": "Ethical prompt engineering for AI-driven SE: evidence-informed interaction-time governance roadmap to 2030",
+    "local_date": "2026-03",
+    "local_itemType": "journalArticle",
+    "local_doi": "10.1145/3801980",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): article, ACM Transactions on Software Engineering and Methodology, 2026-03-26, DOI 10.1145/3801980. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "4FGIVVTG": {
+    "key": "4FGIVVTG",
+    "local_title": "Evaluating human-AI partnership for LLM-based code migration",
+    "local_date": "2024",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1145/3613905.3650896",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2024-05-11, DOI 10.1145/3613905.3650896. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "4T5QFWZE": {
+    "key": "4T5QFWZE",
+    "local_title": "More code, less reuse: investigating code quality and reviewer sentiment towards AI-generated pull requests",
+    "local_date": "2026-01-29",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-01-29, DOI . Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "59KP8GTP": {
+    "key": "59KP8GTP",
+    "local_title": "On Autopilot? An Empirical Study of Human\u2013AI Teaming and Review Practices in Open Source",
+    "local_date": "2026-04-13",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1145/3793302.3793573",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2026-04-13, DOI 10.1145/3793302.3793573. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "59ZW4R58": {
+    "key": "59ZW4R58",
+    "local_title": "The gotchas of AI coding and vibe coding. It\u2019s all about support and maintenance",
+    "local_date": "2025-04-28",
+    "local_itemType": "preprint",
+    "local_doi": "10.31219/osf.io/kjz9t_v1",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): preprint, , 2025-05-07, DOI 10.31219/osf.io/kjz9t_v1. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "5BAZZWHG": {
+    "key": "5BAZZWHG",
+    "local_title": "\"I'm not reading all of that\": understanding software engineers' level of cognitive engagement with agentic coding assistants",
+    "local_date": "2026-03-15",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "scite.editorialNotices (title search)"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "Not found by OpenAlex title search (not yet indexed); found via Scite title search at DOI 10.48550/arxiv.2603.14225 (matches local record, no separate venue, no editorial notices). No status change."
+    ],
+    "recommended_action": "No change. Optional: backfill local DOI field with 10.48550/arxiv.2603.14225 (currently empty).",
+    "notes": []
+  },
+  "5DCQDB4C": {
+    "key": "5DCQDB4C",
+    "local_title": "Effective human oversight of AI-based systems: a signal detection perspective on the detection of inaccurate and unfair outputs",
+    "local_date": "2024-11-05",
+    "local_itemType": "journalArticle",
+    "local_doi": "10.1007/s11023-024-09701-0",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): article, Minds and Machines, 2024-11-05, DOI 10.1007/s11023-024-09701-0. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "5DI9B43K": {
+    "key": "5DI9B43K",
+    "local_title": "Towards verified code reasoning by LLMs",
+    "local_date": "2025-09-30",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "preprint_to_published",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex: conference-paper at 'Proceedings of the 2026 ACM SIGPLAN International Workshop on Principles of Agentic Engineering', DOI 10.1145/3819802.3820578, 2026-06-11. No editorial notices (Scite, checked by DOI). Title similarity to local record: 1.0."
+    ],
+    "recommended_action": "Metadata-only update: DOI=10.1145/3819802.3820578, date=2026-06-11, itemType -> conference-paper; add orig-type:preprint / orig-date:2025-09-30 lineage tags.",
+    "notes": []
+  },
+  "5NZ2EDEK": {
+    "key": "5NZ2EDEK",
+    "local_title": "Understanding the Limits of Automated Evaluation for Code Review Bots in Practice",
+    "local_date": "2026-04-27",
+    "local_itemType": "preprint",
+    "local_doi": "10.48550/arXiv.2604.24525",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): preprint, arXiv (Cornell University), 2026-04-27, DOI 10.48550/arxiv.2604.24525. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "5RLPIA3K": {
+    "key": "5RLPIA3K",
+    "local_title": "Adversarial verification as reference architecture for EU AI act article 14 compliance in employment AI",
+    "local_date": "2026-01-16",
+    "local_itemType": "journalArticle",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): article, Zenodo (CERN European Organization for Nuclear Research), 2025-12-05, DOI 10.5281/zenodo.21809284. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "5VTAJISY": {
+    "key": "5VTAJISY",
+    "local_title": "Human-In-the-loop software development agents",
+    "local_date": "2025",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1109/ICSE-SEIP66354.2025.00036",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2025-04-27, DOI 10.1109/icse-seip66354.2025.00036. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "6DXZGHD9": {
+    "key": "6DXZGHD9",
+    "local_title": "A generative AI cybersecurity risks mitigation model for code generation: using ANN-ISM hybrid approach",
+    "local_date": "2026",
+    "local_itemType": "journalArticle",
+    "local_doi": "10.1038/s41598-025-34350-3",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): article, Scientific Reports, 2026-01-14, DOI 10.1038/s41598-025-34350-3. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "6F3S8IB7": {
+    "key": "6F3S8IB7",
+    "local_title": "HAIF: a human-AI integration framework for hybrid team operations",
+    "local_date": "2026-02-07",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-02-07, DOI . Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "6NTZ85CW": {
+    "key": "6NTZ85CW",
+    "local_title": "Multi-agent penetration testing AI for the web",
+    "local_date": "2025-08-28",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2025-08-28, DOI 10.48550/arxiv.2508.20816. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "6ZC3H7AF": {
+    "key": "6ZC3H7AF",
+    "local_title": "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale",
+    "local_date": "2026-01-15",
+    "local_itemType": "preprint",
+    "local_doi": "10.48550/arXiv.2601.10338",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): preprint, arXiv (Cornell University), 2026-01-15, DOI 10.48550/arxiv.2601.10338. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "6ZW9QNQH": {
+    "key": "6ZW9QNQH",
+    "local_title": "Position: vibe coding needs vibe reasoning: improving vibe coding with formal verification",
+    "local_date": "October 9, 2025",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1145/3759425.3763390",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2025-10-09, DOI 10.1145/3759425.3763390. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": [
+      "KNOWN DEFECT: free-text `date` field ('October 9, 2025') breaks positional year extraction. Report only, per instructions -- do not fix in this pass."
+    ]
+  },
+  "72W6R4JG": {
+    "key": "72W6R4JG",
+    "local_title": "Vibe-coding: feedback-based automated verification with no human code inspection, a feasibility study",
+    "local_date": "2026-04-16",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-04-16, DOI 10.48550/arxiv.2604.14867. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "74GE3TF7": {
+    "key": "74GE3TF7",
+    "local_title": "Early-Stage Prediction of Review Effort in AI-Generated Pull Requests",
+    "local_date": "2026-01-27",
+    "local_itemType": "preprint",
+    "local_doi": "10.1145/3793302.3793609",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "preprint_to_published",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex: conference-paper at 'Proceedings of the 23rd International Conference on Mining Software Repositories', DOI 10.1145/3793302.3793609, 2026-04-13. No editorial notices (Scite, checked by DOI). Title similarity to local record: 1.0."
+    ],
+    "recommended_action": "Metadata-only update: DOI=10.1145/3793302.3793609, date=2026-04-13, itemType -> conference-paper; add orig-type:preprint / orig-date:2026-01-27 lineage tags.",
+    "notes": []
+  },
+  "7SH86C2W": {
+    "key": "7SH86C2W",
+    "local_title": "Shift-up: a framework for software engineering guardrails in AI-native software development -- initial findings",
+    "local_date": "2026-04-22",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-04-22, DOI . Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "7UB2MD8Z": {
+    "key": "7UB2MD8Z",
+    "local_title": "Explainable automated debugging via large language model-driven scientific debugging",
+    "local_date": "2024-12-18",
+    "local_itemType": "journalArticle",
+    "local_doi": "10.1007/s10664-024-10594-x",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): article, Empirical Software Engineering, 2024-12-18, DOI 10.1007/s10664-024-10594-x. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "7V7SRG43": {
+    "key": "7V7SRG43",
+    "local_title": "CodeAgent: autonomous communicative agents for code review",
+    "local_date": "2024-02-03",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "preprint_to_published",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex: conference-paper at 'Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing', DOI 10.18653/v1/2024.emnlp-main.632, 2024-01-01. No editorial notices (Scite, checked by DOI). Title similarity to local record: 1.0."
+    ],
+    "recommended_action": "Metadata-only update: DOI=10.18653/v1/2024.emnlp-main.632, date=2024-01-01, itemType -> conference-paper; add orig-type:preprint / orig-date:2024-02-03 lineage tags.",
+    "notes": []
+  },
+  "84D2AMVM": {
+    "key": "84D2AMVM",
+    "local_title": "Realizing the promise of AI governance involving humans-in-the-loop",
+    "local_date": "2024",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1007/978-3-031-76827-9_7",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, Lecture notes in computer science, 2024-01-01, DOI 10.1007/978-3-031-76827-9_7. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "8MXATG38": {
+    "key": "8MXATG38",
+    "local_title": "AI-augmented software engineering for rapid feature delivery and operations automation",
+    "local_date": "2026-01-05",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1109/CCWC67433.2026.11393761",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2026-01-05, DOI 10.1109/ccwc67433.2026.11393761. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "8VBH957K": {
+    "key": "8VBH957K",
+    "local_title": "Agentic Rubrics as Contextual Verifiers for SWE Agents",
+    "local_date": "2026-01-07",
+    "local_itemType": "preprint",
+    "local_doi": "10.48550/arXiv.2601.04171",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): preprint, arXiv (Cornell University), 2026-01-07, DOI 10.48550/arxiv.2601.04171. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "95CPB7CF": {
+    "key": "95CPB7CF",
+    "local_title": "Beyond the 'diff': addressing agentic entropy in agentic software development",
+    "local_date": "2026-03-03",
+    "local_itemType": "journalArticle",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-03-03, DOI 10.48550/arxiv.2604.16323. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "9H6FWJME": {
+    "key": "9H6FWJME",
+    "local_title": "Debt Behind the AI Boom: A Large-Scale Empirical Study of AI-Generated Code in the Wild",
+    "local_date": "2026-04-26",
+    "local_itemType": "preprint",
+    "local_doi": "10.48550/arXiv.2603.28592",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): preprint, arXiv (Cornell University), 2026-03-30, DOI 10.48550/arxiv.2603.28592. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "9MV2IVNU": {
+    "key": "9MV2IVNU",
+    "local_title": "Human-in-the-loop isn't a checkbox: designing meaningful intervention in automated AI decisions",
+    "local_date": "2026-04-20",
+    "local_itemType": "journalArticle",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "scite.editorialNotices (title search)"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "Not found by OpenAlex title search (not yet indexed); found via Scite title search at DOI 10.2139/ssrn.6552159 (matches local record, no separate venue, no editorial notices). No status change."
+    ],
+    "recommended_action": "No change. Optional: backfill local DOI field with 10.2139/ssrn.6552159 (currently empty).",
+    "notes": []
+  },
+  "A6ZE2A26": {
+    "key": "A6ZE2A26",
+    "local_title": "Vibe coding on trial: operating characteristics of unanimous LLM juries",
+    "local_date": "2026-02-12",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "preprint_to_published",
+    "title_changed": false,
+    "evidence": [
+      "Scite (title search): matching record at DOI 10.1109/icsc67292.2026.00039, no editorial notices. Not yet indexed in OpenAlex under this DOI at sweep time."
+    ],
+    "recommended_action": "Metadata-only update: set DOI=10.1109/icsc67292.2026.00039 and itemType to the published form; add orig-type:preprint / orig-date:2026-02-12 lineage tags.",
+    "notes": [
+      "Also one of the Post_Accept_Closeout \u00a7B7 'partially tagged' Accept-band papers -- when that adjudication pass reaches this paper, use the PUBLISHED text identified below, not the preprint."
+    ]
+  },
+  "B644HQFS": {
+    "key": "B644HQFS",
+    "local_title": "\"An Endless Stream of AI Slop\": How Developers Discuss the Burden of AI-Assisted Software Development",
+    "local_date": "2026-06-13",
+    "local_itemType": "preprint",
+    "local_doi": "10.48550/arXiv.2603.27249",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): preprint, arXiv (Cornell University), 2026-03-28, DOI 10.48550/arxiv.2603.27249. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "BU73N7PC": {
+    "key": "BU73N7PC",
+    "local_title": "Moving Faster and Reducing Risk: Using LLMs in Release Deployment",
+    "local_date": "2025-04",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1109/ICSE-SEIP66354.2025.00045",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2025-04-27, DOI 10.1109/icse-seip66354.2025.00045. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "CI93QRUH": {
+    "key": "CI93QRUH",
+    "local_title": "HiLDE: intentional code generation via human-in-the-loop decoding",
+    "local_date": "2025-10-07",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1109/VL-HCC65237.2025.00032",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2025-10-07, DOI 10.1109/vl-hcc65237.2025.00032. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "CTGGMIX9": {
+    "key": "CTGGMIX9",
+    "local_title": "SGCR: A Specification-Grounded Framework for Trustworthy LLM Code Review",
+    "local_date": "2025-11",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1109/ASE63991.2025.00315",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2025-11-16, DOI 10.1109/ase63991.2025.00315. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "D3ZU22JC": {
+    "key": "D3ZU22JC",
+    "local_title": "A survey on code generation with LLM-based agents",
+    "local_date": "2025-09-30",
+    "local_itemType": "preprint",
+    "local_doi": "10.48550/arXiv.2508.00083",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): preprint, arXiv (Cornell University), 2025-07-31, DOI 10.48550/arxiv.2508.00083. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "DJMBHHZN": {
+    "key": "DJMBHHZN",
+    "local_title": "MOSAICO: management, orchestration and supervision of AI-agent COmmunities for reliable AI in software engineering",
+    "local_date": "2025",
+    "local_itemType": "conferencePaper",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "papersflow: CEUR Workshop Proceedings, Vol-4050, paper 07, is_retracted=False."
+    ],
+    "recommended_action": "No change.",
+    "notes": [
+      "Found via papersflow (OpenAlex W7113516457, mirrored via White Rose Research Online). Already at its terminal open-proceedings venue -- no further 'publication' expected. Local record's CEUR-WS URL and the OpenAlex mirror's venue label differ cosmetically; not a status change."
+    ]
+  },
+  "E95T8E88": {
+    "key": "E95T8E88",
+    "local_title": "What to cut? Predicting unnecessary methods in agentic code generation",
+    "local_date": "2026-02-19",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "preprint_to_published",
+    "title_changed": false,
+    "evidence": [
+      "Scite (title search): matching record at DOI 10.1145/3793302.3793591, no editorial notices. Not yet indexed in OpenAlex under this DOI at sweep time."
+    ],
+    "recommended_action": "Metadata-only update: set DOI=10.1145/3793302.3793591 and itemType to the published form; add orig-type:preprint / orig-date:2026-02-19 lineage tags.",
+    "notes": []
+  },
+  "E9RAWBDT": {
+    "key": "E9RAWBDT",
+    "local_title": "Good vibrations? A qualitative study of Co-creation, communication, flow, and trust in vibe coding",
+    "local_date": "2025-09-15",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2025-09-15, DOI 10.48550/arxiv.2509.12491. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "F2C2DWSI": {
+    "key": "F2C2DWSI",
+    "local_title": "AI-Assisted Programming Decreases the Productivity of Experienced Developers by Increasing the Technical Debt and Maintenance Burden",
+    "local_date": "2025",
+    "local_itemType": "preprint",
+    "local_doi": "10.2139/ssrn.5521379",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "version_drift_flagged",
+    "title_changed": false,
+    "evidence": [],
+    "recommended_action": "Manual check against the current SSRN abstract page before quoting the title/claim verbatim; not a confirmed change.",
+    "notes": [
+      "SSRN preprint, title differs from the OpenAlex-indexed version by more than case: local 'AI-Assisted Programming Decreases the Productivity of Experienced Developers by Increasing the Technical Debt and Maintenance Burden' vs indexed 'AI-assisted Programming May Decrease the Productivity of Experienced Developers by Increasing Maintenance Burden' (hedged claim, 'Technical Debt and' dropped). Crossref shows type=posted-content only (still unpublished). Could indicate an SSRN abstract-page revision softening the causal claim. Not confirmed as a distinct version (SSRN doesn't expose version numbers via Crossref/OpenAlex) -- flagged for a manual check against the current SSRN abstract page before quoting the title's claim verbatim."
+    ]
+  },
+  "F9JM9CI6": {
+    "key": "F9JM9CI6",
+    "local_title": "Support, not automation: towards AI-supported code review for code quality and beyond",
+    "local_date": "2025",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1145/3696630.3728505",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2025-06-23, DOI 10.1145/3696630.3728505. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "FZK2QB5A": {
+    "key": "FZK2QB5A",
+    "local_title": "Assured offline LLM-based software engineering",
+    "local_date": "2024",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1145/3643661.3643953",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2024-04-15, DOI 10.1145/3643661.3643953. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "G3FF4MDW": {
+    "key": "G3FF4MDW",
+    "local_title": "AgentCoder: Multi-agent-based code generation with iterative testing and optimisation",
+    "local_date": "2023",
+    "local_itemType": "preprint",
+    "local_doi": "10.48550/arXiv.2312.13010",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex/Scite: AgentCoder \u2014 OpenAlex shows only the arXiv preprint (no journal/conference record found)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "GAD5Z8PV": {
+    "key": "GAD5Z8PV",
+    "local_title": "SLEAN: simple lightweight ensemble analysis network for multi-provider LLM coordination: design, implementation, and vibe coding bug investigation case study",
+    "local_date": "2025-10-11",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "scite.editorialNotices (title search)"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "Not found by OpenAlex title search (not yet indexed); found via Scite title search at DOI 10.48550/arxiv.2510.10010 (matches local record, no separate venue, no editorial notices). No status change."
+    ],
+    "recommended_action": "No change. Optional: backfill local DOI field with 10.48550/arxiv.2510.10010 (currently empty).",
+    "notes": []
+  },
+  "GGKFBJKH": {
+    "key": "GGKFBJKH",
+    "local_title": "Improving factuality and reasoning in language models through multiagent debate",
+    "local_date": "2023",
+    "local_itemType": "preprint",
+    "local_doi": "10.48550/arxiv.2305.14325",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex/Scite: Du et al., multi-agent debate \u2014 still arXiv-only per Scite/OpenAlex, well-cited (261 citing pubs) but no journal placement found."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "H2BEFSP9": {
+    "key": "H2BEFSP9",
+    "local_title": "MetaGPT: meta programming for multi-agent collaborative framework",
+    "local_date": "2024",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.48550/arxiv.2308.00352",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): preprint, arXiv (Cornell University), 2023-08-01, DOI 10.48550/arxiv.2308.00352. Title similarity 0.9846. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "HBR7QZ2C": {
+    "key": "HBR7QZ2C",
+    "local_title": "Designing a policy engine for agentic AI systems: from governance requirements to runtime enforcement",
+    "local_date": "2025-12-12",
+    "local_itemType": "journalArticle",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, SSRN Electronic Journal, 2025-01-01, DOI 10.2139/ssrn.5904104. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "HJMKADKU": {
+    "key": "HJMKADKU",
+    "local_title": "Bugdar: AI-augmented secure code review for GitHub pull requests",
+    "local_date": "2025-05-05",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1109/CAI64502.2025.00113",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2025-05-05, DOI 10.1109/cai64502.2025.00113. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "I6FZ5GD2": {
+    "key": "I6FZ5GD2",
+    "local_title": "Illuminating LLM coding agents: visual analytics for deeper understanding and enhancement",
+    "local_date": "2025-08-18",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "preprint_to_published",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex: article at 'IEEE Transactions on Visualization and Computer Graphics', DOI 10.1109/tvcg.2026.3694444, 2026-05-19. No editorial notices (Scite, checked by DOI). Title similarity to local record: 1.0."
+    ],
+    "recommended_action": "Metadata-only update: DOI=10.1109/tvcg.2026.3694444, date=2026-05-19, itemType -> article; add orig-type:preprint / orig-date:2025-08-18 lineage tags.",
+    "notes": [
+      "Also one of the Post_Accept_Closeout \u00a7B7 'partially tagged' Accept-band papers -- when that adjudication pass reaches this paper, use the PUBLISHED text identified below, not the preprint.",
+      "Journal (IEEE TVCG) expansion of what may originate as a shorter workshop/vis paper -- title unchanged, but journal versions of visualization papers are sometimes substantially expanded. Recommend a light content spot-check against the published PDF even though the 'title unchanged -> copy-edit only' prior applies."
+    ]
+  },
+  "ID7IN65K": {
+    "key": "ID7IN65K",
+    "local_title": "To copilot and beyond: 22 AI systems developers want built",
+    "local_date": "2026-04-09",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-04-09, DOI 10.48550/arxiv.2604.07830. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "ING3D89M": {
+    "key": "ING3D89M",
+    "local_title": "Complacency and bias in human use of automation: an attentional integration",
+    "local_date": "2010",
+    "local_itemType": "journalArticle",
+    "local_doi": "10.1177/0018720810376055",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): article, Human Factors The Journal of the Human Factors and Ergonomics Society, 2010-06-01, DOI 10.1177/0018720810376055. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "JCTP8VXP": {
+    "key": "JCTP8VXP",
+    "local_title": "ZORO: active rules for reliable vibe coding",
+    "local_date": "2026-04-17",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-04-17, DOI 10.48550/arxiv.2604.15625. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "JQPPKSFQ": {
+    "key": "JQPPKSFQ",
+    "local_title": "LGTM! Characteristics of Auto-Merged LLM-based Agentic PRs",
+    "local_date": "2026",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1145/3793302.3793621",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2026-04-13, DOI 10.1145/3793302.3793621. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "JVWUYDME": {
+    "key": "JVWUYDME",
+    "local_title": "Scapegoat-as-a-service: moving from \"human-in-the-loop\" to \"human-in-command\" in regulated systems",
+    "local_date": "2026-02-06",
+    "local_itemType": "journalArticle",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, SSRN Electronic Journal, 2026-01-01, DOI 10.2139/ssrn.6052874. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "LGZXFLSJ": {
+    "key": "LGZXFLSJ",
+    "local_title": "Causal mapping of the risks of using generative ai in software development",
+    "local_date": "2025-05-28",
+    "local_itemType": "journalArticle",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): article, Information and Software Technology, 2026-05-22, DOI 10.1016/j.infsof.2026.108202. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "MFSZPSPU": {
+    "key": "MFSZPSPU",
+    "local_title": "Towards a human-in-the-loop framework for reliable patch evaluation using an LLM-as-a-judge",
+    "local_date": "2025-11-14",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "preprint_to_published",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex: conference-paper at 'Proceedings of the 1st International Workshop on AI for Software Quality Evaluation - Judgment, Metrics, Benchmarks, and Beyond', DOI 10.1145/3786175.3788348, 2026-04-12. No editorial notices (Scite, checked by DOI). Title similarity to local record: 1.0."
+    ],
+    "recommended_action": "Metadata-only update: DOI=10.1145/3786175.3788348, date=2026-04-12, itemType -> conference-paper; add orig-type:preprint / orig-date:2025-11-14 lineage tags.",
+    "notes": [
+      "Also one of the Post_Accept_Closeout \u00a7B7 'partially tagged' Accept-band papers -- when that adjudication pass reaches this paper, use the PUBLISHED text identified below, not the preprint."
+    ]
+  },
+  "N7E3MR2V": {
+    "key": "N7E3MR2V",
+    "local_title": "SDLC AutoPilot AI: agentic automation of software development life cycle",
+    "local_date": "2025-11-19",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1109/ICOIICS67115.2025.11390299",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2025-11-19, DOI 10.1109/icoiics67115.2025.11390299. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "NRVQT89E": {
+    "key": "NRVQT89E",
+    "local_title": "LLM Critics Help Catch LLM Bugs",
+    "local_date": "2024-06-28",
+    "local_itemType": "preprint",
+    "local_doi": "10.48550/arXiv.2407.00215",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex/Scite: McAleese et al., LLM Critics Help Catch LLM Bugs \u2014 OpenAI paper, still arXiv-only per Scite. Also a Post_Accept_Closeout B7 partially-tagged item."
+    ],
+    "recommended_action": "No change.",
+    "notes": [
+      "Also one of the Post_Accept_Closeout \u00a7B7 'partially tagged' Accept-band papers -- when that adjudication pass reaches this paper, use the PUBLISHED text identified below, not the preprint."
+    ]
+  },
+  "NZJST99D": {
+    "key": "NZJST99D",
+    "local_title": "Where Do AI Coding Agents Fail? An Empirical Study of Failed Agentic Pull Requests in GitHub",
+    "local_date": "2026-01-21",
+    "local_itemType": "preprint",
+    "local_doi": "10.48550/arXiv.2601.15195",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): preprint, arXiv (Cornell University), 2026-01-21, DOI 10.48550/arxiv.2601.15195. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "P837LJWE": {
+    "key": "P837LJWE",
+    "local_title": "Modernization of enterprise payment infrastructure: a case study on LLM-assisted migration of legacy distributed systems",
+    "local_date": "2026",
+    "local_itemType": "journalArticle",
+    "local_doi": "10.1016/j.array.2026.100806",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): article, Array, 2026-04-08, DOI 10.1016/j.array.2026.100806. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "PDYJGF2R": {
+    "key": "PDYJGF2R",
+    "local_title": "The hidden risks of\u00a0LLM-generated web application code: a security-centric evaluation of\u00a0code generation capabilities in\u00a0large language models",
+    "local_date": "2026",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1007/978-3-032-13714-2_3",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, Lecture notes in computer science, 2025-12-13, DOI 10.1007/978-3-032-13714-2_3. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "PPMTM4DG": {
+    "key": "PPMTM4DG",
+    "local_title": "Fight fire with fire: how much can we trust ChatGPT on source code-related tasks?",
+    "local_date": "Dec. 2024",
+    "local_itemType": "journalArticle",
+    "local_doi": "10.1109/TSE.2024.3492204",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): article, IEEE Transactions on Software Engineering, 2024-11-05, DOI 10.1109/tse.2024.3492204. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": [
+      "KNOWN DEFECT: free-text `date` field ('Dec. 2024') breaks positional year extraction. Report only, per instructions -- do not fix in this pass."
+    ]
+  },
+  "QI8246A3": {
+    "key": "QI8246A3",
+    "local_title": "The rise of AI teammates in software engineering (SE) 3.0: how autonomous coding agents are reshaping software engineering",
+    "local_date": "2025-07-20",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "scite.editorialNotices (title search)"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "Not found by OpenAlex title search (not yet indexed); found via Scite title search at DOI 10.48550/arxiv.2507.15003 (matches local record, no separate venue, no editorial notices). No status change."
+    ],
+    "recommended_action": "No change. Optional: backfill local DOI field with 10.48550/arxiv.2507.15003 (currently empty).",
+    "notes": []
+  },
+  "QWHE9EXH": {
+    "key": "QWHE9EXH",
+    "local_title": "STELP: secure transpilation and execution of LLM-generated programs",
+    "local_date": "2026-01-09",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-01-09, DOI . Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "R2QMVNXI": {
+    "key": "R2QMVNXI",
+    "local_title": "Coding with AI: from a reflection on industrial practices to future computer science and software engineering education",
+    "local_date": "2025-12-30",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2025-12-30, DOI . Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "R4WJZBSF": {
+    "key": "R4WJZBSF",
+    "local_title": "A framework for quantifying ethical and regulatory risks in big data analytics and AI-assisted banking software development",
+    "local_date": "2025-08-22",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1109/ASIANCON66527.2025.11280739",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2025-08-22, DOI 10.1109/asiancon66527.2025.11280739. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "R9CDT9KB": {
+    "key": "R9CDT9KB",
+    "local_title": "Trust-calibrated multi-stage large language model pipeline for vulnerability assessment in DevSecOps workflows",
+    "local_date": "2025-12-08",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1109/ACSACW69556.2025.00074",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2025-12-08, DOI 10.1109/acsacw69556.2025.00074. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "REZGA5WF": {
+    "key": "REZGA5WF",
+    "local_title": "Speed at the cost of quality: how cursor AI increases short-term velocity and long-term complexity in open-source projects",
+    "local_date": "2026",
+    "local_itemType": "preprint",
+    "local_doi": "10.1145/3793302.3793349",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "preprint_to_published",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex: conference-paper at 'Proceedings of the 23rd International Conference on Mining Software Repositories', DOI 10.1145/3793302.3793349, 2026-04-13. No editorial notices (Scite, checked by DOI). Title similarity to local record: 0.3758."
+    ],
+    "recommended_action": "Metadata-only update: DOI=10.1145/3793302.3793349, date=2026-04-13, itemType -> conference-paper; add orig-type:preprint / orig-date:2026 lineage tags.",
+    "notes": []
+  },
+  "RNDPW7VA": {
+    "key": "RNDPW7VA",
+    "local_title": "Measuring Progress on Scalable Oversight for Large Language Models",
+    "local_date": "2022-11-11",
+    "local_itemType": "preprint",
+    "local_doi": "10.48550/arXiv.2211.03540",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex/Scite: Bowman et al., Measuring Progress on Scalable Oversight \u2014 Anthropic research paper, no separate venue found; typical for this org's output."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "RPHK78A9": {
+    "key": "RPHK78A9",
+    "local_title": "Vibe coding: building production-grade software with GenAI, chat, agents, and beyond",
+    "local_date": "2025",
+    "local_itemType": "book",
+    "local_doi": "",
+    "retraction_checked_via": [],
+    "retracted": false,
+    "category": "could_not_determine",
+    "title_changed": false,
+    "evidence": [],
+    "recommended_action": "Could not determine -- see notes.",
+    "notes": [
+      "Kim & Yegge, 'Vibe Coding' (IT Revolution trade book). No DOI; local record's stored OpenAlex id (W7114300968) now 404s (stale/merged id). Not indexed under this title in OpenAlex, Scite, or papersflow. Retraction-tracking does not apply to trade books; recommend refreshing the dead OpenAlex link but no evidence of any status change."
+    ]
+  },
+  "RX9SICP9": {
+    "key": "RX9SICP9",
+    "local_title": "IACDM: interactive adversarial convergence development methodology -- a structured framework for AI-assisted software development",
+    "local_date": "2026-03-31",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-03-31, DOI 10.48550/arxiv.2604.16399. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "SHK6KAX6": {
+    "key": "SHK6KAX6",
+    "local_title": "AI builds, we analyze: an empirical study of AI-generated build code quality",
+    "local_date": "2026-01-23",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "preprint_to_published",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex: conference-paper at 'Proceedings of the 23rd International Conference on Mining Software Repositories', DOI 10.1145/3793302.3793563, 2026-04-13. No editorial notices (Scite, checked by DOI). Title similarity to local record: 1.0."
+    ],
+    "recommended_action": "Metadata-only update: DOI=10.1145/3793302.3793563, date=2026-04-13, itemType -> conference-paper; add orig-type:preprint / orig-date:2026-01-23 lineage tags.",
+    "notes": []
+  },
+  "T2EG4BE2": {
+    "key": "T2EG4BE2",
+    "local_title": "Vibe coding in practice: flow, technical debt, and guidelines for sustainable use",
+    "local_date": "2025-12-11",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2025-12-11, DOI 10.48550/arxiv.2512.11922. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "T72TU8B5": {
+    "key": "T72TU8B5",
+    "local_title": "Hedwig: dynamic autonomy for coding agents under local oversight",
+    "local_date": "2026-05-12",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "preprint_to_published",
+    "title_changed": false,
+    "evidence": [
+      "Scite (title search): matching record at DOI 10.1145/3786335.3813223, no editorial notices. Not yet indexed in OpenAlex under this DOI at sweep time."
+    ],
+    "recommended_action": "Metadata-only update: set DOI=10.1145/3786335.3813223 and itemType to the published form; add orig-type:preprint / orig-date:2026-05-12 lineage tags.",
+    "notes": []
+  },
+  "T8E8SCCG": {
+    "key": "T8E8SCCG",
+    "local_title": "VibeGuard: a security gate framework for AI-generated code",
+    "local_date": "2026-04-01",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-04-01, DOI 10.48550/arxiv.2604.01052. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "TA6GIUK2": {
+    "key": "TA6GIUK2",
+    "local_title": "The specification as quality gate: three hypotheses on AI-assisted code review",
+    "local_date": "2026-03-26",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-03-26, DOI 10.48550/arxiv.2603.25773. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "TJH7QFAX": {
+    "key": "TJH7QFAX",
+    "local_title": "Code for machines, not just humans: quantifying AI-friendliness with code health metrics",
+    "local_date": "2026-01-05",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "preprint_to_published",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex: conference-paper at 'Proceedings of the 2026 IEEE/ACM Third International Conference on AI Foundation Models and Software Engineering', DOI 10.1145/3793655.3793722, 2026-04-12. No editorial notices (Scite, checked by DOI). Title similarity to local record: 1.0."
+    ],
+    "recommended_action": "Metadata-only update: DOI=10.1145/3793655.3793722, date=2026-04-12, itemType -> conference-paper; add orig-type:preprint / orig-date:2026-01-05 lineage tags.",
+    "notes": []
+  },
+  "TW4I6DU6": {
+    "key": "TW4I6DU6",
+    "local_title": "On the Quest for Effectiveness in Human Oversight: Interdisciplinary Perspectives",
+    "local_date": "June 5, 2024",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1145/3630106.3659051",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2024-06-03, DOI 10.1145/3630106.3659051. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": [
+      "KNOWN DEFECT: free-text `date` field ('June 5, 2024') breaks positional year extraction. Report only, per instructions -- do not fix in this pass."
+    ]
+  },
+  "UB2EVUFU": {
+    "key": "UB2EVUFU",
+    "local_title": "Self-organizing multi-agent systems for continuous software development",
+    "local_date": "2026-03-26",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex/Scite: TheBotCompany \u2014 still arXiv-only. Local title is a truncated form (drops the 'TheBotCompany:' lead) and local DOI field is empty though a DOI resolves cleanly (10.48550/arxiv.2603.25928)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "UDVHQ5HR": {
+    "key": "UDVHQ5HR",
+    "local_title": "Are LLMs reliable code reviewers? systematic overcorrection in requirement conformance judgement",
+    "local_date": "2026-06-26",
+    "local_itemType": "journalArticle",
+    "local_doi": "10.1007/s10515-026-00638-5",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "discrepancy_flagged_opus",
+    "title_changed": false,
+    "evidence": [
+      "Zotero relations.dc:replaces = [HTIV4UNJ, A5WDGC7J]; A5WDGC7J is soft-deleted (data.deleted=1) but its `data.collections` list still shows WVZFNSEC/4PE2T47Q/XPPEXKBN/etc. (stale on a trashed item). UDVHQ5HR carries orig-type:preprint, orig-date:2026, orig-title:'Uncovering systematic failures...', extra: 'merged-from: A5WDGC7J (2026-08-29, preprint+journal one-record-per-study)'."
+    ],
+    "recommended_action": "Flag for Opus / arbiter: reconcile \u00a7B12 with live state; decide whether to add the standard tag-pair lineage alongside the native relation.",
+    "notes": [
+      "DISCREPANCY vs Post_Accept_Closeout \u00a7B12: B12 (2026-08-29) describes the consolidation as `superseded-by:A5WDGC7J` on the preprint UDVHQ5HR with the journal record living at A5WDGC7J, and calls A5WDGC7J's `04-Superseded` placement 'still open'. The LIVE library state is the mirror image and further along: UDVHQ5HR is now itself the surviving journalArticle (published DOI, orig-* lineage tags), and A5WDGC7J has been trashed with a native Zotero `dc:replaces` relation pointing to it -- not the tag-pair convention (`superseded-by:`/`supersedes:`) the project otherwise uses everywhere else (e.g. 6ZW9QNQH, ZGST9CY6). Two things need Scott's/the arbiter's call, not mine: (1) B12 should be corrected/superseded to match the live state; (2) whether the native `relations.dc:replaces` field is an accepted substitute for the tag-pair convention here, or whether `supersedes:A5WDGC7J` should also be added to UDVHQ5HR for consistency with how every other superseded record in this corpus is tracked."
+    ]
+  },
+  "UIXCRBQX": {
+    "key": "UIXCRBQX",
+    "local_title": "Safer builders, risky maintainers: a comparative study of breaking changes in human vs agentic PRs",
+    "local_date": "2026-03-29",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "preprint_to_published",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex: conference-paper at 'Proceedings of the 23rd International Conference on Mining Software Repositories', DOI 10.1145/3793302.3793610, 2026-04-13. No editorial notices (Scite, checked by DOI). Title similarity to local record: 1.0."
+    ],
+    "recommended_action": "Metadata-only update: DOI=10.1145/3793302.3793610, date=2026-04-13, itemType -> conference-paper; add orig-type:preprint / orig-date:2026-03-29 lineage tags.",
+    "notes": []
+  },
+  "UW2R6BBJ": {
+    "key": "UW2R6BBJ",
+    "local_title": "Secure AI-SDLC for critical infrastructure: operationalizing the NIST AI RMF with evidence-driven controls",
+    "local_date": "2025-12-22",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1109/ICCA66035.2025.11430939",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2025-12-22, DOI 10.1109/icca66035.2025.11430939. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "V4IRKSFI": {
+    "key": "V4IRKSFI",
+    "local_title": "BitsAI-CR: automated code review via LLM in practice",
+    "local_date": "2025",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1145/3696630.3728552",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2025-06-23, DOI 10.1145/3696630.3728552. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "VFNJSZD9": {
+    "key": "VFNJSZD9",
+    "local_title": "Beyond SAST and DAST: a unified security testing architecture for autonomous coding agents",
+    "local_date": "2026-04-10",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, SSRN Electronic Journal, 2026-01-01, DOI 10.2139/ssrn.6271220. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "VG6CIDQW": {
+    "key": "VG6CIDQW",
+    "local_title": "Lumen: developer agency through transparent context control in AI-assisted programming",
+    "local_date": "2025-11-10",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1109/CASCON66301.2025.00024",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2025-11-10, DOI 10.1109/cascon66301.2025.00024. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "VG8PSMM7": {
+    "key": "VG8PSMM7",
+    "local_title": "Benchmarking and validation of prompting techniques for AI-assisted industrial PLC programming",
+    "local_date": "2026",
+    "local_itemType": "journalArticle",
+    "local_doi": "10.1016/j.mlwa.2025.100804",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): article, Machine Learning with Applications, 2025-11-27, DOI 10.1016/j.mlwa.2025.100804. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "VTDG995V": {
+    "key": "VTDG995V",
+    "local_title": "Calibration and Correctness of Language Models for Code",
+    "local_date": "2025-04",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1109/ICSE55347.2025.00040",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2025-04-26, DOI 10.1109/icse55347.2025.00040. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "WPWF7A32": {
+    "key": "WPWF7A32",
+    "local_title": "DevLicOps: a framework for mitigating licensing risks in AI-generated code",
+    "local_date": "2025-08-23",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "scite.editorialNotices (title search)"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "Not found by OpenAlex title search (not yet indexed); found via Scite title search at DOI 10.48550/arxiv.2508.16853 (matches local record, no separate venue, no editorial notices). No status change."
+    ],
+    "recommended_action": "No change. Optional: backfill local DOI field with 10.48550/arxiv.2508.16853 (currently empty).",
+    "notes": []
+  },
+  "X7EN6DXZ": {
+    "key": "X7EN6DXZ",
+    "local_title": "Measuring and exploiting contextual bias in LLM-assisted security code review",
+    "local_date": "2026-03-19",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-03-19, DOI . Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "XH58CVEM": {
+    "key": "XH58CVEM",
+    "local_title": "How to review code written by AI",
+    "local_date": "2025",
+    "local_itemType": "journalArticle",
+    "local_doi": "",
+    "retraction_checked_via": [],
+    "retracted": false,
+    "category": "could_not_determine",
+    "title_changed": false,
+    "evidence": [],
+    "recommended_action": "Could not determine -- see notes.",
+    "notes": [
+      "'How to review code written by AI' -- local record has itemType journalArticle but NO DOI, NO url, and only a bare year (2025), no publicationTitle. Not found in OpenAlex, Scite (title search), or papersflow under this title. The record itself lacks enough identifying metadata to run this check; likely mis-typed grey-lit (blog/newsletter) rather than a journal article. Recommend Scott attach a source URL before the next sweep."
+    ]
+  },
+  "XJAXB98T": {
+    "key": "XJAXB98T",
+    "local_title": "Beyond banning AI: a first look at GenAI governance in open source software communities",
+    "local_date": "2026-03-27",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [],
+    "retracted": false,
+    "category": "could_not_determine",
+    "title_changed": false,
+    "evidence": [],
+    "recommended_action": "Could not determine -- see notes.",
+    "notes": [
+      "'Beyond banning AI...' -- has a live arXiv URL (2603.26487, posted 2026-03-27) but is too recent to be indexed by OpenAlex, Scite, or papersflow yet. No evidence of retraction or version drift either way; recommend re-checking at the next sweep once indexing catches up."
+    ]
+  },
+  "XK3P9C96": {
+    "key": "XK3P9C96",
+    "local_title": "When Should Users Check? Modeling Confirmation Frequency in Multi-Step Agentic AI Tasks",
+    "local_date": "April 13, 2026",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1145/3772318.3790655",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2026-04-13, DOI 10.1145/3772318.3790655. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": [
+      "KNOWN DEFECT: free-text `date` field ('April 13, 2026') breaks positional year extraction. Report only, per instructions -- do not fix in this pass."
+    ]
+  },
+  "XRTVITVP": {
+    "key": "XRTVITVP",
+    "local_title": "Steering LLMs via scalable interactive oversight",
+    "local_date": "2026-02-04",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-02-04, DOI . Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "XZEHQYNZ": {
+    "key": "XZEHQYNZ",
+    "local_title": "Architecting trust: designing human oversight and accountability for AI-driven software engineering under the EU AI act",
+    "local_date": "2025-10-27",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1109/CONISOFT66928.2025.00048",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2025-10-27, DOI 10.1109/conisoft66928.2025.00048. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "YA7XNWYE": {
+    "key": "YA7XNWYE",
+    "local_title": "Cybersecurity risks of AI-generated code",
+    "local_date": "2024-11",
+    "local_itemType": "report",
+    "local_doi": "10.51593/2023CA010",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): report, , 2024-11-01, DOI 10.51593/2023ca010. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "YBHHYR4P": {
+    "key": "YBHHYR4P",
+    "local_title": "Do users write more insecure code with AI assistants?",
+    "local_date": "2023-11-15",
+    "local_itemType": "conferencePaper",
+    "local_doi": "10.1145/3576915.3623157",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): conference-paper, , 2023-11-15, DOI 10.1145/3576915.3623157. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "Z56N5GNP": {
+    "key": "Z56N5GNP",
+    "local_title": "MapCoder: Multi-agent code generation for competitive problem solving",
+    "local_date": "2024",
+    "local_itemType": "preprint",
+    "local_doi": "10.48550/arXiv.2405.11403",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "preprint_to_published",
+    "title_changed": false,
+    "evidence": [
+      "Crossref: DOI 10.18653/v1/2024.acl-long.269, Proceedings of ACL 2024 (Volume 1: Long Papers), 2024-01-01, type=proceedings-article. No editorial notices (Scite, checked by DOI)."
+    ],
+    "recommended_action": "Metadata-only update: set DOI=10.18653/v1/2024.acl-long.269, date=2024-01-01, itemType=journalArticle/conferencePaper as appropriate; add orig-type:preprint / orig-date:2024 lineage tags per convention.",
+    "notes": [
+      "MapCoder. Confirmed via Crossref. Local record still typed preprint with arXiv DOI/date."
+    ]
+  },
+  "Z8TPRNEU": {
+    "key": "Z8TPRNEU",
+    "local_title": "Professional Software Developers Don't Vibe, They Control: AI Agent Use for Coding in 2025",
+    "local_date": "2025-12-16",
+    "local_itemType": "preprint",
+    "local_doi": "10.48550/arXiv.2512.14012",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): preprint, arXiv (Cornell University), 2025-12-16, DOI 10.48550/arxiv.2512.14012. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "ZGST9CY6": {
+    "key": "ZGST9CY6",
+    "local_title": "Designing meaningful human oversight in AI",
+    "local_date": "2026-05-04",
+    "local_itemType": "journalArticle",
+    "local_doi": "10.1007/s43681-026-01147-7",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): article, AI and Ethics, 2026-05-04, DOI 10.1007/s43681-026-01147-7. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "ZH6QIU8A": {
+    "key": "ZH6QIU8A",
+    "local_title": "Decision-Oriented Programming with Aporia",
+    "local_date": "2026-04-06",
+    "local_itemType": "preprint",
+    "local_doi": "10.48550/arXiv.2604.05203",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "no_change",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex match (doi): preprint, arXiv (Cornell University), 2026-04-06, DOI 10.48550/arxiv.2604.05203. Title similarity 1.0. No editorial notices found (Scite)."
+    ],
+    "recommended_action": "No change.",
+    "notes": []
+  },
+  "ZUM76CCG": {
+    "key": "ZUM76CCG",
+    "local_title": "Generative AI in systems engineering: a framework for risk assessment of large language models",
+    "local_date": "2026-02-04",
+    "local_itemType": "preprint",
+    "local_doi": "",
+    "retraction_checked_via": [
+      "openalex.is_retracted"
+    ],
+    "retracted": false,
+    "category": "preprint_to_published",
+    "title_changed": false,
+    "evidence": [
+      "OpenAlex: conference-paper at '2026 IEEE International Systems Conference (SysCon)', DOI 10.1109/syscon66367.2026.11503606, 2026-04-06. No editorial notices (Scite, checked by DOI). Title similarity to local record: 1.0."
+    ],
+    "recommended_action": "Metadata-only update: DOI=10.1109/syscon66367.2026.11503606, date=2026-04-06, itemType -> conference-paper; add orig-type:preprint / orig-date:2026-02-04 lineage tags.",
+    "notes": []
+  }
+}

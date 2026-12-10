@@ -1,0 +1,54 @@
+{
+  "zotero_key": "5NZ2EDEK",
+  "stated_problem": "Automated code review bots are increasingly deployed in industry, but organisations have no reliable, scalable way to judge whether bot comments actually help developers. Evaluation in practice leans on developer actions (fixing or ignoring a comment) as ground truth, yet those actions are shaped by prioritisation pressure, release timing, ownership boundaries and workflow constraints rather than comment quality alone. Human-centred evaluation is expensive, slow, inconsistent across evaluators and hard to repeat as bots change through model updates and prompt changes.",
+  "stated_purpose": "To examine the feasibility and limitations of automating the evaluation of LLM-powered ACR bots in an industrial setting, asking how well a rubric-based G-Eval strategy (RQ1) and a plain LLM-as-a-Judge strategy (RQ2) align with human-labelled annotations of comment usefulness.",
+  "study_type": "Experimental",
+  "method": "Controlled comparison of automated evaluators against developer labels on an industrial dataset, plus a corroborating qualitative interview. Two automated evaluation strategies (G-Eval rubric-based scoring and a plain LLM-as-a-Judge pipeline) were each run in two formulations (binary decision and 0-4 Likert scale) across three LLM backends, and scored against developer fixed/wontFix labels. Metrics: agreement ratio for all cells, plus F1, precision, recall and Matthews correlation coefficient for the best-agreement configuration -- MCC reported specifically because the dataset is imbalanced. A semi-structured interview with Beko's director of software engineering was conducted to contextualise the quantitative findings.",
+  "population_unit": "Bot-generated pull request comments produced by a deployed LLM-based ACR bot in the industrial repositories of Beko, a multinational home appliances company. Unit of analysis = the individual bot comment, each carrying a developer label of fixed or wontFix.",
+  "sample_size": "2,604 bot-generated PR comments, each labelled fixed/wontFix by software engineers. Three evaluator models x two strategies x two rubric formulations = 12 evaluation configurations. One semi-structured interview (software engineering director).",
+  "ai_tool_studied": "Under evaluation: a Qodo-based code review agent powered by GPT-4 Turbo, deployed in Beko's repositories (dataset inherited from Cihan et al.). As evaluators: GPT-5.2, GPT-4.1-mini, and Gemini-2.5-pro.",
+  "key_finding": "Automated evaluation of ACR bot comment usefulness does not work against industrial developer labels. Agreement ratios sit between 0.44 and 0.62 across all twelve configurations, which the abstract characterises as moderate alignment -- but for the best-agreement configuration the Matthews correlation coefficient is -0.0020, -0.0590 and 0.0106 for the three models, i.e. indistinguishable from chance and negative for two of them. Since MCC is the metric the authors themselves nominate as more reliable under class imbalance, the honest reading is that the automated evaluators carry essentially no signal about which comments developers found useful, and the apparently respectable F1 scores (0.68-0.76) are an artifact of imbalance plus high recall (up to 0.90) from evaluators that mostly predict 'useful'. The authors' interpretation is that the failure is not only evaluator weakness but ground-truth weakness: developer actions encode contextual constraints, prioritisation and workflow dynamics rather than comment quality, a reading corroborated by the interview with Beko's engineering director. They also note prior work finding 33.4% of bot comments incorrect, misleading or not applicable.",
+  "quantitative_anchor_verbatim": "\"Agreement ratios range from approximately 0.44 to 0.62\" (Abstract). Table 1, agreement ratios -- G-Eval Binary: GPT-5.2 0.45, GPT-4.1-mini 0.48, Gemini-2.5-pro 0.51; G-Eval Likert: 0.59, 0.62, 0.57; LLM-as-a-Judge Binary: 0.44, 0.57, 0.53; LLM-as-a-Judge Likert: 0.58, 0.61, 0.55. Table 2, G-Eval (Likert), best-agreement configuration -- GPT-5.2: Agreement 0.59, F1 0.72, Precision 0.67, Recall 0.78, MCC -0.0020; GPT-4.1-mini: Agreement 0.62, F1 0.76, Precision 0.66, Recall 0.90, MCC -0.0590; Gemini-2.5-pro: Agreement 0.57, F1 0.68, Precision 0.67, Recall 0.69, MCC 0.0106. Dataset: \"an industrial dataset from Beko comprising 2,604 bot-generated PR comments, each labeled by software engineers as fixed/wontFix\" (Abstract). CITED FROM OTHER WORK: \"Prior work by Cihan et al. [4] in industrial settings shows that a 33.4% of bot comments can be incorrect, misleading, or not applicable\" (S1).",
+  "anchor_location": "Abstract, p.1; S1 Introduction (33.4% figure), p.1; S4 Results, Table 1 and Table 2; S5 Threats to Validity; S6 Conclusion. arXiv:2604.24525v1; accepted to EASE '26, 10 pages.",
+  "limitations_stated_by_authors": "S5 Threats to Validity. Internal validity: some PR titles embed issue types or contextual cues, and because the pipelines extract context programmatically this metadata may bias both evaluators with overly strong or misleading signals; developer-provided usefulness labels used as ground truth are inherently subjective and may reflect time pressure, prioritisation or scope rather than semantic usefulness, introducing noise and bias; prompt design and rubric wording may shape how models interpret usefulness; and LLM evaluators may exhibit model-driven biases, overweighting linguistic clarity, PR titles or surface features and skewing predictions toward 'useful' even where technical value is limited. External validity: the analysis covers multiple repositories but only one organisation and one ACR bot, limiting generalisation to other environments, languages, review cultures or CI/CD practices; results depend on the specific LLM backends and rubric formulations used. The authors additionally flag a coupling effect -- the bot under evaluation is GPT-4 Turbo while the evaluators are also modern LLMs, so evaluators closer in model family or training period may align better with the generator's output style, and 'performance differences across evaluator backends should be interpreted cautiously and not attributed solely to superior evaluation capability'.",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "headline_metric_contradicts_preferred_metric",
+      "quantity": "Degree of alignment between automated evaluators and human labels",
+      "abstract": "\"both evaluation strategies achieve only moderate alignment with human labels. Agreement ratios range from approximately 0.44 to 0.62\"",
+      "body": "Table 2 MCC for the best-agreement configuration: GPT-5.2 -0.0020, GPT-4.1-mini -0.0590, Gemini-2.5-pro 0.0106. S4: \"We report MCC in addition to the other metrics because the dataset is imbalanced, and MCC provides a more reliable evaluation measure under class imbalance\".",
+      "note": "MCC at -0.06 to +0.01 is chance-level agreement, and negative for two of three models. By the paper's OWN stated criterion for the more reliable metric under imbalance, the automated evaluators carry essentially no signal. 'Moderate alignment' materially overstates the result. Anyone citing the 0.44-0.62 agreement range without the MCC will convey the opposite of what the data show. Note also the inversion: GPT-4.1-mini has the HIGHEST agreement (0.62) and F1 (0.76) but the WORST MCC (-0.0590), because recall of 0.90 against an imbalanced set inflates the surface metrics.",
+      "severity": "high"
+    },
+    {
+      "type": "metric_artifact",
+      "quantity": "F1 scores of 0.68-0.76",
+      "body": "Table 2: precision 0.66-0.67 across all three models with recall 0.69-0.90; MCC near zero.",
+      "note": "Precision is nearly constant at ~0.67 across models, which is close to what a majority-class predictor would achieve on an imbalanced set. The F1 spread is driven almost entirely by recall. These F1 values should not be read as evaluation capability.",
+      "severity": "high"
+    },
+    {
+      "type": "cited_figure_not_own_result",
+      "quantity": "33.4% of bot comments incorrect, misleading, or not applicable",
+      "body": "S1, attributed to Cihan et al. [4]",
+      "note": "Cited from the prior study that also supplied this paper's dataset, not measured here. Frequently the most quotable number in this paper; attribute it to Cihan et al.",
+      "severity": "medium"
+    },
+    {
+      "type": "ground_truth_validity",
+      "quantity": "fixed/wontFix developer labels as ground truth",
+      "body": "S5: labels 'may reflect workflow constraints such as time pressure, prioritization, or scope rather than the semantic usefulness of a comment'; corroborated by the director interview.",
+      "note": "This cuts both ways and the paper is careful about it: near-zero MCC could mean the evaluators are useless, or that the ground truth is not measuring usefulness. The paper cannot separate the two, which is itself the substantive finding -- there is no clean automated proxy for whether AI review output helped. Important qualification for any claim that 'LLM judges fail at code review evaluation'.",
+      "severity": "medium"
+    },
+    {
+      "type": "evaluator_generator_coupling",
+      "quantity": "Cross-model performance comparisons",
+      "body": "S5: the ACR bot is GPT-4 Turbo while evaluators are GPT-5.2, GPT-4.1-mini and Gemini-2.5-pro; 'evaluators closer in model family or training period may better align with the generator's output style'",
+      "note": "Two of three evaluators share a vendor and lineage with the generator. Any reading of Gemini vs GPT differences as evaluation-capability differences is unsupported, as the authors state explicitly.",
+      "severity": "medium"
+    }
+  ]
+}

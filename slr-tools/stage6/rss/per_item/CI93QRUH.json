@@ -1,0 +1,46 @@
+{
+  "key": "CI93QRUH",
+  "local_title": "HiLDE: intentional code generation via human-in-the-loop decoding",
+  "local_date": "2025-10-07",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/VL-HCC65237.2025.00032",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7117254487",
+    "doi": "10.1109/vl-hcc65237.2025.00032",
+    "title": "HiLDE: Intentional Code Generation via Human-in-the-Loop Decoding",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2025-10-07",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1109/vl-hcc65237.2025.00032",
+        "is_oa": false,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7117254487",
+      "doi": "https://doi.org/10.1109/vl-hcc65237.2025.00032"
+    },
+    "updated_date": "2026-07-29T14:22:42.915294"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "2025 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC)",
+    "published": "2025-10-7",
+    "relation": {},
+    "title": "HiLDE: Intentional Code Generation via Human-in-the-Loop Decoding",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

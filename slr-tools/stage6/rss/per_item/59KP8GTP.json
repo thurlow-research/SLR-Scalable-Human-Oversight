@@ -1,0 +1,46 @@
+{
+  "key": "59KP8GTP",
+  "local_title": "On Autopilot? An Empirical Study of Human\u2013AI Teaming and Review Practices in Open Source",
+  "local_date": "2026-04-13",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1145/3793302.3793573",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7171955192",
+    "doi": "10.1145/3793302.3793573",
+    "title": "On Autopilot? An Empirical Study of Human\u2013AI Teaming and Review Practices in Open Source",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2026-04-13",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1145/3793302.3793573",
+        "is_oa": true,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7171955192",
+      "doi": "https://doi.org/10.1145/3793302.3793573"
+    },
+    "updated_date": "2026-08-01T09:00:35.917206"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "Proceedings of the 23rd International Conference on Mining Software Repositories",
+    "published": "2026-4-13",
+    "relation": {},
+    "title": "On Autopilot? An Empirical Study of Human\u2013AI Teaming and Review Practices in Open Source",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

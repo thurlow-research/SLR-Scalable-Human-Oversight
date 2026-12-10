@@ -1,0 +1,18 @@
+{
+  "key": "8MXATG38",
+  "local_title": "AI-augmented software engineering for rapid feature delivery and operations automation",
+  "local_date": "2026-01-05",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/CCWC67433.2026.11393761",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2026-01-05, DOI 10.1109/ccwc67433.2026.11393761. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

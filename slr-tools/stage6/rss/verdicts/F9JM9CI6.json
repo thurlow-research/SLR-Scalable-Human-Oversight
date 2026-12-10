@@ -1,0 +1,18 @@
+{
+  "key": "F9JM9CI6",
+  "local_title": "Support, not automation: towards AI-supported code review for code quality and beyond",
+  "local_date": "2025",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1145/3696630.3728505",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2025-06-23, DOI 10.1145/3696630.3728505. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

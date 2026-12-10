@@ -1,0 +1,127 @@
+{
+  "key": "SHK6KAX6",
+  "local_title": "AI builds, we analyze: an empirical study of AI-generated build code quality",
+  "local_date": "2026-01-23",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W7171948244",
+    "doi": "10.1145/3793302.3793563",
+    "title": "AI builds, We Analyze: An Empirical Study of AI-Generated Build Code Quality",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2026-04-13",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1145/3793302.3793563",
+        "is_oa": true,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7171948244",
+      "doi": "https://doi.org/10.1145/3793302.3793563"
+    },
+    "updated_date": "2026-08-01T09:00:35.917206"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "Proceedings of the 23rd International Conference on Mining Software Repositories",
+    "published": "2026-4-13",
+    "relation": {},
+    "title": "AI builds, We Analyze: An Empirical Study of AI-Generated Build Code Quality",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W7171948244",
+      "doi": "10.1145/3793302.3793563",
+      "title": "AI builds, We Analyze: An Empirical Study of AI-Generated Build Code Quality",
+      "type": "conference-paper",
+      "type_crossref": "",
+      "venue": "",
+      "date": "2026-04-13",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "",
+          "type": "",
+          "landing_page_url": "https://doi.org/10.1145/3793302.3793563",
+          "is_oa": true,
+          "version": "publishedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7171948244",
+        "doi": "https://doi.org/10.1145/3793302.3793563"
+      },
+      "updated_date": "2026-08-01T09:00:35.917206"
+    },
+    {
+      "openalex_id": "W7125674564",
+      "doi": "10.48550/arxiv.2601.16839",
+      "title": "AI builds, We Analyze: An Empirical Study of AI-Generated Build Code Quality",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-01-23",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.48550/arxiv.2601.16839",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7125674564",
+        "doi": "https://doi.org/10.48550/arxiv.2601.16839"
+      },
+      "updated_date": "2026-07-28T07:46:37.118299"
+    },
+    {
+      "openalex_id": "W7125759645",
+      "doi": "",
+      "title": "AI builds, We Analyze: An Empirical Study of AI-Generated Build Code Quality",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-01-23",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "http://arxiv.org/abs/2601.16839",
+          "is_oa": true,
+          "version": "submittedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7125759645"
+      },
+      "updated_date": "2026-08-26T07:47:46.906454"
+    }
+  ]
+}

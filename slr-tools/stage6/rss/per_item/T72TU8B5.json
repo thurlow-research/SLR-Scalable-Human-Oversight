@@ -1,0 +1,118 @@
+{
+  "key": "T72TU8B5",
+  "local_title": "Hedwig: dynamic autonomy for coding agents under local oversight",
+  "local_date": "2026-05-12",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W7161203657",
+    "doi": "",
+    "title": "Hedwig: Dynamic Autonomy for Coding Agents Under Local Oversight",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2026-05-12",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://arxiv.org/abs/2605.11495",
+        "is_oa": true,
+        "version": "submittedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7161203657"
+    },
+    "updated_date": "2026-08-26T07:47:46.906454"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W7161203657",
+      "doi": "",
+      "title": "Hedwig: Dynamic Autonomy for Coding Agents Under Local Oversight",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-05-12",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://arxiv.org/abs/2605.11495",
+          "is_oa": true,
+          "version": "submittedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7161203657"
+      },
+      "updated_date": "2026-08-26T07:47:46.906454"
+    },
+    {
+      "openalex_id": "W7162115226",
+      "doi": "10.1145/3786335.3813223",
+      "title": "Hedwig: Dynamic Autonomy for Coding Agents Under Local Oversight",
+      "type": "conference-paper",
+      "type_crossref": "",
+      "venue": "",
+      "date": "2026-05-22",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "",
+          "type": "",
+          "landing_page_url": "https://doi.org/10.1145/3786335.3813223",
+          "is_oa": true,
+          "version": "publishedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7162115226",
+        "doi": "https://doi.org/10.1145/3786335.3813223"
+      },
+      "updated_date": "2026-07-29T14:22:42.915294"
+    },
+    {
+      "openalex_id": "W7160991006",
+      "doi": "10.48550/arxiv.2605.11495",
+      "title": "Hedwig: Dynamic Autonomy for Coding Agents Under Local Oversight",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-05-12",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.48550/arxiv.2605.11495",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7160991006",
+        "doi": "https://doi.org/10.48550/arxiv.2605.11495"
+      },
+      "updated_date": "2026-07-28T07:46:37.118299"
+    }
+  ]
+}

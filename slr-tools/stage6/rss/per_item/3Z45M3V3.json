@@ -1,0 +1,45 @@
+{
+  "key": "3Z45M3V3",
+  "local_title": "Security weaknesses of copilot generated code in GitHub",
+  "local_date": "2023",
+  "local_itemType": "preprint",
+  "local_doi": "10.48550/arxiv.2310.02059",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4387356195",
+    "doi": "10.48550/arxiv.2310.02059",
+    "title": "Security Weaknesses of Copilot-Generated Code in GitHub Projects: An Empirical Study",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2023-10-03",
+    "year": 2023,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 12,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "http://arxiv.org/abs/2310.02059",
+        "is_oa": true,
+        "version": "submittedVersion"
+      },
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.48550/arxiv.2310.02059",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4387356195",
+      "doi": "https://doi.org/10.48550/arxiv.2310.02059"
+    },
+    "updated_date": "2026-08-26T07:47:46.906454"
+  },
+  "crossref": null,
+  "title_similarity": 0.7971,
+  "candidates": []
+}

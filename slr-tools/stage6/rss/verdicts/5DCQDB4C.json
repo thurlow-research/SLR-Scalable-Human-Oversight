@@ -1,0 +1,18 @@
+{
+  "key": "5DCQDB4C",
+  "local_title": "Effective human oversight of AI-based systems: a signal detection perspective on the detection of inaccurate and unfair outputs",
+  "local_date": "2024-11-05",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1007/s11023-024-09701-0",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): article, Minds and Machines, 2024-11-05, DOI 10.1007/s11023-024-09701-0. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

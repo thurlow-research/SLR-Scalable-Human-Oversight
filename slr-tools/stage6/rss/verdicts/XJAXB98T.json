@@ -1,0 +1,16 @@
+{
+  "key": "XJAXB98T",
+  "local_title": "Beyond banning AI: a first look at GenAI governance in open source software communities",
+  "local_date": "2026-03-27",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "retraction_checked_via": [],
+  "retracted": false,
+  "category": "could_not_determine",
+  "title_changed": false,
+  "evidence": [],
+  "recommended_action": "Could not determine -- see notes.",
+  "notes": [
+    "'Beyond banning AI...' -- has a live arXiv URL (2603.26487, posted 2026-03-27) but is too recent to be indexed by OpenAlex, Scite, or papersflow yet. No evidence of retraction or version drift either way; recommend re-checking at the next sweep once indexing catches up."
+  ]
+}

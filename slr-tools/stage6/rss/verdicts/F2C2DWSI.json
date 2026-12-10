@@ -1,0 +1,18 @@
+{
+  "key": "F2C2DWSI",
+  "local_title": "AI-Assisted Programming Decreases the Productivity of Experienced Developers by Increasing the Technical Debt and Maintenance Burden",
+  "local_date": "2025",
+  "local_itemType": "preprint",
+  "local_doi": "10.2139/ssrn.5521379",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "version_drift_flagged",
+  "title_changed": false,
+  "evidence": [],
+  "recommended_action": "Manual check against the current SSRN abstract page before quoting the title/claim verbatim; not a confirmed change.",
+  "notes": [
+    "SSRN preprint, title differs from the OpenAlex-indexed version by more than case: local 'AI-Assisted Programming Decreases the Productivity of Experienced Developers by Increasing the Technical Debt and Maintenance Burden' vs indexed 'AI-assisted Programming May Decrease the Productivity of Experienced Developers by Increasing Maintenance Burden' (hedged claim, 'Technical Debt and' dropped). Crossref shows type=posted-content only (still unpublished). Could indicate an SSRN abstract-page revision softening the causal claim. Not confirmed as a distinct version (SSRN doesn't expose version numbers via Crossref/OpenAlex) -- flagged for a manual check against the current SSRN abstract page before quoting the title's claim verbatim."
+  ]
+}

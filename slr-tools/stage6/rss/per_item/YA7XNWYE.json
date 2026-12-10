@@ -1,0 +1,46 @@
+{
+  "key": "YA7XNWYE",
+  "local_title": "Cybersecurity risks of AI-generated code",
+  "local_date": "2024-11",
+  "local_itemType": "report",
+  "local_doi": "10.51593/2023CA010",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7163916064",
+    "doi": "10.51593/2023ca010",
+    "title": "Cybersecurity Risks of AI-Generated Code",
+    "type": "report",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2024-11-01",
+    "year": 2024,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 6,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.51593/2023ca010",
+        "is_oa": true,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7163916064",
+      "doi": "https://doi.org/10.51593/2023ca010"
+    },
+    "updated_date": "2026-09-06T09:10:53.072986"
+  },
+  "crossref": {
+    "type": "report",
+    "container_title": null,
+    "published": "2024-11",
+    "relation": {},
+    "title": "Cybersecurity Risks of AI-Generated Code",
+    "is_referenced_by_count": 5,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

@@ -1,0 +1,18 @@
+{
+  "key": "E95T8E88",
+  "local_title": "What to cut? Predicting unnecessary methods in agentic code generation",
+  "local_date": "2026-02-19",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "preprint_to_published",
+  "title_changed": false,
+  "evidence": [
+    "Scite (title search): matching record at DOI 10.1145/3793302.3793591, no editorial notices. Not yet indexed in OpenAlex under this DOI at sweep time."
+  ],
+  "recommended_action": "Metadata-only update: set DOI=10.1145/3793302.3793591 and itemType to the published form; add orig-type:preprint / orig-date:2026-02-19 lineage tags.",
+  "notes": []
+}

@@ -1,0 +1,18 @@
+{
+  "key": "6F3S8IB7",
+  "local_title": "HAIF: a human-AI integration framework for hybrid team operations",
+  "local_date": "2026-02-07",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-02-07, DOI . Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

@@ -1,0 +1,46 @@
+{
+  "key": "YBHHYR4P",
+  "local_title": "Do users write more insecure code with AI assistants?",
+  "local_date": "2023-11-15",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1145/3576915.3623157",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4388858772",
+    "doi": "10.1145/3576915.3623157",
+    "title": "Do Users Write More Insecure Code with AI Assistants?",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2023-11-15",
+    "year": 2023,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 212,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1145/3576915.3623157",
+        "is_oa": true,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4388858772",
+      "doi": "https://doi.org/10.1145/3576915.3623157"
+    },
+    "updated_date": "2026-09-06T09:10:53.072986"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security",
+    "published": "2023-11-15",
+    "relation": {},
+    "title": "Do Users Write More Insecure Code with AI Assistants?",
+    "is_referenced_by_count": 209,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

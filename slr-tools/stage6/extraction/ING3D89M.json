@@ -1,0 +1,23 @@
+{
+  "zotero_key": "ING3D89M",
+  "stated_problem": "Automation-related complacency and automation bias have typically been considered separately and independently, leaving no integrated theoretical account of how they arise in human interaction with automated and decision support systems.",
+  "stated_purpose": "To review empirical studies of complacency and bias in human interaction with automated and decision support systems and to provide an integrated theoretical model explaining them.",
+  "key_finding": "Central theme: complacency and automation bias are different manifestations of overlapping automation-induced phenomena, with attention playing the central role. The abstract reports that automation complacency occurs under multiple-task load when manual tasks compete with the automated task for the operator's attention; that it appears in both naive and expert participants and cannot be overcome with simple practice; and that automation bias produces both omission and commission errors when decision aids are imperfect, occurs in naive and expert participants alike, cannot be prevented by training or instructions, and affects individuals and teams. The integrated model presents both as arising from dynamic interaction of personal, situational and automation-related characteristics. NOTE: recorded from the abstract only. This is a structured abstract that also states METHODS and RESULTS; those were NOT used to fill Study type / Method / Sample size, which require full text per protocol.",
+  "abstract_figures_not_transcribed": "Structured abstract carries OBJECTIVE / BACKGROUND / METHODS / RESULTS / CONCLUSION / APPLICATION sections. Method ('Studies on complacency and automation bias were analyzed with respect to the cognitive processes involved') is available from the abstract but left blank per the abstract-only protocol. This item is cited in the TECH646 problem statement; obtaining the full text would upgrade it.",
+  "study_type": "",
+  "method": "",
+  "population_unit": "",
+  "sample_size": "",
+  "ai_tool_studied": "",
+  "quantitative_anchor_verbatim": "",
+  "anchor_location": "",
+  "limitations_stated_by_authors": "",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Abstract only",
+  "discrepancies": [],
+  "_provenance": {
+    "attachment_key": null,
+    "attachment_choice": "no TXT child attachment",
+    "reason": "Extraction basis set to Abstract only; full-text fields left blank per protocol."
+  }
+}

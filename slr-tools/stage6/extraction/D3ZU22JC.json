@@ -1,0 +1,22 @@
+{
+  "zotero_key": "D3ZU22JC",
+  "stated_problem": "LLM-powered code generation agents are changing the software development paradigm and the field has expanded rapidly, but the technology's trajectory, core techniques, applications across the SDLC, and evaluation practice are scattered across an exploding literature.",
+  "stated_purpose": "To present a systematic survey of LLM-based code generation agents, categorising core single-agent and multi-agent techniques, their applications across the SDLC, mainstream benchmarks and metrics, and representative tools, and to identify long-term research directions.",
+  "key_finding": "Central theme: code generation agents are distinguished from earlier code generation techniques by three features -- autonomy over the whole workflow from task decomposition through coding and debugging, an expanded task scope spanning the full SDLC, and a shift of research emphasis from algorithmic innovation toward practical engineering concerns such as system reliability, process management and tool integration. The survey catalogues techniques, applications, benchmarks and tools, and proposes foundational research directions. NOTE: recorded from the abstract only. Zotero note records this as work in progress (V2).",
+  "study_type": "",
+  "method": "",
+  "population_unit": "",
+  "sample_size": "",
+  "ai_tool_studied": "",
+  "quantitative_anchor_verbatim": "",
+  "anchor_location": "",
+  "limitations_stated_by_authors": "",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Abstract only",
+  "discrepancies": [],
+  "_provenance": {
+    "attachment_key": null,
+    "attachment_choice": "no TXT child attachment",
+    "reason": "Extraction basis set to Abstract only; full-text fields left blank per protocol."
+  }
+}

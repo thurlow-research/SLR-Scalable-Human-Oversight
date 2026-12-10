@@ -1,0 +1,46 @@
+{
+  "key": "8MXATG38",
+  "local_title": "AI-augmented software engineering for rapid feature delivery and operations automation",
+  "local_date": "2026-01-05",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/CCWC67433.2026.11393761",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7131419732",
+    "doi": "10.1109/ccwc67433.2026.11393761",
+    "title": "AI-Augmented Software Engineering for Rapid Feature Delivery and Operations Automation",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2026-01-05",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1109/ccwc67433.2026.11393761",
+        "is_oa": false,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7131419732",
+      "doi": "https://doi.org/10.1109/ccwc67433.2026.11393761"
+    },
+    "updated_date": "2026-07-29T14:22:42.915294"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "2026 IEEE 16th Annual Computing and Communication Workshop and Conference (CCWC)",
+    "published": "2026-1-5",
+    "relation": {},
+    "title": "AI-Augmented Software Engineering for Rapid Feature Delivery and Operations Automation",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

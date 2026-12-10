@@ -1,0 +1,20 @@
+{
+  "key": "Z56N5GNP",
+  "local_title": "MapCoder: Multi-agent code generation for competitive problem solving",
+  "local_date": "2024",
+  "local_itemType": "preprint",
+  "local_doi": "10.48550/arXiv.2405.11403",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "preprint_to_published",
+  "title_changed": false,
+  "evidence": [
+    "Crossref: DOI 10.18653/v1/2024.acl-long.269, Proceedings of ACL 2024 (Volume 1: Long Papers), 2024-01-01, type=proceedings-article. No editorial notices (Scite, checked by DOI)."
+  ],
+  "recommended_action": "Metadata-only update: set DOI=10.18653/v1/2024.acl-long.269, date=2024-01-01, itemType=journalArticle/conferencePaper as appropriate; add orig-type:preprint / orig-date:2024 lineage tags per convention.",
+  "notes": [
+    "MapCoder. Confirmed via Crossref. Local record still typed preprint with arXiv DOI/date."
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "zotero_key": "7SH86C2W",
+  "stated_problem": "Generative AI is shifting development from manual coding toward agent-driven implementation, and vibe coding promises rapid prototyping without software development expertise. But recent studies report architectural drift, limited traceability and reduced controllability in purely prompt-driven approaches, at the cost of maintainability and rework before a viable product. The authors frame this as a recurring historical pattern: like the waterfall-to-agile transition, a paradigm shift deprioritised established design knowledge in favour of speed, and the resulting structural deficits forced its reintroduction in lightweight forms.",
+  "stated_purpose": "To ask how established software engineering practices can be reinterpreted as lightweight structural guardrails compatible with agent-driven workflows, and specifically how structured requirements and architectural artifacts (ADR, C4, BDD) influence GenAI agent autonomy during implementation (RQ1) and to what extent executable requirements reduce agent drift compared to prompt-only development (RQ2).",
+  "study_type": "Case study",
+  "method": "Design Science Research, with an exploratory comparative evaluation building one full-stack web application (an online snack-bar with GUI, PostgreSQL database, admin system and backend logic) under three paradigms: unstructured vibe coding via the Lovable platform; structured vibe coding through prompt engineering with minimal formal scaffolding; and partial application of Shift-Up covering requirements engineering and automated validation through executable acceptance tests with agent-driven architecture design. The authors themselves acted as developers, one author per approach, and in no approach did a human write code -- all implementation was delegated to the agent via prompting. The Shift-Up pipeline ran stakeholder interview (with Claude Sonnet 4.5 as interactive assistant), SRS generation refined over three iteration rounds prompted to flag ambiguous terms and contradictions, user story mapping, BDD transformation into Robot Framework acceptance tests, generation of C4 and ADR artifacts, and implementation roadmap generation. Data collection: every prompt recorded with a qualitative efficacy assessment, developer journals, and implementation time. Analysis followed a general inductive approach in which authors categorised their own prompts and then cross-validated each other's categories.",
+  "population_unit": "Development approaches applied to a single web application project. Unit of analysis = the development paradigm as exercised by one developer on one project.",
+  "sample_size": "One application, three paradigms, one developer (an author) per paradigm. Shift-Up artifacts produced: 68 user stories and 175 Robot Framework acceptance test cases. The unstructured arm was dropped from the main comparison.",
+  "ai_tool_studied": "Lovable (unstructured arm); Claude Sonnet 4.5 (requirements elicitation assistant in the Shift-Up arm). Replit and Bolt.new are named only as examples of the platform category. The agent used for implementation in the structured and Shift-Up arms is not clearly identified in the read text.",
+  "key_finding": "The authors report that Shift-Up buys more human control, structured constraints and guardrails in exchange for higher upfront workload and slower development speed. The claimed mechanism is a redistribution of developer attention rather than a reduction of it: in structured vibe coding effort concentrated on reactive debugging and manual verification, while Shift-Up required greater engagement during requirements engineering and design. Structured and unstructured vibe coding had similar upfront investment, differing mainly in how much control was ceded to the platform -- the unstructured arm traded control for a quickly built prototype and locked in solutions, and the Lovable platform's own guardrails constrained developer choices and created switching costs. The authors conclude that supplying deterministic prescriptive guardrails is preferable to probabilistic prompt optimisation. Critically, they were only able to partially answer RQ2 on agent drift, and no quantitative result of any kind is reported despite implementation time having been recorded.",
+  "quantitative_anchor_verbatim": "This paper reports NO quantitative results. Section 5 states \"Quantitative metrics such as implementation time were recorded for all approaches\", but no times, counts, defect rates or comparative measurements appear anywhere in the paper; Table 1 is a qualitative comparison across Upfront Investment, human control, structured constraints, development speed and guardrails. The only numbers are Shift-Up artifact counts: \"In total 68 user stories were created\" and \"In total 175 test cases were generated\" (S5.2). Prompts used are quoted verbatim, e.g. \"Identify any ambiguous or vague terms and flag any requirements that seem to contradict\" and \"As a <user>, I want <goal>, so that <benefit>\".",
+  "anchor_location": "S3 Methodology and objectives (RQ1, RQ2); S5 Exploratory comparative evaluation and data collection; S5.1 Unstructured vibe coding; S5.2 Shift-Up approach (68 user stories, 175 test cases); S6 qualitative evaluation and Table 1; S7 Discussion and conclusion. arXiv:2604.20436v1.",
+  "limitations_stated_by_authors": "Stated inline rather than in a dedicated section. The authors concede they 'were only able to partially answer RQ2 regarding the reduction of agent drift'. They note the evaluation 'was intentionally limited to a small project in a relatively common application domain', which 'likely made the project more feasible with a vibe coding approach' and may have prevented drift from manifesting -- i.e. the task may have been too easy to discriminate between paradigms. They state that some prompt practices were iteratively modified during development because of the exploratory nature, and that technical evaluation of the generated code and test suites is deferred to a subsequent analysis, with current results focused only on the implementation process. The unstructured arm is described as 'left on the prototyping level and out of the larger comparison'. Not acknowledged: n=1 per arm, authors evaluating their own framework, absence of blinding, and the non-reporting of the recorded implementation times.",
+  "conflict_of_interest_funding": "Funding declared: \"This evaluation was supported by Business Finland projects ITEA GENIUS (2545/31/2024) and ANSE (1822/31/2025).\" National innovation-agency funding; no vendor or commercial interest declared.",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "abstract_overstates_comparison",
+      "quantity": "Three-way comparison",
+      "abstract": "\"Preliminary findings from our exploratory evaluation compare unstructured vibe coding, structured prompt engineering, and the Shift-Up approach in the development of a web application.\"",
+      "body": "S5.1: \"Due to these reasons, this approach was left on the prototyping level and out of the larger comparison.\"",
+      "note": "The unstructured arm was abandoned at prototype stage and excluded from the main comparison, so the evaluation is effectively two-way (structured prompt engineering vs Shift-Up), not three-way as the abstract states. Table 1 still lists three columns, which obscures the exclusion.",
+      "severity": "high"
+    },
+    {
+      "type": "recorded_metrics_never_reported",
+      "quantity": "Implementation time and all quantitative outcomes",
+      "body": "S5 Data collection: \"Quantitative metrics such as implementation time were recorded for all approaches.\" No time figures, counts or measurements appear anywhere in the paper.",
+      "note": "The paper claims Shift-Up has 'slower development speed' and 'higher workload in upfront investment' -- both quantitative claims -- while the implementation times that were explicitly recorded are never reported. The speed/workload tradeoff, which is the paper's central finding, rests entirely on the authors' qualitative self-assessment in Table 1.",
+      "severity": "high"
+    },
+    {
+      "type": "self_evaluation_n_of_one",
+      "quantity": "All comparative findings",
+      "body": "S5: \"The authors worked as human developers, one author working through a single approach\"; analysis was inductive coding in which \"authors... analyzed, and categorized their own prompts\" with cross-validation between authors.",
+      "note": "Each arm has a single developer who is an author of the framework being evaluated, with no blinding and no independent participants. The developer running the Shift-Up arm knew the hypothesis. Self-reported journals and self-coded prompts are the evidence base. This is appropriately labelled exploratory by the authors but cannot support comparative claims.",
+      "severity": "high"
+    },
+    {
+      "type": "conclusion_overclaim",
+      "quantity": "\"the framework proves that future autonomous AI-native systems must remain grounded in established software engineering design knowledge\"",
+      "body": "S7 Discussion and conclusion",
+      "note": "'Proves' is unsupportable from a single exploratory project with one developer per arm, no quantitative results, and a partially answered RQ2. The abstract is more measured ('findings indicate', 'suggest'); the conclusion is not. Cite the abstract's phrasing, not the conclusion's.",
+      "severity": "high"
+    },
+    {
+      "type": "task_may_not_discriminate",
+      "quantity": "Agent drift reduction (RQ2)",
+      "body": "S6: the evaluation \"was intentionally limited to a small project in a relatively common application domain. This likely made the project more feasible with a vibe coding approach, but this commonality could be a reason for preventing\" [drift from appearing]",
+      "note": "The authors identify that an online snack-bar app is common enough in training data that the baseline approach may succeed without guardrails, so the study may lack the difficulty needed to detect the effect it set out to measure. This is a candid and important self-limitation.",
+      "severity": "medium"
+    },
+    {
+      "type": "prepopulated_field_empty",
+      "quantity": "Contribution type and Evaluation basis",
+      "note": "Both prepopulate blank -- no design-only, lit-review, method-* or evaluated-* cal:human facet on this item. On reading, the nearest Codebook values are Contribution type = Design-only framework (a DSR artifact with only exploratory demonstration) and Evaluation basis = Synthetic or None. Flagged as a tag-coverage gap; values not written since the derivation is authoritative per protocol.",
+      "severity": "low"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "key": "VFNJSZD9",
+  "local_title": "Beyond SAST and DAST: a unified security testing architecture for autonomous coding agents",
+  "local_date": "2026-04-10",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W7153014911",
+    "doi": "10.2139/ssrn.6271220",
+    "title": "Beyond SAST and DAST: A Unified Security Testing Architecture for Autonomous Coding Agents",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "SSRN Electronic Journal",
+    "date": "2026-01-01",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "SSRN Electronic Journal",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.2139/ssrn.6271220",
+        "is_oa": true,
+        "version": "acceptedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7153014911",
+      "doi": "https://doi.org/10.2139/ssrn.6271220"
+    },
+    "updated_date": "2026-07-14T23:27:15.235271"
+  },
+  "crossref": {
+    "type": "posted-content",
+    "container_title": null,
+    "published": "2026",
+    "relation": {},
+    "title": "Beyond SAST and DAST: A Unified Security Testing Architecture for Autonomous Coding Agents",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W7153014911",
+      "doi": "10.2139/ssrn.6271220",
+      "title": "Beyond SAST and DAST: A Unified Security Testing Architecture for Autonomous Coding Agents",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "SSRN Electronic Journal",
+      "date": "2026-01-01",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "SSRN Electronic Journal",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.2139/ssrn.6271220",
+          "is_oa": true,
+          "version": "acceptedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7153014911",
+        "doi": "https://doi.org/10.2139/ssrn.6271220"
+      },
+      "updated_date": "2026-07-14T23:27:15.235271"
+    }
+  ]
+}

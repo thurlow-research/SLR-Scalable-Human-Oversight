@@ -1,0 +1,53 @@
+{
+  "key": "F9JM9CI6",
+  "local_title": "Support, not automation: towards AI-supported code review for code quality and beyond",
+  "local_date": "2025",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1145/3696630.3728505",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4412703880",
+    "doi": "10.1145/3696630.3728505",
+    "title": "Support, Not Automation: Towards AI-supported Code Review For Code Quality and Beyond",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2025-06-23",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 4,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1145/3696630.3728505",
+        "is_oa": true,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "Lund University Publications (Lund University)",
+        "type": "repository",
+        "landing_page_url": "https://lup.lub.lu.se/record/c071364a-5617-4954-9b1c-84b11feb9d85",
+        "is_oa": true,
+        "version": "submittedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4412703880",
+      "doi": "https://doi.org/10.1145/3696630.3728505"
+    },
+    "updated_date": "2026-08-24T07:32:12.397491"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "Proceedings of the 33rd ACM International Conference on the Foundations of Software Engineering",
+    "published": "2025-6-23",
+    "relation": {},
+    "title": "Support, Not Automation: Towards AI-supported Code Review For Code Quality and Beyond",
+    "is_referenced_by_count": 4,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

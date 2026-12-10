@@ -1,0 +1,18 @@
+{
+  "key": "2KPHQ5IV",
+  "local_title": "Scaling human-AI coding collaboration requires a governable consensus layer",
+  "local_date": "2026-04-20",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2026-04-20, DOI . Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

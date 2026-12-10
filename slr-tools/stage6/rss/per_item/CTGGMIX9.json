@@ -1,0 +1,46 @@
+{
+  "key": "CTGGMIX9",
+  "local_title": "SGCR: A Specification-Grounded Framework for Trustworthy LLM Code Review",
+  "local_date": "2025-11",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/ASE63991.2025.00315",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7125905241",
+    "doi": "10.1109/ase63991.2025.00315",
+    "title": "SGCR: A Specification-Grounded Framework for Trustworthy LLM Code Review",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2025-11-16",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 1,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1109/ase63991.2025.00315",
+        "is_oa": false,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7125905241",
+      "doi": "https://doi.org/10.1109/ase63991.2025.00315"
+    },
+    "updated_date": "2026-09-02T07:38:04.252551"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+    "published": "2025-11-16",
+    "relation": {},
+    "title": "SGCR: A Specification-Grounded Framework for Trustworthy LLM Code Review",
+    "is_referenced_by_count": 1,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

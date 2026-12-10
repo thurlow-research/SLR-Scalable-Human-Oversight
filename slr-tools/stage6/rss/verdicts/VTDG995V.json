@@ -1,0 +1,18 @@
+{
+  "key": "VTDG995V",
+  "local_title": "Calibration and Correctness of Language Models for Code",
+  "local_date": "2025-04",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/ICSE55347.2025.00040",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2025-04-26, DOI 10.1109/icse55347.2025.00040. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

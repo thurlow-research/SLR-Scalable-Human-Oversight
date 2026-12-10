@@ -1,0 +1,220 @@
+{
+  "2KPHQ5IV": [
+    {
+      "doi": "10.48550/arxiv.2604.17883",
+      "title": "Scaling Human-AI Coding Collaboration Requires a Governable Consensus Layer",
+      "date": "2026-01-01",
+      "year": 2026,
+      "publisher": "arXiv",
+      "journal": null,
+      "editorialNotices": null
+    }
+  ],
+  "3SU9QZ6F": [
+    {
+      "doi": "10.48550/arxiv.2604.17587",
+      "title": "AIRA: AI-Induced Risk Audit: A Structured Inspection Framework for AI-Generated Code",
+      "date": "2026-01-01",
+      "year": 2026,
+      "publisher": "arXiv",
+      "journal": null,
+      "editorialNotices": null
+    }
+  ],
+  "4T5QFWZE": [
+    {
+      "doi": "10.48550/arxiv.2601.21276",
+      "title": "More Code, Less Reuse: Investigating Code Quality and Reviewer Sentiment towards AI-generated Pull Requests",
+      "date": "2026-01-01",
+      "year": 2026,
+      "publisher": "arXiv",
+      "journal": null,
+      "editorialNotices": null
+    }
+  ],
+  "5BAZZWHG": [
+    {
+      "doi": "10.48550/arxiv.2603.14225",
+      "title": "\"I'm Not Reading All of That\": Understanding Software Engineers' Level of Cognitive Engagement with Agentic Coding Assistants",
+      "date": "2026-01-01",
+      "year": 2026,
+      "publisher": "arXiv",
+      "journal": null,
+      "editorialNotices": null
+    }
+  ],
+  "6F3S8IB7": [
+    {
+      "doi": "10.48550/arxiv.2602.07641",
+      "title": "HAIF: A Human-AI Integration Framework for Hybrid Team Operations",
+      "date": "2026-01-01",
+      "year": 2026,
+      "publisher": "arXiv",
+      "journal": null,
+      "editorialNotices": null
+    }
+  ],
+  "7SH86C2W": [
+    {
+      "doi": "10.48550/arxiv.2604.20436",
+      "title": "Shift-Up: A Framework for Software Engineering Guardrails in AI-native Software Development -- Initial Findings",
+      "date": "2026-01-01",
+      "year": 2026,
+      "publisher": "arXiv",
+      "journal": null,
+      "editorialNotices": null
+    }
+  ],
+  "9MV2IVNU": [
+    {
+      "doi": "10.2139/ssrn.6552159",
+      "title": "Human-in-the-loop Isn't a Checkbox: Designing Meaningful Intervention in Automated AI Decisions",
+      "date": "2026-01-01",
+      "year": 2026,
+      "publisher": "Elsevier BV",
+      "journal": null,
+      "editorialNotices": null
+    }
+  ],
+  "A6ZE2A26": [
+    {
+      "doi": "10.48550/arxiv.2602.18492",
+      "title": "Vibe Coding on Trial: Operating Characteristics of Unanimous LLM Juries",
+      "date": "2026-01-01",
+      "year": 2026,
+      "publisher": "arXiv",
+      "journal": null,
+      "editorialNotices": null
+    },
+    {
+      "doi": "10.1109/icsc67292.2026.00039",
+      "title": "Vibe Coding on Trial: Operating Characteristics of Unanimous LLM Juries",
+      "date": "2026-02-02",
+      "year": 2026,
+      "publisher": "IEEE",
+      "journal": null,
+      "editorialNotices": null
+    }
+  ],
+  "DJMBHHZN": [],
+  "E95T8E88": [
+    {
+      "doi": "10.48550/arxiv.2602.17091",
+      "title": "What to Cut? Predicting Unnecessary Methods in Agentic Code Generation",
+      "date": "2026-01-01",
+      "year": 2026,
+      "publisher": "arXiv",
+      "journal": null,
+      "editorialNotices": null
+    },
+    {
+      "doi": "10.1145/3793302.3793591",
+      "title": "What to Cut? Predicting Unnecessary Methods in Agentic Code Generation",
+      "date": "2026-04-13",
+      "year": 2026,
+      "publisher": "ACM",
+      "journal": null,
+      "editorialNotices": null
+    }
+  ],
+  "GAD5Z8PV": [
+    {
+      "doi": "10.48550/arxiv.2510.10010",
+      "title": "SLEAN: Simple Lightweight Ensemble Analysis Network for Multi-Provider LLM Coordination: Design, Implementation, and Vibe Coding Bug Investigation Case Study",
+      "date": "2025-01-01",
+      "year": 2025,
+      "publisher": "arXiv",
+      "journal": null,
+      "editorialNotices": null
+    }
+  ],
+  "QI8246A3": [
+    {
+      "doi": "10.48550/arxiv.2507.15003",
+      "title": "The Rise of AI Teammates in Software Engineering (SE) 3.0: How Autonomous Coding Agents Are Reshaping Software Engineering",
+      "date": "2025-01-01",
+      "year": 2025,
+      "publisher": "arXiv",
+      "journal": null,
+      "editorialNotices": null
+    }
+  ],
+  "QWHE9EXH": [
+    {
+      "doi": "10.48550/arxiv.2601.05467",
+      "title": "STELP: Secure Transpilation and Execution of LLM-Generated Programs",
+      "date": "2026-01-01",
+      "year": 2026,
+      "publisher": "arXiv",
+      "journal": null,
+      "editorialNotices": null
+    }
+  ],
+  "R2QMVNXI": [
+    {
+      "doi": "10.48550/arxiv.2512.23982",
+      "title": "Coding With AI: From a Reflection on Industrial Practices to Future Computer Science and Software Engineering Education",
+      "date": "2025-01-01",
+      "year": 2025,
+      "publisher": "arXiv",
+      "journal": null,
+      "editorialNotices": null
+    }
+  ],
+  "RPHK78A9": [],
+  "T72TU8B5": [
+    {
+      "doi": "10.1145/3786335.3813223",
+      "title": "Hedwig: Dynamic Autonomy for Coding Agents Under Local Oversight",
+      "date": "2026-05-26",
+      "year": 2026,
+      "publisher": "ACM",
+      "journal": null,
+      "editorialNotices": null
+    },
+    {
+      "doi": "10.48550/arxiv.2605.11495",
+      "title": "Hedwig: Dynamic Autonomy for Coding Agents Under Local Oversight",
+      "date": "2026-01-01",
+      "year": 2026,
+      "publisher": "arXiv",
+      "journal": null,
+      "editorialNotices": null
+    }
+  ],
+  "WPWF7A32": [
+    {
+      "doi": "10.48550/arxiv.2508.16853",
+      "title": "DevLicOps: A Framework for Mitigating Licensing Risks in AI-Generated Code",
+      "date": "2025-01-01",
+      "year": 2025,
+      "publisher": "arXiv",
+      "journal": null,
+      "editorialNotices": null
+    }
+  ],
+  "X7EN6DXZ": [
+    {
+      "doi": "10.48550/arxiv.2603.18740",
+      "title": "Measuring and Exploiting Contextual Bias in LLM-Assisted Security Code Review",
+      "date": "2026-01-01",
+      "year": 2026,
+      "publisher": "arXiv",
+      "journal": null,
+      "editorialNotices": null
+    }
+  ],
+  "XH58CVEM": [],
+  "XJAXB98T": [],
+  "XRTVITVP": [
+    {
+      "doi": "10.48550/arxiv.2602.04210",
+      "title": "Steering LLMs via Scalable Interactive Oversight",
+      "date": "2026-01-01",
+      "year": 2026,
+      "publisher": "arXiv",
+      "journal": null,
+      "editorialNotices": null
+    }
+  ]
+}

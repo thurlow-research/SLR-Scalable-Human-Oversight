@@ -1,0 +1,18 @@
+{
+  "key": "6NTZ85CW",
+  "local_title": "Multi-agent penetration testing AI for the web",
+  "local_date": "2025-08-28",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (title_search): preprint, arXiv (Cornell University), 2025-08-28, DOI 10.48550/arxiv.2508.20816. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

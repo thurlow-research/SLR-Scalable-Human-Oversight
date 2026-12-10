@@ -1,0 +1,74 @@
+{
+  "key": "JVWUYDME",
+  "local_title": "Scapegoat-as-a-service: moving from \"human-in-the-loop\" to \"human-in-command\" in regulated systems",
+  "local_date": "2026-02-06",
+  "local_itemType": "journalArticle",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W7128018000",
+    "doi": "10.2139/ssrn.6052874",
+    "title": "Scapegoat-as-a-Service: Moving from \"Human-in-the-Loop\" to \"Human-in-Command\" in Regulated Systems",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "SSRN Electronic Journal",
+    "date": "2026-01-01",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "SSRN Electronic Journal",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.2139/ssrn.6052874",
+        "is_oa": true,
+        "version": "acceptedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7128018000",
+      "doi": "https://doi.org/10.2139/ssrn.6052874"
+    },
+    "updated_date": "2026-08-21T09:56:20.448147"
+  },
+  "crossref": {
+    "type": "posted-content",
+    "container_title": null,
+    "published": "2026",
+    "relation": {},
+    "title": "Scapegoat-as-a-Service: Moving from \"Human-in-the-Loop\" to \"Human-in-Command\" in Regulated Systems",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W7128018000",
+      "doi": "10.2139/ssrn.6052874",
+      "title": "Scapegoat-as-a-Service: Moving from \"Human-in-the-Loop\" to \"Human-in-Command\" in Regulated Systems",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "SSRN Electronic Journal",
+      "date": "2026-01-01",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "SSRN Electronic Journal",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.2139/ssrn.6052874",
+          "is_oa": true,
+          "version": "acceptedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7128018000",
+        "doi": "https://doi.org/10.2139/ssrn.6052874"
+      },
+      "updated_date": "2026-08-21T09:56:20.448147"
+    }
+  ]
+}

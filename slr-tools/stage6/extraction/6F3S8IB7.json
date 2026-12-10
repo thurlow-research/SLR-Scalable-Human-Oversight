@@ -1,0 +1,56 @@
+{
+  "zotero_key": "6F3S8IB7",
+  "short_cite": "Bara (2026)",
+  "year": "2026",
+  "venue": "arXiv:2602.07641v1 [cs.SE]",
+  "venue_type": "Preprint (unrefereed)",
+  "primary_theme": "org-governance",
+  "stated_problem": "Generative AI, copilots and agentic systems are embedded in knowledge work, but no existing framework connects delegation decisions to validation workflows to effort estimation within daily team practice. Agile, DevOps, MLOps, AI governance and human-in-the-loop each cover adjacent concerns, yet none models the hybrid human-AI team as a coherent delivery unit, so organisations improvise and get inconsistent accountability, unpredictable quality and distorted planning.",
+  "stated_purpose": "To define a formal, scalable operational framework (HAIF) for hybrid human-AI teams, with explicit decision models rather than abstract principles, developed via Design Science Research.",
+  "contribution_type": "Design-only framework",
+  "study_type": "n/a",
+  "method": "n/a",
+  "population_unit": "n/a",
+  "sample_size": "n/a",
+  "evaluation_basis": "None (evaluation stated as future work)",
+  "ai_tool_studied": "n/a",
+  "key_finding": "Central theme: oversight should be routed by tier rather than applied uniformly. HAIF proposes a four-input delegation decision model (structuredness, verifiability, consequence of error, demonstrated AI capability) that maps each work item to one of four autonomy tiers, where the tier sets review intensity rather than merely whether review happens, and validation capacity is budgeted as planned sprint work. Its major conclusions are that accountability must resolve to a named human owner, that implicit delegation is a framework violation requiring a delegation registry, and that competence maintenance requires periodic human-only execution. The author names the adoption paradox directly: the more capable AI becomes, the harder the demanded oversight is to justify, yet the greater the consequence of withholding it. He also concedes the discrete delegation model does not fit continuous conversational co-production, which he identifies as an increasingly common pattern.",
+  "quantitative_anchor_verbatim": "\"teams without historical data should begin at 20%, adjusting downward as\" (Tier 3 sampling rates, S7); \"Tier 2 items require review time comparable to 30-60% of original human effort\" (Appendix B.2); tier table: \"Spec (15-30%) + Gen + Validation (30-60%)\" (S6); \"unit test sampling rate increased from 15% to 25%\" (S8 illustrative scenario); \"5-10x correction cost avoided\" (S9.4); \"every 25-30 minutes\" re-grounding checkpoints (S9.5); tier transition criteria reference \"8 for T3->T4\" cycles. NOTE: all are proposed parameters, not measured results; S12 states threshold recommendations are \"reasoned estimates requiring empirical calibration\".",
+  "anchor_location": "S6 tier table; S7 sampling rates; S8 illustrative scenario; S9.4-9.5; Appendix B.2 step 4; S12 Limitations and Future Work. Page numbers unreliable in this TXT extraction; located by section.",
+  "limitations_stated_by_authors": "Section 12: no full empirical evaluation (DSR activities 1-4 plus partial analytical evaluation only); framework assumes structured work management (Agile/Scrum/Kanban) and is untested in informal environments; threshold parameters are reasoned estimates needing empirical calibration; the discrete delegation model does not adequately address continuous co-production; multi-agent and agent-to-agent delegation chains are out of scope by design; presupposes a minimally functional organisational context and does not model political dynamics, incentive structures or leadership commitment; tool-agnosticism limits implementation guidance; protocol overhead adds cognitive load for small teams, and the friction/rigor trade-off is unassessed. Section 2.5 frames the absent field evaluation as a boundary of contribution rather than a methodological deficiency. Section 9 adds per-question 'Honest limitation' notes, including that validation-of-the-validator mechanisms may be the first sacrificed under pressure.",
+  "limitations_i_assess": "",
+  "conflict_of_interest_funding": "",
+  "confidence": "",
+  "disconfirming": "",
+  "rq_alignment": "",
+  "intended_use": "",
+  "extraction_basis": "Full text",
+  "extraction_date": "2026-09-04",
+  "_provenance": {
+    "attachment_key": "K46353SJ",
+    "attachment_choice": "single TXT attachment",
+    "txt_bytes": 62710
+  },
+  "discrepancies": [
+    {
+      "type": "qualifies_zotero_note",
+      "quantity": "20% starting sample rate",
+      "body": "S7: \"For Tier 3 sampling rates: teams without historical data should begin at 20%, adjusting downward as\"",
+      "note": "Zotero note BNT7IBMJ records \"20% starting sample rate with an adjustment rule\". Correct, but the 20% is scoped to Tier 3 specifically, not a general starting review rate. S12 further states all threshold recommendations are \"reasoned estimates requiring empirical calibration\".",
+      "zotero_notes": [
+        "BNT7IBMJ"
+      ],
+      "severity": "low"
+    },
+    {
+      "type": "note_verified",
+      "quantity": "30-60% of original human effort at Tier 2",
+      "body": "Appendix B.2 step 4: \"Tier 2 items require review time comparable to 30-60% of original human effort. Add this to the sprint capacity calculation.\" Tier table (S6) also lists \"Spec (15-30%) + Gen + Validation (30-60%)\".",
+      "note": "dissertation-input note FI754NDS is CONFIRMED against the full text. Recorded here because the figure sits in Appendix B, not the main body, and is a proposed budgeting heuristic rather than a measured result.",
+      "zotero_notes": [
+        "FI754NDS"
+      ],
+      "severity": "low"
+    }
+  ]
+}

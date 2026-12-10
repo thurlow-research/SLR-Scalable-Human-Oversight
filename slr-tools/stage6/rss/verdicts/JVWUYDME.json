@@ -1,0 +1,18 @@
+{
+  "key": "JVWUYDME",
+  "local_title": "Scapegoat-as-a-service: moving from \"human-in-the-loop\" to \"human-in-command\" in regulated systems",
+  "local_date": "2026-02-06",
+  "local_itemType": "journalArticle",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (title_search): preprint, SSRN Electronic Journal, 2026-01-01, DOI 10.2139/ssrn.6052874. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

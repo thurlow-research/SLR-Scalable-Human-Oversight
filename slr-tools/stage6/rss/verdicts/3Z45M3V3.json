@@ -1,0 +1,20 @@
+{
+  "key": "3Z45M3V3",
+  "local_title": "Security weaknesses of copilot generated code in GitHub",
+  "local_date": "2023",
+  "local_itemType": "preprint",
+  "local_doi": "10.48550/arxiv.2310.02059",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "preprint_to_published",
+  "title_changed": false,
+  "evidence": [
+    "Crossref: DOI 10.1145/3716848, ACM Transactions on Software Engineering and Methodology, 2025-10-06, type=journal-article. No editorial notices (Scite, checked by DOI)."
+  ],
+  "recommended_action": "Metadata-only update: set DOI=10.1145/3716848, date=2025-10-06, itemType=journalArticle/conferencePaper as appropriate; add orig-type:preprint / orig-date:2023 lineage tags per convention.",
+  "notes": [
+    "Fu et al., TOSEM 2025. Confirmed via Crossref bibliographic search + Scite (no editorial notices). Local Zotero record still carries the arXiv DOI/date(2023)/type(preprint)."
+  ]
+}

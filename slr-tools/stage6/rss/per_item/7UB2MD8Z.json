@@ -1,0 +1,46 @@
+{
+  "key": "7UB2MD8Z",
+  "local_title": "Explainable automated debugging via large language model-driven scientific debugging",
+  "local_date": "2024-12-18",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1007/s10664-024-10594-x",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4405556610",
+    "doi": "10.1007/s10664-024-10594-x",
+    "title": "Explainable automated debugging via large language model-driven scientific debugging",
+    "type": "article",
+    "type_crossref": "",
+    "venue": "Empirical Software Engineering",
+    "date": "2024-12-18",
+    "year": 2024,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 49,
+    "locations": [
+      {
+        "source": "Empirical Software Engineering",
+        "type": "journal",
+        "landing_page_url": "https://doi.org/10.1007/s10664-024-10594-x",
+        "is_oa": true,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4405556610",
+      "doi": "https://doi.org/10.1007/s10664-024-10594-x"
+    },
+    "updated_date": "2026-08-28T12:50:07.497085"
+  },
+  "crossref": {
+    "type": "journal-article",
+    "container_title": "Empirical Software Engineering",
+    "published": "2024-12-18",
+    "relation": {},
+    "title": "Explainable automated debugging via large language model-driven scientific debugging",
+    "is_referenced_by_count": 54,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

@@ -1,0 +1,127 @@
+{
+  "key": "UIXCRBQX",
+  "local_title": "Safer builders, risky maintainers: a comparative study of breaking changes in human vs agentic PRs",
+  "local_date": "2026-03-29",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W7172021553",
+    "doi": "10.1145/3793302.3793610",
+    "title": "Safer Builders, Risky Maintainers: A Comparative Study of Breaking Changes in Human vs Agentic PRs",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2026-04-13",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1145/3793302.3793610",
+        "is_oa": true,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7172021553",
+      "doi": "https://doi.org/10.1145/3793302.3793610"
+    },
+    "updated_date": "2026-08-01T09:00:35.917206"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "Proceedings of the 23rd International Conference on Mining Software Repositories",
+    "published": "2026-4-13",
+    "relation": {},
+    "title": "Safer Builders, Risky Maintainers: A Comparative Study of Breaking Changes in Human vs Agentic PRs",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W7172021553",
+      "doi": "10.1145/3793302.3793610",
+      "title": "Safer Builders, Risky Maintainers: A Comparative Study of Breaking Changes in Human vs Agentic PRs",
+      "type": "conference-paper",
+      "type_crossref": "",
+      "venue": "",
+      "date": "2026-04-13",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "",
+          "type": "",
+          "landing_page_url": "https://doi.org/10.1145/3793302.3793610",
+          "is_oa": true,
+          "version": "publishedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7172021553",
+        "doi": "https://doi.org/10.1145/3793302.3793610"
+      },
+      "updated_date": "2026-08-01T09:00:35.917206"
+    },
+    {
+      "openalex_id": "W7148178271",
+      "doi": "",
+      "title": "Safer Builders, Risky Maintainers: A Comparative Study of Breaking Changes in Human vs Agentic PRs",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-03-29",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "http://arxiv.org/abs/2603.27524",
+          "is_oa": true,
+          "version": "submittedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7148178271"
+      },
+      "updated_date": "2026-08-26T07:47:46.906454"
+    },
+    {
+      "openalex_id": "W7147581698",
+      "doi": "10.48550/arxiv.2603.27524",
+      "title": "Safer Builders, Risky Maintainers: A Comparative Study of Breaking Changes in Human vs Agentic PRs",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-03-29",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.48550/arxiv.2603.27524",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7147581698",
+        "doi": "https://doi.org/10.48550/arxiv.2603.27524"
+      },
+      "updated_date": "2026-07-28T07:46:37.118299"
+    }
+  ]
+}

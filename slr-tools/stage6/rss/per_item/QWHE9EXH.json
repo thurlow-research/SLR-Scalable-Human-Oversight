@@ -1,0 +1,91 @@
+{
+  "key": "QWHE9EXH",
+  "local_title": "STELP: secure transpilation and execution of LLM-generated programs",
+  "local_date": "2026-01-09",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W7123371636",
+    "doi": "",
+    "title": "STELP: Secure Transpilation and Execution of LLM-Generated Programs",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2026-01-09",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "http://arxiv.org/abs/2601.05467",
+        "is_oa": true,
+        "version": "submittedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7123371636"
+    },
+    "updated_date": "2026-08-26T07:47:46.906454"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W7123371636",
+      "doi": "",
+      "title": "STELP: Secure Transpilation and Execution of LLM-Generated Programs",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-01-09",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "http://arxiv.org/abs/2601.05467",
+          "is_oa": true,
+          "version": "submittedVersion"
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7123371636"
+      },
+      "updated_date": "2026-08-26T07:47:46.906454"
+    },
+    {
+      "openalex_id": "W7123264291",
+      "doi": "10.48550/arxiv.2601.05467",
+      "title": "STELP: Secure Transpilation and Execution of LLM-Generated Programs",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2026-01-09",
+      "year": 2026,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.48550/arxiv.2601.05467",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W7123264291",
+        "doi": "https://doi.org/10.48550/arxiv.2601.05467"
+      },
+      "updated_date": "2026-08-12T21:12:35.861297"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "zotero_key": "6ZW9QNQH",
+  "stated_problem": "Vibe coding -- developing software by iteratively conversing with an LLM -- has exploded in popularity, but developers report accumulating technical debt, security issues and code churn. The authors argue the root cause is that LLMs cannot reconcile accumulating human-imposed constraints: user requirements pile up as natural-language constraints that may conflict through human error, evolving goals or contradictory instructions, and LLMs prioritise user commands over code consistency, so contradictions go unresolved. They name this constraint-reconciliation decay -- as sessions lengthen and dependencies accumulate, success rates fall. Compounding it, vibe coding compresses the development cycle so that projects once requiring teams are done solo, 'removing review-driven guardrails and other implicit constraints'.",
+  "stated_purpose": "To argue that formal methods can mitigate the pitfalls of vibe coding provided the integration is developer-first, and to propose Vibe Reasoning: a side-car system that autoformalises specifications, validates against targets, delivers actionable feedback to the LLM, and allows intuitive developer influence over specifications.",
+  "study_type": "n/a",
+  "method": "n/a",
+  "population_unit": "n/a",
+  "sample_size": "n/a",
+  "ai_tool_studied": "n/a for evaluation purposes. A proof-of-concept side-car was integrated with Claude Code via hooks that run on code changes, but no measured evaluation of that integration is reported.",
+  "key_finding": "Central theme: verification for vibe coding must become a continuously running, developer-first side-car rather than a tool the developer must operate. The authors classify existing formal-methods-plus-LLM work into Type I (verification filters candidate solutions and returns counterexamples until one passes) and Type II (formal methods post-process outputs so they satisfy specifications by construction), and argue both fail for vibe coding because they still require humans to supply and maintain the formal components while verification targets evolve. They propose Type III: a side-car with three parts -- autoformalisation of explicit and implicit developer intent into checkable specifications, continuous verification using the lightest effective technique on critical invariants only rather than full-program verification, and integration of verifier feedback into the LLM loop. Human collaboration is built into each part: users approve, reject or amend natural-language specifications, weigh verification cost against benefit, and can relax a constraint from hard to soft. They characterise four recurring vibe-coding failure modes (constraint inconsistency, partial-propagation bugs, state-machine divergence, duplication debt) and map them onto Sculley et al.'s ML technical-debt patterns. A small TypeScript proof-of-concept implementing four autoformalisation templates was built and described as 'promising', but no evaluation is reported.",
+  "quantitative_anchor_verbatim": "This paper reports NO original quantitative results. The proof-of-concept is described qualitatively -- \"Results were promising; for example, the prototype system can emit the lines in red in Listing 1, flagging and fixing both bugs\" -- with no measurement, benchmark, or comparison. Structural counts only: four autoformalisation templates (Exhaustive Switch, Discriminated Union, Union Alias, satisfies Guard); three system types (Type I, II, III). CITED FROM OTHER WORK: \"a recent repository-level evaluation of 318 benchmark programs shows that the strongest model generates secure and correct code at a rate of only 28% [4]\" (S1). Other cited claims carry no figures: multi-turn coding benchmarks show performance 'steeply declines' versus single-turn [44]; SWE-bench Verified success does not carry over to SWE-bench-Live [24,43]; long-term recall 'is unreliable and degrades under complexity' [17,39].",
+  "anchor_location": "S1 Introduction, p.84 (the 28% cited figure); S2 Challenges in Vibe Coding, pp.84-85; S3.1 Type I and Type II Systems, pp.85-86; S4.1-4.3 side-car components; S5 A Proof-of-Concept Type III, pp.87-88; S6 Conclusion. LMPL '25 workshop, 7 pages, pp.84-90, DOI 10.1145/3759425.3763390.",
+  "limitations_stated_by_authors": "No dedicated limitations or threats section. Constraints are stated inline as open challenges for the proposed design rather than as limits on evidence: LLM-generated specifications 'may not fully align with developer intent', which motivates the human-in-the-loop approval component; new specifications may contradict earlier ones and the number may become unwieldy; and on integration, 'Incremental modifications to the codebase are not guaranteed to be fool-proof. Edits made to satisfy one specification may regress another.' The proof-of-concept is explicitly scoped as partial -- verification currently uses only 'lightweight syntactic checks and compilation success', with more sophisticated code provenance for non-syntactic patterns deferred to future implementations. The paper does not acknowledge that no evaluation of the prototype was performed.",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "prototype_claimed_without_measurement",
+      "quantity": "\"Results were promising\"",
+      "body": "S5: \"We created a small proof-of-concept implementation written in TypeScript... we integrated our proposed side-car with Claude Code... Results were promising; for example, the prototype system can emit the lines in red in Listing 1, flagging and fixing both bugs.\"",
+      "note": "The only evidence offered for the prototype is that it handled a single toy example authored by the authors to demonstrate exactly the bug class the tool targets. No dataset, no baseline, no false-positive rate, no developer study. The Evaluation basis prepopulates as 'None (evaluation stated as future work)', which is correct -- but note the paper does contain a working prototype, so a reader skimming for 'proof-of-concept' may over-read its evidential status.",
+      "severity": "high"
+    },
+    {
+      "type": "cited_figure_not_own_result",
+      "quantity": "\"the strongest model generates secure and correct code at a rate of only 28%\" over 318 benchmark programs",
+      "body": "S1, cited to [4]",
+      "note": "Second-hand and the single most quotable statistic in the paper. NOTE FOR CROSS-CHECK: this 318-program / 28% figure is NOT the same as the Zhao et al. benchmark cited in the TECH646 problem statement (200 feature-request tasks; 61% functionally correct, 10.5% secure). Two different benchmarks with different denominators and different joint criteria are circulating in this corpus; verify which source is being cited before combining them.",
+      "severity": "high"
+    },
+    {
+      "type": "unquantified_supporting_claims",
+      "quantity": "Constraint-reconciliation decay",
+      "body": "S2: multi-turn benchmarks 'steeply decline' [44]; repository-level evaluations 'reveal similar cross-file integration and dependency breaks' [10,22]; SWE-bench Verified success does not carry to SWE-bench-Live [24,43]; long-term recall 'is unreliable and degrades under complexity' [17,39]",
+      "note": "The paper's central mechanism -- that success degrades as sessions lengthen -- is supported entirely by citation without reproducing a single figure. The claim is plausible and well-referenced but this paper contributes no evidence for it. Retrieve the primaries if the decay claim is load-bearing.",
+      "severity": "medium"
+    },
+    {
+      "type": "venue_status",
+      "quantity": "Publication venue and date",
+      "body": "Proceedings of the 1st ACM SIGPLAN International Workshop on Language Models and Programming Languages (LMPL '25), Singapore. Zotero records the date as 'October 9, 2025'; the ACM reference format inside the paper reads 'October 12-18, 2025'.",
+      "note": "A first-edition workshop paper, peer-reviewed but at workshop rather than conference standard, and explicitly a position paper. The Zotero date (October 9) differs from the conference dates printed in the paper (October 12-18); the Zotero value is likely the publication date rather than presentation date. Venue type prepopulates from itemType conferencePaper to 'Peer-reviewed conference'; the Codebook's 'Peer-reviewed workshop' value would be more accurate.",
+      "severity": "low"
+    }
+  ]
+}

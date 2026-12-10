@@ -1,0 +1,75 @@
+{
+  "key": "6DXZGHD9",
+  "local_title": "A generative AI cybersecurity risks mitigation model for code generation: using ANN-ISM hybrid approach",
+  "local_date": "2026",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1038/s41598-025-34350-3",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7123838265",
+    "doi": "10.1038/s41598-025-34350-3",
+    "title": "A generative AI cybersecurity risks mitigation model for code generation: using ANN-ISM hybrid approach",
+    "type": "article",
+    "type_crossref": "",
+    "venue": "Scientific Reports",
+    "date": "2026-01-14",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 4,
+    "locations": [
+      {
+        "source": "Scientific Reports",
+        "type": "journal",
+        "landing_page_url": "https://doi.org/10.1038/s41598-025-34350-3",
+        "is_oa": true,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "PubMed",
+        "type": "repository",
+        "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/41535698",
+        "is_oa": false,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "Europe PMC (PubMed Central)",
+        "type": "repository",
+        "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/12859076",
+        "is_oa": true,
+        "version": "submittedVersion"
+      },
+      {
+        "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
+        "type": "repository",
+        "landing_page_url": "https://doaj.org/article/1a7e171f67244cec86d4435cc5e01446",
+        "is_oa": true,
+        "version": "submittedVersion"
+      },
+      {
+        "source": "PubMed Central",
+        "type": "repository",
+        "landing_page_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12859076/",
+        "is_oa": true,
+        "version": "submittedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7123838265",
+      "doi": "https://doi.org/10.1038/s41598-025-34350-3",
+      "pmid": "https://pubmed.ncbi.nlm.nih.gov/41535698"
+    },
+    "updated_date": "2026-08-29T07:29:34.045763"
+  },
+  "crossref": {
+    "type": "journal-article",
+    "container_title": "Scientific Reports",
+    "published": "2026-1-14",
+    "relation": {},
+    "title": "A generative AI cybersecurity risks mitigation model for code generation: using ANN-ISM hybrid approach",
+    "is_referenced_by_count": 5,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

@@ -1,0 +1,46 @@
+{
+  "key": "UW2R6BBJ",
+  "local_title": "Secure AI-SDLC for critical infrastructure: operationalizing the NIST AI RMF with evidence-driven controls",
+  "local_date": "2025-12-22",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/ICCA66035.2025.11430939",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7138133676",
+    "doi": "10.1109/icca66035.2025.11430939",
+    "title": "Secure AI-SDLC for Critical Infrastructure: Operationalizing the NIST AI RMF with Evidence-Driven Controls",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2025-12-22",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1109/icca66035.2025.11430939",
+        "is_oa": false,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7138133676",
+      "doi": "https://doi.org/10.1109/icca66035.2025.11430939"
+    },
+    "updated_date": "2026-07-29T14:22:42.915294"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "2025 International Conference on Computer and Applications (ICCA)",
+    "published": "2025-12-22",
+    "relation": {},
+    "title": "Secure AI-SDLC for Critical Infrastructure: Operationalizing the NIST AI RMF with Evidence-Driven Controls",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

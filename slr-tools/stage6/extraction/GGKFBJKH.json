@@ -1,0 +1,22 @@
+{
+  "zotero_key": "GGKFBJKH",
+  "stated_problem": "LLM performance has been improved through prompting techniques such as verification, self-consistency and intermediate scratchpads, but these operate on a single model instance and leave factual errors and reasoning failures unresolved.",
+  "stated_purpose": "To present a complementary approach in which multiple language model instances propose and debate their individual responses and reasoning over multiple rounds to converge on a common final answer.",
+  "key_finding": "Central theme: a 'society of minds' multiagent debate procedure improves mathematical and strategic reasoning across a number of tasks and improves factual validity, reducing fallacious answers and hallucinations. The authors note the approach applies directly to existing black-box models using identical procedure and prompts across all tasks investigated. NOTE: recorded from the abstract only; no effect sizes were transcribed because no full text was available.",
+  "study_type": "",
+  "method": "",
+  "population_unit": "",
+  "sample_size": "",
+  "ai_tool_studied": "",
+  "quantitative_anchor_verbatim": "",
+  "anchor_location": "",
+  "limitations_stated_by_authors": "",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Abstract only",
+  "discrepancies": [],
+  "_provenance": {
+    "attachment_key": null,
+    "attachment_choice": "no TXT child attachment",
+    "reason": "Extraction basis set to Abstract only; full-text fields left blank per protocol."
+  }
+}

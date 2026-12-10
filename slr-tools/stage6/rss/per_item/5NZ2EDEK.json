@@ -1,0 +1,38 @@
+{
+  "key": "5NZ2EDEK",
+  "local_title": "Understanding the Limits of Automated Evaluation for Code Review Bots in Practice",
+  "local_date": "2026-04-27",
+  "local_itemType": "preprint",
+  "local_doi": "10.48550/arXiv.2604.24525",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7156796892",
+    "doi": "10.48550/arxiv.2604.24525",
+    "title": "Understanding the Limits of Automated Evaluation for Code Review Bots in Practice",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2026-04-27",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.48550/arxiv.2604.24525",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7156796892",
+      "doi": "https://doi.org/10.48550/arxiv.2604.24525"
+    },
+    "updated_date": "2026-07-28T07:46:37.118299"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": []
+}

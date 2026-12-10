@@ -1,0 +1,46 @@
+{
+  "key": "4FGIVVTG",
+  "local_title": "Evaluating human-AI partnership for LLM-based code migration",
+  "local_date": "2024",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1145/3613905.3650896",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4396833224",
+    "doi": "10.1145/3613905.3650896",
+    "title": "Evaluating Human-AI Partnership for LLM-based Code Migration",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2024-05-11",
+    "year": 2024,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 20,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1145/3613905.3650896",
+        "is_oa": true,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4396833224",
+      "doi": "https://doi.org/10.1145/3613905.3650896"
+    },
+    "updated_date": "2026-08-23T07:36:19.812096"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "Extended Abstracts of the CHI Conference on Human Factors in Computing Systems",
+    "published": "2024-5-11",
+    "relation": {},
+    "title": "Evaluating Human-AI Partnership for LLM-based Code Migration",
+    "is_referenced_by_count": 22,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

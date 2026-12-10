@@ -1,0 +1,18 @@
+{
+  "key": "84D2AMVM",
+  "local_title": "Realizing the promise of AI governance involving humans-in-the-loop",
+  "local_date": "2024",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1007/978-3-031-76827-9_7",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, Lecture notes in computer science, 2024-01-01, DOI 10.1007/978-3-031-76827-9_7. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

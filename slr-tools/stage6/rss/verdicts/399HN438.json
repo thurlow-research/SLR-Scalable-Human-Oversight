@@ -1,0 +1,18 @@
+{
+  "key": "399HN438",
+  "local_title": "Turbocharging pull request reviews: exploring generative AI for\u00a0code review",
+  "local_date": "2025",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1007/978-3-031-91340-2_12",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, Communications in computer and information science, 2025-01-01, DOI 10.1007/978-3-031-91340-2_12. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

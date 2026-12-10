@@ -1,0 +1,20 @@
+{
+  "key": "MFSZPSPU",
+  "local_title": "Towards a human-in-the-loop framework for reliable patch evaluation using an LLM-as-a-judge",
+  "local_date": "2025-11-14",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "preprint_to_published",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex: conference-paper at 'Proceedings of the 1st International Workshop on AI for Software Quality Evaluation - Judgment, Metrics, Benchmarks, and Beyond', DOI 10.1145/3786175.3788348, 2026-04-12. No editorial notices (Scite, checked by DOI). Title similarity to local record: 1.0."
+  ],
+  "recommended_action": "Metadata-only update: DOI=10.1145/3786175.3788348, date=2026-04-12, itemType -> conference-paper; add orig-type:preprint / orig-date:2025-11-14 lineage tags.",
+  "notes": [
+    "Also one of the Post_Accept_Closeout \u00a7B7 'partially tagged' Accept-band papers -- when that adjudication pass reaches this paper, use the PUBLISHED text identified below, not the preprint."
+  ]
+}

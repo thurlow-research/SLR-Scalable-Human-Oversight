@@ -1,0 +1,57 @@
+{
+  "zotero_key": "8MXATG38",
+  "stated_problem": "Large software organizations need to ship features quickly without losing reliability, but even minor changes require coordinated updates across many services, interfaces, databases and pipelines -- a single new product attribute can touch dozens of microservices. Meanwhile operations teams absorb a continuous flow of bugs and incidents, with engineers reportedly spending about a third of their time reading, categorising and routing tickets. The author argues the benefits of generative AI are not automatic at enterprise scale: without guardrails AI output can introduce insecure or incorrect code, and velocity gains must be measured against engineering KPIs to confirm they do not degrade quality or reliability.",
+  "stated_purpose": "To present a metrics-driven, governance-first blueprint for integrating LLM assistants across the enterprise SDLC -- coding, testing, review, CI/CD and operations -- with multi-layered guardrails, and to report its production deployment outcomes at a global e-commerce company using DORA metrics.",
+  "study_type": "Case study",
+  "method": "Single-organisation before/after industrial case study over approximately one year at an anonymised global e-commerce company ('RetailCo'), comparing pre- versus post-adoption periods using adjacent periods and DORA metrics (deployment frequency, lead time, change failure rate, MTTR) plus defect density, test coverage and triage hours. Two representative applications are described: a cross-service rollout of a new product attribute with AI assistance, and an LLM-driven bug triage system performing NLP parsing, classification and severity prediction, ownership mapping via service registry, duplicate detection by embedding similarity, and candidate patch drafting. Governance is multi-layer: usage policy, input/output content filtering, SAST/SCA/license scanning, near-copy detection against OSS corpora, telemetry dashboards tracking suggestion accept/reject and AI-linked build failures, self-hosted models for sensitive repositories and non-learning mode for cloud assistants. Stated controls: outlier releases excluded (e.g. seasonal freezes), normalisation for service growth, and release governance held unchanged to isolate AI effects. Randomised study was not feasible; results were triangulated across independent signals.",
+  "population_unit": "Engineering teams, services and delivery pipelines within one global e-commerce organisation. Unit of analysis = the organisation's aggregate delivery and quality KPIs before versus after adoption.",
+  "sample_size": "One organisation, approximately one year of observation. No team counts, developer counts, repository counts, PR counts or ticket counts are reported anywhere; all outcomes are organisation-level aggregate KPIs.",
+  "ai_tool_studied": "LLM-based assistants embedded across the SDLC; GitHub Copilot is named as an example of the category. Specific models are not named beyond the distinction between self-hosted models for sensitive repositories and cloud assistants in non-learning mode. Integrations named: VS Code/JetBrains plugins, Git webhooks, Jenkins/GitHub Actions, JIRA.",
+  "key_finding": "The author reports that embedding LLM assistants across the full SDLC behind multi-layer governance produced large delivery gains at one enterprise without a reliability cost. Table I reports deployment frequency rising from 1 to 20 per week, feature delivery cycle falling from 14 to 5 days, change failure rate from 8% to 5%, MTTR from 5.2 to 4.2 hours, defect density from 5.6 to 4.5 per KLOC, automated test coverage from 40% to 95%, and manual bug triage from 8.0 to 4.8 hours per day. Secondary measures: task cycle time down roughly 40%, stories per sprint up 10-15%, PRs merged per team per week up 12%, first-round PR approvals from 85% to 92%, dev-to-merge time roughly 20% faster. The design principles are directly relevant to oversight: AI suggestions are advisory and non-blocking by default, all changes are developer-initiated and must be reviewed before commit, AI PR review comments complement rather than gate human review, remediation execution always requires human confirmation, no auto-deploy of AI-drafted patches is permitted, and AI snippets above a size threshold trigger extra scrutiny. The author's lesson is that governance is a prerequisite rather than an afterthought and that architecture, design and deep root-cause analysis should be reserved for humans.",
+  "quantitative_anchor_verbatim": "Table I, Key Metrics Before vs After AI Adoption -- Feature Delivery Cycle (days) 14 -> 5; Deployment Frequency (/week) 1 -> 20; Change Failure Rate (%) 8 -> 5; MTTR (hours) 5.2 -> 4.2; Defect Density (per KLOC) 5.6 -> 4.5; Automated Test Coverage (%) 40 -> 95; Manual Bug Triage (hours/day) 8.0 -> 4.8. \"At a glance: coding/task cycle time approximately 40% reduction; stories per sprint +10-15%; PRs merged per team/week +12%; first-round PR approvals 85% -> 92%; dev-to-merge time approximately 20% faster.\" (S V). \"With service-level autonomy and AI integration, deployment frequency increased from 1 -> 20 per week (approximately 20x). Lead time for changes fell from ~2-3 weeks to < 1 week for most changes, with minor fixes shipping in 1-2 days.\" (S V.A). Evaluation window: \"pre- vs. post-adoption over approximately one year at RetailCo\". CITED FROM OTHER WORK, not measured here: \"55% faster in lab settings\" and \"up to 50% quicker merge times\" [3],[4]; \"typical acceptance rates 25-35%\" (S II.A); engineers spend \"roughly one-third of their time reading, categorizing, and routing issue tickets\" [1].",
+  "anchor_location": "Abstract, p.0607; S I Introduction, p.0607; S II Related Work, p.0608; S III System Design and S III.D Governance and Oversight, pp.0609-0611; S V Evaluation, controls and Limitations statement, p.0611; Table I, p.0611; S VI.A generalisability and S VI.F Lessons Learned, pp.0612-0613. IEEE CCWC 2026, DOI 10.1109/CCWC67433.2026.11393761.",
+  "limitations_stated_by_authors": "A single short paragraph in S V: \"Limitations: Observational bias and parallel process improvements (e.g., refactoring, on-call rotations) may contribute to gains; we mitigate this with multi-metric consistency checks and by reporting both speed and quality outcomes.\" The controls paragraph immediately preceding states: \"We excluded outlier releases with extraordinary events (e.g., seasonal freezes), normalized for service growth where necessary, and kept release governance unchanged to isolate AI effects. While randomized studies were not feasible in production, results were triangulated across independent signals and align with external findings.\" S VI.A addresses generalisability, arguing the integration pattern, governance model and metrics framework are the portable elements and that finance, healthcare and telecom could adapt them with domain-specific constraints. No threats-to-validity section; no discussion of the single-organisation design, the absence of any denominators, or the confounding noted below.",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "headline_confounded_with_org_change",
+      "quantity": "20x deployment frequency increase",
+      "abstract": "\"We deployed this blueprint at a global e-commerce company ('RetailCo') and achieved a 20x increase in deployment frequency without any loss of reliability.\"",
+      "body": "S V.A: \"With service-level autonomy and AI integration, deployment frequency increased from 1 -> 20 per week (approximately 20x).\"",
+      "note": "The body attributes the 20x jointly to SERVICE-LEVEL AUTONOMY -- an organisational/architectural change -- and AI integration. The abstract attributes it to the AI blueprint alone. Moving from a coordinated release model to service-level autonomy would by itself be expected to raise deployment frequency substantially, independent of any AI. The paper offers no decomposition between the two causes. This also qualifies the existing dissertation-input note, which credits the 20x to the governance template.",
+      "zotero_notes": [
+        "dissertation-input (high/practice, batch sweep 2026-08-16)"
+      ],
+      "severity": "high"
+    },
+    {
+      "type": "uncontrolled_before_after",
+      "quantity": "All Table I improvements",
+      "body": "S V Limitations: \"Observational bias and parallel process improvements (e.g., refactoring, on-call rotations) may contribute to gains\"; \"randomized studies were not feasible in production\".",
+      "note": "Single organisation, no control group, no counterfactual, one-year before/after window in a period of rapid industry-wide tooling change. The author acknowledges parallel process improvements may contribute. Every figure in Table I is a co-occurrence, not an attributed effect. Note in particular test coverage rising 40% -> 95%, which is a deliberate engineering programme rather than a passive outcome of AI adoption, and which would independently depress defect density and change failure rate.",
+      "severity": "high"
+    },
+    {
+      "type": "no_denominators_anywhere",
+      "quantity": "Every reported metric",
+      "body": "No team count, developer count, service count, PR count, ticket count, or number of repositories appears in the paper.",
+      "note": "Deployment frequency of '1 per week' before and '20 per week' after is reported without stating whether this is per service, per team or organisation-wide -- and 1 deployment per week organisation-wide would be extraordinarily low for a company of eBay's scale, suggesting a per-service reading that is never made explicit. Without denominators none of the deltas can be interpreted or compared.",
+      "severity": "high"
+    },
+    {
+      "type": "thin_anonymisation",
+      "quantity": "Study site identity",
+      "body": "The site is anonymised as 'RetailCo, a global e-commerce company'; the sole author's affiliation is stated on the title page as eBay Inc., San Jose, CA.",
+      "note": "The anonymisation is nominal -- a single-author industrial case study by an eBay engineer describing 'a global e-commerce company' identifies the site by implication. Recorded because it bears on independence: this is an employee reporting favourable outcomes for his own organisation's programme, with no declared funding or competing-interest statement.",
+      "severity": "medium"
+    },
+    {
+      "type": "cited_figures_not_own_results",
+      "quantity": "55% faster task completion; up to 50% faster merges; 25-35% acceptance rates; one-third of engineer time on triage",
+      "body": "S I and S II.A, cited to [1],[3],[4]",
+      "note": "All second-hand. The paper explicitly aligns its own ~40% task-time reduction with the external ~55% figure, which invites conflation. The 25-35% suggestion acceptance rate is a useful practitioner anchor but belongs to the cited source, not to this deployment -- the paper tracked accept/reject telemetry but never reports its own acceptance rate.",
+      "severity": "medium"
+    }
+  ]
+}

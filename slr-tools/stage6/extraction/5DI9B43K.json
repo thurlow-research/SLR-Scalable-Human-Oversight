@@ -1,0 +1,53 @@
+{
+  "zotero_key": "5DI9B43K",
+  "stated_problem": "LLM-based agents can tackle a wide variety of code reasoning questions but their answers are not always correct, which blocks use where high precision matters: helping an engineer understand an unfamiliar codebase, supporting code review, and confirming that automatically generated code meets a requirement. Because the answers cannot be trusted, they must be manually verified, and that manual confirmation costs human effort and slows developers, which cancels the assistance benefit the agent was supposed to provide.",
+  "stated_purpose": "To describe a method that automatically validates a code reasoning agent's answers by verifying its reasoning steps -- extracting a formal representation of the agent's response and checking it with formal verification and program analysis tools -- and to demonstrate it on uninitialized-variable and program-equivalence questions.",
+  "study_type": "Experimental",
+  "method": "System construction plus benchmark evaluation. A ReACT-style agent loop gives an LLM cat and code_search tools to iteratively gather context, with the agent's textual responses extracted deterministically from the agent log. The verification layer converts the agent's explanation into AgentClaims (formal predicates) and checks them against a VerificationCondition using deterministic formal tooling, with static analysis implemented via Datalog. Evaluated on two task families: uninitialized-variable errors flagged by memory sanitizers, and program-equivalence queries. Errors in agent reasoning were first characterised by manual evaluation into three categories -- incorrect assumptions about code semantics, failure to consider all aspects of the problem, and unwarranted assumptions about library behaviour.",
+  "population_unit": "Code reasoning questions over real C++ code. Unit of analysis = the individual code reasoning query and the agent's reasoning trace for it.",
+  "sample_size": "40 queries total: 20 uninitialized-variable errors detected by memory sanitizers, and 20 program-equivalence queries taken primarily from CRQBench and Fbounds-Safety. Agent behaviour was also observed against CRQBench, described as a benchmark of 100+ code-reasoning questions derived from contextualized code review comments.",
+  "ai_tool_studied": "Gemini 1.5 Pro and Gemini 2.0 Flash (named in S2.1 as the models producing the illustrated incorrect reasoning). The agent framework is the authors' own ReACT-style loop.",
+  "key_finding": "The authors demonstrate that formal verification can act as a post-hoc check on an LLM agent's code reasoning, catching cases where the explanation is wrong even when it reads plausibly. On 20 uninitialized-variable queries the verification step validated the agent's reasoning on 13. On 20 program-equivalence queries the agent made 8 incorrect judgments, of which verification caught 6, and separately validated the agent's response in 9 of 20 cases, leaving five cases the authors say need better analysis and prompting. Their characterisation of how the agent fails is arguably more useful than the rates: agents make incorrect assumptions about code semantics (asserting a loop guard dominates an access when it does not), fail to enumerate all conditions needed to justify an answer (missing null-pointer and negative-index cases), and invent library behaviour -- in one case concluding two snippets equivalent by reasoning from 'common C++ programming patterns' rather than the actual definitions of has_value() and IsEmpty(). The authors stress the approach does not circumvent the undecidability of program equivalence and still produces false positives and false negatives.",
+  "quantitative_anchor_verbatim": "\"We applied this approach to a benchmark set of 20 uninitialized variable errors detected by sanitizers and 20 program equivalence queries. For the uninitialized variable errors, the formal verification step was able to validate the agent's reasoning on 13/20 examples, and for the program equivalence queries, the formal verification step successfully caught 6/8 incorrect judgments made by the agent.\" (Abstract; repeated verbatim in S1). Fuller statement in S8 Conclusion: \"For the benchmark of 20 uninitialized variables, the formal verification step was able to validate the agent's reasoning on 13/20 examples. For a set of 20 program equivalence queries, taken primarily from CRQBench and Fbounds-Safety, we found that our approach successfully caught 6/8 incorrect agent judgments and validated the agent's response in 9/20 cases. For the remaining five cases, the analysis and model prompting can be improved, leading to better results.\" CRQBench described as \"a benchmark of 100+ code-reasoning questions\" (S1.2).",
+  "anchor_location": "Abstract, p.1; S1 Introduction, p.2; S6 Threats to Validity and Discussion, p.25; S8 Conclusion, pp.25-26. arXiv:2509.26546v2.",
+  "limitations_stated_by_authors": "S6 Threats to Validity and Discussion. The approach inherits the limitations of static analysis via Datalog and 'cannot circumvent the undecidability of program equivalence, just because we are using LLMs'. The system is explicitly a post-facto check on what the LLM says, and 'currently, the system does it well in some cases and not in others'. It 'still suffers from false positives and false negatives, and more work is required to minimize these'. The authors identify needed improvements in predicate design, in the prompts used to generate predicates, and in the ability to select more powerful verifiers when reasoning exceeds the power of Datalog. S4 notes that some predicates do not capture code semantics and therefore do not verify one of the stated equations, deferred to future work; S5 defers style-related equivalence to future work. Future possibilities named: asking the LLM to revise its explanation on verification failure, and fine-tuning the LLM to produce more verifiable explanations.",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "denominator_shift",
+      "quantity": "6/8 program-equivalence result",
+      "abstract": "\"for the program equivalence queries, the formal verification step successfully caught 6/8 incorrect judgments made by the agent\"",
+      "body": "S8: \"successfully caught 6/8 incorrect agent judgments and validated the agent's response in 9/20 cases. For the remaining five cases, the analysis and model prompting can be improved.\"",
+      "note": "The 8 is the number of queries the agent got WRONG, not the benchmark size. Read from the abstract alone, 6/8 looks like a 75% success rate over the program-equivalence benchmark; it is actually 6 of the 8 errors within a 20-query set. The complete picture only appears in the conclusion: 20 queries = 8 incorrect (6 caught, 2 missed) + 12 correct (9 validated, 3 not), which is the only reading under which 'the remaining five cases' (2 missed errors + 3 unvalidated correct answers) reconciles to 20. Cite the full breakdown, not 6/8.",
+      "severity": "high"
+    },
+    {
+      "type": "partial_success_rate",
+      "quantity": "13/20 uninitialized-variable validation",
+      "body": "Abstract and S8 both report 13/20 validated",
+      "note": "The complement is not discussed: 7 of 20 were not validated, and the paper does not break those down into verification failures versus genuine agent errors versus tool limitations. The headline reads as a capability result but the failure mode composition is unreported.",
+      "severity": "medium"
+    },
+    {
+      "type": "very_small_benchmark",
+      "quantity": "40 queries total",
+      "body": "20 uninitialized-variable errors + 20 program-equivalence queries",
+      "note": "Both benchmarks are 20 items. With n=20, a single case shifts a rate by 5 points, and the program-equivalence error subset is n=8. The paper reports no confidence intervals and makes no statistical claims -- appropriately -- but the figures should not be treated as stable performance estimates.",
+      "severity": "medium"
+    },
+    {
+      "type": "vendor_affiliation_note",
+      "quantity": "Author affiliations and model under test",
+      "body": "Authors are at Google DeepMind, Google (x2), Meta Platforms, and UT Austin (intern at Google). The models whose reasoning errors are illustrated are Gemini 1.5 Pro and Gemini 2.0 Flash.",
+      "note": "Recorded as a factual scope observation, not a declared conflict -- the paper declares no funding or competing interests, so the COI field is left blank per protocol. Noted because the work evaluates Google's own models on Google's internal codebase examples, which bears on independence and on whether the error taxonomy generalises beyond Gemini.",
+      "severity": "low"
+    },
+    {
+      "type": "prepopulated_field_empty",
+      "quantity": "Contribution type and Evaluation basis",
+      "note": "Both prepopulate blank -- this item's cal:human facets do not include design-only, lit-review, a method-* facet, or any evaluated-* facet, so neither derivation fires. On reading, the paper is Empirical (a built system evaluated on a benchmark) with Evaluation basis Benchmark. Flagged as a tag-coverage gap rather than an extraction miss; the values are not written since the derivation is authoritative per protocol.",
+      "severity": "medium"
+    }
+  ]
+}

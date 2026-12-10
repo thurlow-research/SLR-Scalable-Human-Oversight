@@ -1,0 +1,53 @@
+{
+  "key": "6ZW9QNQH",
+  "local_title": "Position: vibe coding needs vibe reasoning: improving vibe coding with formal verification",
+  "local_date": "October 9, 2025",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1145/3759425.3763390",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4415002704",
+    "doi": "10.1145/3759425.3763390",
+    "title": "Position: Vibe Coding Needs Vibe Reasoning: Improving Vibe Coding with Formal Verification",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2025-10-09",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 5,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1145/3759425.3763390",
+        "is_oa": true,
+        "version": "publishedVersion"
+      },
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "http://arxiv.org/abs/2511.00202",
+        "is_oa": true,
+        "version": "submittedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4415002704",
+      "doi": "https://doi.org/10.1145/3759425.3763390"
+    },
+    "updated_date": "2026-08-26T07:47:46.906454"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "Proceedings of the 1st ACM SIGPLAN International Workshop on Language Models and Programming Languages",
+    "published": "2025-10-9",
+    "relation": {},
+    "title": "Position: Vibe Coding Needs Vibe Reasoning: Improving Vibe Coding with Formal Verification",
+    "is_referenced_by_count": 6,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

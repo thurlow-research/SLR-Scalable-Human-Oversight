@@ -1,0 +1,64 @@
+{
+  "zotero_key": "5VTAJISY",
+  "stated_problem": "LLM-based multi-agent frameworks for software development are evaluated on historical benchmark datasets of open-source projects, rarely incorporate human feedback at each stage of the automated process, and have not been deployed in practice. This leaves open whether their effectiveness generalises beyond open-source contexts to enterprise development. At Atlassian specifically, over 12,000 engineers submitted over 950,000 pull requests in 2024, with manual processes producing backlog and context-switching pressures.",
+  "stated_purpose": "To introduce, deploy and evaluate HULA, a human-in-the-loop LLM-based agent framework that lets software engineers refine and guide LLMs when generating coding plans and source code, and to report on its effectiveness offline, its acceptance online in real deployment, and practitioners' perceptions of its benefits and challenges.",
+  "study_type": "Mixed methods",
+  "method": "Design, implementation and internal production deployment into Atlassian JIRA, followed by a three-stage evaluation. Stage 1 (offline, no human feedback): benchmark evaluation on SWE-bench and an internal dataset of 369 JIRA issues, measuring AI Planner Agent file-localisation recall and AI Coding Agent code similarity against human-written ground truth, with similarity scored by LLM-as-a-Judge. Stage 2 (online, with human feedback): observational tracking of real usage across 663 JIRA issues through a plan-generate / plan-approve / code-generate / raise-PR / merge funnel. Stage 3 (survey): questionnaire to practitioners who had completed the HULA workflow at least once. Architecture uses a Decentralized Planning Decentralized Execution paradigm with three agents (AI Planner, AI Coding, Human) sharing memory but not communicating directly. LLM-as-a-Judge similarity scoring was validated against human scores on 203 randomly selected JIRA issues, yielding a correlation coefficient of 0.7.",
+  "population_unit": "Atlassian software engineers and the JIRA issues they resolve using HULA in internal production. Units of analysis: the JIRA issue (offline and online stages) and the individual practitioner (survey stage).",
+  "sample_size": "Offline: SWE-bench plus 369 internal JIRA issues. Online: 663 real-world JIRA issues. Survey: 146 practitioners invited, 109 responded, 75% response rate; 95% software engineers; experience 28% over 10 years, 43% 4-9 years, 24% 1-3 years, 5% under one year; 93% familiar with AI coding assistants. Construct validation: 203 JIRA issues human-scored for code similarity.",
+  "ai_tool_studied": "HULA (Human-in-the-loop LLM-based Agents), the authors' own framework deployed in Atlassian JIRA. The underlying LLM is not named in the read text; the framework is described as architecture-agnostic.",
+  "key_finding": "HULA was deployed in real enterprise production and practitioners perceived it as reducing development time and effort, particularly for initiating a coding plan and writing code for straightforward tasks, but the end-to-end conversion is low and code quality remains a stated concern. Offline performance dropped sharply from open-source to enterprise context: planner recall fell from 86% on SWE-bench to 30% on the Atlassian internal dataset, and coding similarity from 45% to 30%, which the authors attribute to internal JIRA issues being shorter than open-source ones. Online, of 663 issues, plans were generated for 527, of which 433 (82%) were approved by practitioners; pull requests were raised for 95 of 376 code-generated issues (25%), of which 56 merged (59%). Survey perceptions were mixed rather than favourable: only 41% agreed the generated plan aligned accurately with the issue description, while 61% agreed the generated code was easy to read and modify. Respondents raised incomplete code changes and the high effort required to write sufficiently detailed issue descriptions.",
+  "quantitative_anchor_verbatim": "RQ1 (offline): \"For SWE-bench, AI Planner Agent can correctly identify files that need to be changed, achieving an average recall of 86% per issue, while AI Coding Agent can correctly generate code that is similar to the human-written code (i.e., ground-truth) with an average similarity score of 45%. On the other hand, when applying Agents to the Atlassian internal dataset, AI Planner Agent achieves an average recall of 30% per issue, while AI Coding Agent achieves an average similarity score of 30%.\" RQ2 (online): \"plans are successfully generated for 527 out of the 663 real-world JIRA issues. Of these, practitioners approved the generated plans for 433 out of 527 plan-generated issues, achieving a plan approval rate of 82%. During the coding stage, pull requests (PRs) were created for 95 out of 376 code-generated issues, achieving a raised PR rate of 25%. Of these, 56 PRs were successfully merged, leading to a merged PR rate of 59%.\" RQ3 (survey): \"41% of participants agreed that the generated plan by HULA aligned accurately with the issue description\"; \"61% of the participants agreed that the generated code was easy to read and modify\". Survey: \"we invited 146 practitioners... we received responses from 109 participants, achieving a response rate of 75%\" (S V). Construct validation: \"we randomly selected 203 Jira issues... We observed a high correlation coefficient of 0.7\" (S VIII). Context: \"In 2024, Atlassian had over 12,000 engineers submitting over 950,000 pull requests\" (S II); Atlassian products \"serve over 300,000 customers globally\" (S II). Survey free-text: incomplete code changes (17 responses); \"14 participants noted that high efforts are required\".",
+  "anchor_location": "Abstract and S I Introduction RQ1-RQ3 summaries, pp.342-343; S II Software Development Workflow at Atlassian, p.343; S V evaluation design and survey demographics (~p.348); S VI Results; S VIII Threats to Validity, p.351. ICSE-SEIP 2025, pp.342-351, DOI 10.1109/ICSE-SEIP66354.2025.00036.",
+  "limitations_stated_by_authors": "S VIII Threats to Validity. Construct validity: code similarity is complex and nuanced across semantic, syntactic and functional dimensions; the authors used LLM-as-a-Judge with prompts designed to capture multiple similarity concepts and validated it against human scores on 203 randomly selected JIRA issues, reporting a correlation coefficient of 0.7 as evidence of alignment. External validity: although the framework is described as generally applicable to other coding platforms and LLMs, the findings are limited to the Atlassian JIRA context used internally by Atlassian engineers and 'may not be generalized to other contexts'. Internal validity: the section begins by noting the framework is architecture-agnostic but the discussion is cut off mid-sentence in the extracted text, so this threat could not be fully transcribed -- verify against the PDF if it matters. The paper carries a formal disclaimer (S XI) that its conclusions are the authors' alone and are not an assessment of Atlassian product quality.",
+  "conflict_of_interest_funding": "Declared. Seven of the ten authors are affiliated with Atlassian, the company whose product the framework is deployed into and whose engineers were surveyed; the remaining three are at Monash University and the University of Melbourne. S X Acknowledgments states the work 'was carried out through a collaboration between Atlassian, Monash University, and the University of Melbourne' and thanks 'Atlassian's ADO AI team'. S XI Disclaimer states: 'The perspectives and conclusions presented in this paper are solely the authors' and should not be interpreted as representing the official policies or endorsements of Atlassian or any of its subsidiaries and affiliates. Additionally, the outcomes of this paper are independent of, and should not be construed as an assessment of, the quality of products offered by Atlassian.'",
+  "extraction_basis": "Full text",
+  "discrepancies": [
+    {
+      "type": "denominator_cascade",
+      "quantity": "Online success rates: 82% plan approval, 25% raised PR, 59% merged PR",
+      "body": "S I RQ2: 663 issues -> 527 plans generated -> 433 approved (82% of 527) -> PRs raised for 95 of 376 code-generated issues (25%) -> 56 merged (59% of 95).",
+      "note": "Each headline rate has a different and shrinking denominator. End to end, 56 of the original 663 issues reached a merged PR -- 8.4%. None of the three quoted rates conveys this. Note also that 433 plans were approved but only 376 issues reached code generation, so 57 approved plans dropped out unexplained, and the 25% PR rate is computed against 376 rather than against 433 or 663. Cite 8.4% end-to-end, or cite each rate with its own denominator stated.",
+      "severity": "high"
+    },
+    {
+      "type": "workflow_approval_vs_perceived_accuracy",
+      "quantity": "82% plan approval rate (RQ2) versus 41% agreeing plans aligned accurately (RQ3)",
+      "body": "RQ2: \"practitioners approved the generated plans for 433 out of 527 plan-generated issues, achieving a plan approval rate of 82%\". RQ3: \"41% of participants agreed that the generated plan by HULA aligned accurately with the issue description\".",
+      "note": "Practitioners approved 82% of plans in the workflow but, surveyed, fewer than half agreed the plans accurately matched the issue. Approval-in-workflow and judged-accuracy diverge by roughly 40 points in the same deployment. Directly relevant to whether an in-workflow approval click evidences meaningful review. The paper reports both without reconciling them.",
+      "severity": "high"
+    },
+    {
+      "type": "benchmark_to_enterprise_collapse",
+      "quantity": "Planner recall 86% (SWE-bench) vs 30% (Atlassian internal); coding similarity 45% vs 30%",
+      "body": "S I RQ1",
+      "note": "Performance falls by nearly two-thirds on planner recall when moving from the public benchmark to real enterprise issues. This is arguably the paper's most transferable finding and it cuts against benchmark-based claims generally, but the abstract does not mention it. The authors attribute the drop to shorter internal issue descriptions rather than testing alternative explanations.",
+      "severity": "high"
+    },
+    {
+      "type": "self_reported_not_experimental",
+      "quantity": "\"Atlassian software engineers perceive that HULA can minimize the overall development time and effort\"",
+      "body": "Abstract; RQ3 is a satisfaction survey with no control condition, no time measurement, and no baseline comparison.",
+      "note": "The time-and-effort claim is perception, not measurement -- no development time was recorded with or without HULA. Confirms the existing dissertation-input note ('engineers report reduced dev time, but evidence is self-reported, not experimentally validated'). The Zotero tag-review note further records that the survey was rejected as survey-input because the instrument exists to validate the authors' own tool, with Likert items written under a heading the authors chose ('The performance of HULA').",
+      "zotero_notes": [
+        "dissertation-input (medium/practice, batch sweep 2026-08-16)",
+        "Tag review - Set B, 2026-08-29"
+      ],
+      "severity": "high"
+    },
+    {
+      "type": "vendor_evaluates_own_system",
+      "quantity": "All online and survey results",
+      "body": "Seven of ten authors are Atlassian employees; the deployment, the issue population and the survey respondents are all internal to Atlassian.",
+      "note": "The paper declares the collaboration and includes a disclaimer, so this is disclosed rather than hidden. Recorded because the survey population are colleagues of the authors evaluating an internal tool their employer built, with a 75% response rate among users who had already completed the workflow at least once -- a sample that excludes anyone who abandoned HULA before completing it.",
+      "severity": "medium"
+    },
+    {
+      "type": "self_validated_instrument",
+      "quantity": "LLM-as-a-Judge code similarity scores (45% / 30%)",
+      "body": "S VIII: validated against human scores on 203 JIRA issues, \"a high correlation coefficient of 0.7\"",
+      "note": "The similarity metric is itself LLM-produced. The 0.7 correlation is offered as validation, but the correlation type is not stated (Pearson/Spearman), nor is the number of human raters, their agreement with each other, or whether they were blind to the LLM score. A 0.7 correlation also leaves roughly half the variance unexplained.",
+      "severity": "medium"
+    }
+  ]
+}

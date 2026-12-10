@@ -1,0 +1,80 @@
+{
+  "key": "6NTZ85CW",
+  "local_title": "Multi-agent penetration testing AI for the web",
+  "local_date": "2025-08-28",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "match_method": "title_search",
+  "openalex": {
+    "openalex_id": "W4414450063",
+    "doi": "10.48550/arxiv.2508.20816",
+    "title": "Multi-Agent Penetration Testing AI for the Web",
+    "type": "preprint",
+    "type_crossref": "",
+    "venue": "arXiv (Cornell University)",
+    "date": "2025-08-28",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "http://arxiv.org/abs/2508.20816",
+        "is_oa": true,
+        "version": "submittedVersion"
+      },
+      {
+        "source": "arXiv (Cornell University)",
+        "type": "repository",
+        "landing_page_url": "https://doi.org/10.48550/arxiv.2508.20816",
+        "is_oa": true,
+        "version": ""
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4414450063",
+      "doi": "https://doi.org/10.48550/arxiv.2508.20816"
+    },
+    "updated_date": "2026-08-26T07:47:46.906454"
+  },
+  "crossref": null,
+  "title_similarity": 1.0,
+  "candidates": [
+    {
+      "openalex_id": "W4414450063",
+      "doi": "10.48550/arxiv.2508.20816",
+      "title": "Multi-Agent Penetration Testing AI for the Web",
+      "type": "preprint",
+      "type_crossref": "",
+      "venue": "arXiv (Cornell University)",
+      "date": "2025-08-28",
+      "year": 2025,
+      "is_retracted": false,
+      "is_paratext": false,
+      "cited_by_count": 0,
+      "locations": [
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "http://arxiv.org/abs/2508.20816",
+          "is_oa": true,
+          "version": "submittedVersion"
+        },
+        {
+          "source": "arXiv (Cornell University)",
+          "type": "repository",
+          "landing_page_url": "https://doi.org/10.48550/arxiv.2508.20816",
+          "is_oa": true,
+          "version": ""
+        }
+      ],
+      "ids": {
+        "openalex": "https://openalex.org/W4414450063",
+        "doi": "https://doi.org/10.48550/arxiv.2508.20816"
+      },
+      "updated_date": "2026-08-26T07:47:46.906454"
+    }
+  ]
+}

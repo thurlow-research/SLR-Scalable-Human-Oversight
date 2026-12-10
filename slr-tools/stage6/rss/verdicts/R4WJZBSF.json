@@ -1,0 +1,18 @@
+{
+  "key": "R4WJZBSF",
+  "local_title": "A framework for quantifying ethical and regulatory risks in big data analytics and AI-assisted banking software development",
+  "local_date": "2025-08-22",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/ASIANCON66527.2025.11280739",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2025-08-22, DOI 10.1109/asiancon66527.2025.11280739. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

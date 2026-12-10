@@ -1,0 +1,20 @@
+{
+  "key": "A6ZE2A26",
+  "local_title": "Vibe coding on trial: operating characteristics of unanimous LLM juries",
+  "local_date": "2026-02-12",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "preprint_to_published",
+  "title_changed": false,
+  "evidence": [
+    "Scite (title search): matching record at DOI 10.1109/icsc67292.2026.00039, no editorial notices. Not yet indexed in OpenAlex under this DOI at sweep time."
+  ],
+  "recommended_action": "Metadata-only update: set DOI=10.1109/icsc67292.2026.00039 and itemType to the published form; add orig-type:preprint / orig-date:2026-02-12 lineage tags.",
+  "notes": [
+    "Also one of the Post_Accept_Closeout \u00a7B7 'partially tagged' Accept-band papers -- when that adjudication pass reaches this paper, use the PUBLISHED text identified below, not the preprint."
+  ]
+}

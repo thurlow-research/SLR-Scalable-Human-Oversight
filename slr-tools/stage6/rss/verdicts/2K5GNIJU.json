@@ -1,0 +1,18 @@
+{
+  "key": "2K5GNIJU",
+  "local_title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+  "local_date": "2024-12",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1038/s41562-024-02024-1",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): review, Nature Human Behaviour, 2024-10-28, DOI 10.1038/s41562-024-02024-1. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

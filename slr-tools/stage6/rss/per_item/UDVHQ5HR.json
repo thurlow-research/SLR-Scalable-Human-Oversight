@@ -1,0 +1,54 @@
+{
+  "key": "UDVHQ5HR",
+  "local_title": "Are LLMs reliable code reviewers? systematic overcorrection in requirement conformance judgement",
+  "local_date": "2026-06-26",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1007/s10515-026-00638-5",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7165897944",
+    "doi": "10.1007/s10515-026-00638-5",
+    "title": "Are LLMs reliable code reviewers? systematic overcorrection in requirement conformance judgement",
+    "type": "article",
+    "type_crossref": "",
+    "venue": "Automated Software Engineering",
+    "date": "2026-06-26",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 1,
+    "locations": [
+      {
+        "source": "Automated Software Engineering",
+        "type": "journal",
+        "landing_page_url": "https://doi.org/10.1007/s10515-026-00638-5",
+        "is_oa": true,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7165897944",
+      "doi": "https://doi.org/10.1007/s10515-026-00638-5"
+    },
+    "updated_date": "2026-08-31T07:19:18.363097"
+  },
+  "crossref": {
+    "type": "journal-article",
+    "container_title": "Automated Software Engineering",
+    "published": "2026-6-26",
+    "relation": {
+      "has-preprint": [
+        {
+          "id-type": "doi",
+          "id": "10.21203/rs.3.rs-8993044/v1",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "title": "Are LLMs reliable code reviewers? systematic overcorrection in requirement conformance judgement",
+    "is_referenced_by_count": 1,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

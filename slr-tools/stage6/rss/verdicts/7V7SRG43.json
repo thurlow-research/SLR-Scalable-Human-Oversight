@@ -1,0 +1,18 @@
+{
+  "key": "7V7SRG43",
+  "local_title": "CodeAgent: autonomous communicative agents for code review",
+  "local_date": "2024-02-03",
+  "local_itemType": "preprint",
+  "local_doi": "",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "preprint_to_published",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex: conference-paper at 'Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing', DOI 10.18653/v1/2024.emnlp-main.632, 2024-01-01. No editorial notices (Scite, checked by DOI). Title similarity to local record: 1.0."
+  ],
+  "recommended_action": "Metadata-only update: DOI=10.18653/v1/2024.emnlp-main.632, date=2024-01-01, itemType -> conference-paper; add orig-type:preprint / orig-date:2024-02-03 lineage tags.",
+  "notes": []
+}

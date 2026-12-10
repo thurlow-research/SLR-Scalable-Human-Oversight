@@ -1,0 +1,46 @@
+{
+  "key": "P837LJWE",
+  "local_title": "Modernization of enterprise payment infrastructure: a case study on LLM-assisted migration of legacy distributed systems",
+  "local_date": "2026",
+  "local_itemType": "journalArticle",
+  "local_doi": "10.1016/j.array.2026.100806",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W7152009140",
+    "doi": "10.1016/j.array.2026.100806",
+    "title": "Modernization of enterprise payment infrastructure: A case study on LLM-assisted migration of legacy distributed systems",
+    "type": "article",
+    "type_crossref": "",
+    "venue": "Array",
+    "date": "2026-04-08",
+    "year": 2026,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 0,
+    "locations": [
+      {
+        "source": "Array",
+        "type": "journal",
+        "landing_page_url": "https://doi.org/10.1016/j.array.2026.100806",
+        "is_oa": true,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W7152009140",
+      "doi": "https://doi.org/10.1016/j.array.2026.100806"
+    },
+    "updated_date": "2026-08-21T09:56:20.448147"
+  },
+  "crossref": {
+    "type": "journal-article",
+    "container_title": "Array",
+    "published": "2026-7",
+    "relation": {},
+    "title": "Modernization of enterprise payment infrastructure: A case study on LLM-assisted migration of legacy distributed systems",
+    "is_referenced_by_count": 0,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

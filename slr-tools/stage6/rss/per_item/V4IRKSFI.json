@@ -1,0 +1,46 @@
+{
+  "key": "V4IRKSFI",
+  "local_title": "BitsAI-CR: automated code review via LLM in practice",
+  "local_date": "2025",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1145/3696630.3728552",
+  "match_method": "doi",
+  "openalex": {
+    "openalex_id": "W4412703940",
+    "doi": "10.1145/3696630.3728552",
+    "title": "BitsAI-CR: Automated Code Review via LLM in Practice",
+    "type": "conference-paper",
+    "type_crossref": "",
+    "venue": "",
+    "date": "2025-06-23",
+    "year": 2025,
+    "is_retracted": false,
+    "is_paratext": false,
+    "cited_by_count": 10,
+    "locations": [
+      {
+        "source": "",
+        "type": "",
+        "landing_page_url": "https://doi.org/10.1145/3696630.3728552",
+        "is_oa": true,
+        "version": "publishedVersion"
+      }
+    ],
+    "ids": {
+      "openalex": "https://openalex.org/W4412703940",
+      "doi": "https://doi.org/10.1145/3696630.3728552"
+    },
+    "updated_date": "2026-08-26T07:47:46.906454"
+  },
+  "crossref": {
+    "type": "proceedings-article",
+    "container_title": "Proceedings of the 33rd ACM International Conference on the Foundations of Software Engineering",
+    "published": "2025-6-23",
+    "relation": {},
+    "title": "BitsAI-CR: Automated Code Review via LLM in Practice",
+    "is_referenced_by_count": 12,
+    "update_to": []
+  },
+  "title_similarity": 1.0,
+  "candidates": []
+}

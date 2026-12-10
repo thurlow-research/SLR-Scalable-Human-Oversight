@@ -1,0 +1,22 @@
+{
+  "zotero_key": "H2BEFSP9",
+  "stated_problem": "LLM-based multi-agent work has focused on simple dialogue tasks; complex tasks are rarely studied because LLM hallucination becomes cascading when multiple agents are naively chained, causing failure on complex problems.",
+  "stated_purpose": "To introduce MetaGPT, a framework encoding Standardised Operating Procedures into prompts as a meta-programming approach to structure LLM-based multi-agent collaboration.",
+  "key_finding": "Central theme: encoding human workflow conventions (SOPs) into agent prompts and mandating modular outputs lets agents validate each other's outputs and limits compounded error, using an assembly-line paradigm to assign roles. The authors report that on collaborative software engineering benchmarks MetaGPT produces more coherent and correct solutions than existing chat-based multi-agent systems. NOTE: recorded from the abstract only; benchmark results were not transcribed because no full text was available.",
+  "study_type": "",
+  "method": "",
+  "population_unit": "",
+  "sample_size": "",
+  "ai_tool_studied": "",
+  "quantitative_anchor_verbatim": "",
+  "anchor_location": "",
+  "limitations_stated_by_authors": "",
+  "conflict_of_interest_funding": "",
+  "extraction_basis": "Abstract only",
+  "discrepancies": [],
+  "_provenance": {
+    "attachment_key": null,
+    "attachment_choice": "no TXT child attachment",
+    "reason": "Extraction basis set to Abstract only; full-text fields left blank per protocol."
+  }
+}

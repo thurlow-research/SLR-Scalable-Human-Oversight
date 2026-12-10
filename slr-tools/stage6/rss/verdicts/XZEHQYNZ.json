@@ -1,0 +1,18 @@
+{
+  "key": "XZEHQYNZ",
+  "local_title": "Architecting trust: designing human oversight and accountability for AI-driven software engineering under the EU AI act",
+  "local_date": "2025-10-27",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.1109/CONISOFT66928.2025.00048",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2025-10-27, DOI 10.1109/conisoft66928.2025.00048. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

@@ -1,0 +1,18 @@
+{
+  "key": "NZJST99D",
+  "local_title": "Where Do AI Coding Agents Fail? An Empirical Study of Failed Agentic Pull Requests in GitHub",
+  "local_date": "2026-01-21",
+  "local_itemType": "preprint",
+  "local_doi": "10.48550/arXiv.2601.15195",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): preprint, arXiv (Cornell University), 2026-01-21, DOI 10.48550/arxiv.2601.15195. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}

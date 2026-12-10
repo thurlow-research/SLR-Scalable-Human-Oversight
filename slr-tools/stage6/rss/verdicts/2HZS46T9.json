@@ -1,0 +1,18 @@
+{
+  "key": "2HZS46T9",
+  "local_title": "ChatDev: communicative agents for software development",
+  "local_date": "2023",
+  "local_itemType": "conferencePaper",
+  "local_doi": "10.18653/v1/2024.acl-long.810",
+  "retraction_checked_via": [
+    "openalex.is_retracted"
+  ],
+  "retracted": false,
+  "category": "no_change",
+  "title_changed": false,
+  "evidence": [
+    "OpenAlex match (doi): conference-paper, , 2024-01-01, DOI 10.18653/v1/2024.acl-long.810. Title similarity 1.0. No editorial notices found (Scite)."
+  ],
+  "recommended_action": "No change.",
+  "notes": []
+}
